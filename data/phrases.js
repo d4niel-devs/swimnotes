@@ -14,6 +14,46 @@ const LEADS = {
   ]
 };
 
+// Used when the area for growth is "Keep practising": a general next step not tied to one skill.
+const KEEP_PRACTISING = {
+  name: [
+    "{S} is encouraged to keep practising all of the skills from this level to build even more confidence.",
+    "{S} will benefit from regular time in the water to keep practising these skills.",
+    "{S} can keep practising what {S} learned this session so each skill feels even more natural.",
+    "{S} {is} encouraged to keep practising these skills so they stay smooth and steady.",
+    "{S} will keep getting stronger by practising the skills from this session as often as possible.",
+    "A helpful next step for {S} is to keep practising these skills during family or public swims.",
+    "With more time in the pool, {S} can keep practising and grow even more comfortable.",
+    "Regular swims will give {S} the chance to keep practising and stay confident in the water.",
+    "{S} can build on this session by continuing to practise each skill with care.",
+    "Between sessions, {S} {is} encouraged to keep practising so these skills stay fresh."
+  ],
+  parenttot: [
+    "{S} will benefit from more water time with you to keep practising the skills from this level.",
+    "{S} can keep practising these skills with you so each one feels even more familiar.",
+    "{S} {is} ready to keep practising with you during relaxed, playful swims.",
+    "{S} will grow even more comfortable as you keep practising these skills together.",
+    "You and {name} are encouraged to keep practising these skills together at the pool.",
+    "A helpful next step for {S} is to keep practising with you through songs and water play.",
+    "With your help, {S} can keep practising and enjoy the water even more.",
+    "Short, happy visits to the pool will give you and {name} time to keep practising together.",
+    "{S} can build on this session as you keep practising the activities you both enjoyed.",
+    "Bath time and family swims are lovely chances for you and {name} to keep practising."
+  ],
+  you: [
+    "You are encouraged to keep practising all of the skills from this level to build even more confidence.",
+    "You will benefit from regular time in the water to keep practising these skills.",
+    "You can keep practising what you learned this session so each skill feels even more natural.",
+    "You are encouraged to keep practising these skills so they stay smooth and consistent.",
+    "Your skills will keep getting stronger if you practise them as often as you can.",
+    "You can build on this session by continuing to practise each skill with care.",
+    "A helpful next step is to keep practising these skills during public or lane swims.",
+    "With more time in the pool, you can keep practising and grow even more confident.",
+    "Regular swims will give you the chance to keep practising and keep your technique sharp.",
+    "Between sessions, keep practising so these skills stay fresh."
+  ]
+};
+
 const PHRASES = {
   name: {
     intros: [

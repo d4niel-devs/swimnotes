@@ -27,7 +27,7 @@ Live site: https://d4niel-devs.github.io/swimnotes/
 
 ## Choosing skills
 
-Skills are listed under headings such as **Entries and exits**, **Kicks** and **Strokes and swimming**. A skill already picked for one of a swimmer's three choices is greyed out in the other two. Each skill's `group` in `data/*.js` sets its heading (see `SKILL_GROUPS` in `generate.js`).
+Skills are listed under headings such as **Entries and exits**, **Kicks** and **Strokes and swimming**. A skill already picked for one of a swimmer's three choices is greyed out in the other two. Every dropdown also offers **None**, which leaves that sentence out (a typed note for it is still included). The area for growth also offers **Keep practising**, a general next step for a swimmer who has no particular skill to work on. Each skill's `group` in `data/*.js` sets its heading (see `SKILL_GROUPS` in `generate.js`).
 
 ## Multiple classes
 

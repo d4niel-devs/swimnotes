@@ -7,6 +7,8 @@
 //                            pdf: show the PDF download buttons
 //                            pronouns: show the optional Gender choice on each student card
 //                              (usesPronouns hides it for levels whose comments say "you")
+//                            extraChoices (optional): { s1, s2, w1 } lists of { value, label }
+//                              shown above the skills, such as "None"
 //   getSkillLabels(level)    skill names for the dropdowns
 //   getSkillGroups(level)    optional: [{ name, labels }] to list the skills under headings
 //   getLevelDescription(l)   short level summary
@@ -289,6 +291,16 @@ function updateStudentSelects(classId) {
       empty.disabled = true;
       empty.selected = true;
       sel.appendChild(empty);
+      if (level) {
+        extraChoicesFor(sel.id.split('-')[0]).forEach(({ value, label }) => {
+          const opt = document.createElement('option');
+          opt.value = value;
+          opt.textContent = label;
+          opt.dataset.extra = 'true';
+          if (value === current) opt.selected = true;
+          sel.appendChild(opt);
+        });
+      }
       groups.forEach(({ name, labels }) => {
         let list = sel;
         if (name) {
@@ -304,10 +316,20 @@ function updateStudentSelects(classId) {
           list.appendChild(opt);
         });
       });
-      if (current) sel.value = current;
+      // Keep the earlier pick only if this level still offers it; otherwise the placeholder stays.
+      if ([...sel.options].some(opt => opt.value === current)) sel.value = current;
     });
     syncSkillOptions(card);
   });
+}
+
+function extraChoicesFor(key) {
+  return (APP.extraChoices && APP.extraChoices[key]) || [];
+}
+
+// True for choices such as "None" that are not skills, so they may be repeated.
+function isExtraChoice(value) {
+  return Object.values(APP.extraChoices || {}).some(list => list.some(choice => choice.value === value));
 }
 
 // A skill picked in one of a student's dropdowns is greyed out in the other two.
@@ -315,7 +337,7 @@ function syncSkillOptions(card) {
   const selects = [...card.querySelectorAll('.skill-select')];
   selects.forEach(sel => {
     const taken = new Set(selects.filter(other => other !== sel).map(other => other.value).filter(Boolean));
-    [...sel.options].filter(opt => opt.value).forEach(opt => {
+    [...sel.options].filter(opt => opt.value && !opt.dataset.extra).forEach(opt => {
       opt.disabled = taken.has(opt.value);
       opt.textContent = opt.disabled ? `${opt.value} (already chosen)` : opt.value;
     });
@@ -554,10 +576,11 @@ function findProblem(id, values) {
   if (!values.s1) return missing('Choose a skill for Strength 1, then try again.', 's1');
   if (!values.s2) return missing('Choose a skill for Strength 2, then try again.', 's2');
   if (!values.w1) return missing('Choose a skill for the area for growth, then try again.', 'w1');
-  if (values.s2 === values.s1) {
+  const sameSkill = (a, b) => a === b && !isExtraChoice(a);
+  if (sameSkill(values.s2, values.s1)) {
     return missing('Strength 1 and Strength 2 are the same skill. Choose two different strengths.', 's2');
   }
-  if (values.w1 === values.s1 || values.w1 === values.s2) {
+  if (sameSkill(values.w1, values.s1) || sameSkill(values.w1, values.s2)) {
     return missing('The area for growth matches a strength. Choose a different skill for it.', 'w1');
   }
   return null;

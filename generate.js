@@ -1,6 +1,20 @@
 // Connects the interface (script.js) to the comment engine: comments are assembled from the
 // phrase bank in data/*.js (see compose.js).
-const APP = { notes: 'parts', pdf: true, pronouns: true, usesPronouns: level => getVoice(level) !== 'you' };
+const APP = {
+  notes: 'parts',
+  pdf: true,
+  pronouns: true,
+  usesPronouns: level => getVoice(level) !== 'you',
+  // Extra choices listed above the skills in each dropdown (see compose.js).
+  extraChoices: {
+    s1: [{ value: NONE_CHOICE, label: 'None' }],
+    s2: [{ value: NONE_CHOICE, label: 'None' }],
+    w1: [
+      { value: NONE_CHOICE, label: 'None' },
+      { value: KEEP_CHOICE, label: 'Keep practising (general next step)' }
+    ]
+  }
+};
 
 // Dropdown headings, in the order they are listed. Each skill in data/*.js names its heading in `group`.
 const SKILL_GROUPS = [
