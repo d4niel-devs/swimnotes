@@ -61,7 +61,7 @@ Youth & Adult and Patrol files are written directly in second person.
 Writing rules: no pass/fail, good/bad or "worked hard"; critiques must say how to improve using test-sheet technique.
 Plain language for parents: say "lifejacket" (not PFD), "blowing bubbles" (not exhalation), "upright in the water" (not vertical body position), and so on.
 In each skill, at least 3 praise and 4 critique variants should start with `{S}` (or "You"/"Your" in second-person files) so linking phrases can be placed in front of them.
-The skill `label`s are the exact curriculum test-sheet wording (they still say "PFD") because they drive the dropdowns; only the comment sentences are plain-language.
+The skill `label`s follow the curriculum test-sheet wording (they still say "PFD") because they drive the dropdowns; only the comment sentences are plain-language. Where a test sheet combines positions, directions or strokes in one line (front and back floats, for example), each one is listed separately so it can be commented on by itself, and every sentence for it names that position or stroke. Fitness sequences such as Swim to Survive and interval training stay as one skill.
 
 ## Design notes
 
