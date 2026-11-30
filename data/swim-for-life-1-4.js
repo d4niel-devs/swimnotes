@@ -4,419 +4,179 @@ Object.assign(LEVEL_DATA, {
     skills: [
       { label: "Enter and exit shallow water",
         group: "Entries and exits",
-        praise: [
-          "{S} entered and left the shallow water safely, moving calmly and staying relaxed.",
-          "Getting in and out of the shallow water safely was a highlight, and {S} looked confident at the pool edge.",
-          "{S} {is} comfortable getting into and out of the shallow water and uses the side safely.",
-          "Moving in and out of the shallow water at a calm pace, {S} showed real awareness of pool safety.",
-          "{S} used the side to get in and out of the shallow water and kept every movement slow and steady.",
-          "{S} showed a safe routine at the pool edge, waiting for the instructor and then moving calmly.",
-          "Entering and leaving the shallow water with care came easily to {S}, who stayed relaxed.",
-          "{S} held the side with both hands and moved in and out of the water without rushing.",
-          "A calm, careful approach to the pool edge showed that {S} knows how to stay safe.",
-          "{S} moved into and out of the water smoothly and looked comfortable doing it."
+        term: "getting in and out of the shallow water",
+        did: [
+          "going in feet first and getting out with control",
+          "moving safely and carefully both in and out of the pool"
         ],
-        critique: [
-          "{S} {is} working on slowing down when getting into and out of the shallow water so each movement stays calm and safe.",
-          "A helpful next step for {S} is to stay close to the side and move calmly when getting in and out of the shallow water.",
-          "{S} will keep improving by waiting for the instructor before getting in or out of the shallow water, then moving slowly and carefully.",
-          "{S} {is} still learning to move slowly at the pool edge, and holding the side with both hands will help.",
-          "{S} will keep improving by pausing at the edge and checking with the instructor before getting in.",
-          "Taking one calm step at a time will help {S} stay in control when entering and exiting the water.",
-          "{S} can build safe habits by using the same careful routine every time {S} gets in and out.",
-          "A helpful next step for {S} is to face the wall and use the ladder or steps without hurrying.",
-          "{S} {is} working toward calm, steady entries and exits, and walking rather than rushing will help.",
-          "Looking at where {S} is stepping will help {S} stay safe at the pool edge."
+        tip: [
+          "go in feet first and keep a hand on the side while getting in and out",
+          "slow down at the edge so each step in and out is controlled"
         ] },
       { label: "Jump into chest-deep water",
         group: "Entries and exits",
-        praise: [
-          "{S} jumped into chest-deep water with confidence, landed steadily and walked safely back to the side.",
-          "A confident jump into chest-deep water showed {S} staying balanced on landing and coming back up calmly.",
-          "{S} looked comfortable in deeper water, jumping into chest-deep water and finding {their} balance quickly.",
-          "Jumping into chest-deep water felt natural for {S}, who landed steadily and made it safely back to the side.",
-          "{S} jumped into chest-deep water, bent {their} knees on landing and stood up steadily.",
-          "{S} looked ahead during the jump and landed with a balanced, controlled body.",
-          "After each jump, {S} found {their} feet quickly and walked calmly back to the side.",
-          "{S} showed courage at the edge and jumped in again and again with a smile.",
-          "A strong, balanced jump into chest-deep water showed how comfortable {S} is becoming in deeper water.",
-          "{S} jumped in with control and returned to the side without any fuss."
+        term: "jumping into chest-deep water",
+        did: [
+          "jumping in feet first and coming back up calmly",
+          "jumping in with confidence and finding {their} balance quickly"
         ],
-        critique: [
-          "{S} {is} working on feeling ready before jumping into chest-deep water, then looking ahead and landing with control.",
-          "A helpful next step for {S} is to practise jumping in and landing steadily, then coming back up calmly and heading to the side.",
-          "{S} will keep improving by looking ahead during the jump and moving calmly back to the side afterwards.",
-          "{S} {is} still building confidence jumping into chest-deep water, and taking a calm breath at the edge before the jump will help.",
-          "{S} will keep improving by bending {their} knees when landing to stay steady.",
-          "Looking at a spot straight ahead will help {S} jump in a controlled way.",
-          "{S} can build confidence by jumping from a sitting position at the edge first.",
-          "A helpful next step for {S} is to stand up calmly after landing and walk to the side.",
-          "{S} {is} working toward steady landings, and keeping {their} arms out for balance will help.",
-          "Practising with the instructor close by will help {S} feel ready to jump on {their} own."
+        tip: [
+          "take a breath before jumping and enter feet first",
+          "bend {their} knees on landing to stand up steadily"
         ] },
       { label: "Jump into deep water wearing a PFD",
         group: "Entries and exits",
-        praise: [
-          "{S} jumped into deep water wearing a lifejacket with confidence, came back up to the surface calmly and returned safely to the side.",
-          "Wearing a lifejacket, {S} jumped into the deep water with confidence and stayed calm afterwards.",
-          "A confident jump into deep water in a lifejacket was a highlight, as {S} came back up calmly and returned safely to the side.",
-          "{S} looked comfortable in deep water, jumping in wearing a lifejacket and moving back to the side with control.",
-          "{S} checked {their} lifejacket, jumped into deep water and bobbed up calmly.",
-          "{S} jumped in wearing a lifejacket and let it hold {their} body up while kicking to the side.",
-          "A confident jump into deep water in a lifejacket showed {S} understands how the lifejacket helps.",
-          "{S} stayed calm after jumping into deep water and made {their} way back to the wall with steady kicks.",
-          "{S} showed courage, jumping into deep water in a lifejacket without hesitating.",
-          "In a lifejacket, {S} jumped in, surfaced and returned to the side in a relaxed way."
+        term: "jumping into deep water in a lifejacket",
+        did: [
+          "doing up {their} lifejacket correctly and going in feet first",
+          "coming back to the surface calmly after going in"
         ],
-        critique: [
-          "{S} {is} working on feeling confident when jumping into deep water, starting by checking {their} lifejacket is done up and then jumping with control.",
-          "A helpful next step for {S} is to stay calm once in the deep water and let the lifejacket hold {their} body up.",
-          "{S} will keep improving by practising calm jumps in a lifejacket, then kicking steadily back to the side.",
-          "{S} {is} still building confidence jumping into deep water, and checking that {their} lifejacket is snug first will help.",
-          "{S} will keep improving by taking a calm breath before the jump and looking at the wall afterward.",
-          "Letting the lifejacket hold {their} body up will help {S} stay relaxed in deep water.",
-          "{S} can build confidence by jumping near the wall with the instructor close by.",
-          "A helpful next step for {S} is to kick steadily toward the side right after surfacing.",
-          "{S} {is} working toward a calm, controlled jump, and bending {their} knees on entry will help.",
-          "Practising the jump from a sitting position first will help {S} feel secure."
+        tip: [
+          "check that the lifejacket is snug on land before jumping",
+          "jump in feet first and stay calm while the lifejacket brings {him} back up"
         ] },
       { label: "Tread water (30 sec.) wearing a PFD",
         group: "Treading water and movement",
-        praise: [
-          "{S} treaded water for 30 seconds wearing a lifejacket, staying upright with a steady kick and keeping {their} mouth and nose above the water.",
-          "Staying calm and upright in a lifejacket, {S} held {their} spot for the full 30 seconds of treading water.",
-          "Thirty seconds of treading water in a lifejacket showed {S} using a steady kick and moving {their} hands in small circles to stay in place.",
-          "{S} showed growing stamina by treading water in a lifejacket for 30 seconds while staying relaxed and upright.",
-          "{S} treaded water for 30 seconds in a lifejacket with {their} head up and {their} body upright.",
-          "{S} kept kicking steadily and moved {their} hands in small circles to hold {their} spot.",
-          "Treading water for 30 seconds showed {S} gaining stamina, with calm and steady breathing.",
-          "{S} stayed relaxed and kept {their} mouth and nose well above the water.",
-          "{S} showed strong determination, treading water without stopping for the full time.",
-          "In a lifejacket, {S} stayed upright and in one place for the whole 30 seconds."
+        term: "treading water in a lifejacket",
+        did: [
+          "staying upright with {their} mouth and nose above the water for 30 seconds",
+          "moving {their} hands and legs steadily to stay up for 30 seconds"
         ],
-        critique: [
-          "{S} {is} working on treading water for 30 seconds in a lifejacket by staying upright and keeping {their} mouth and nose above the water.",
-          "A helpful next step for {S} is to move {their} hands in small circles to stay up while keeping a steady kick going.",
-          "{S} will keep improving by breathing slowly and steadily while treading water, so {their} head stays above the water the whole time.",
-          "{S} {is} still building stamina for treading water, and keeping {their} body upright will help.",
-          "{S} will keep improving by kicking steadily while {their} hands make small circles.",
-          "Breathing slowly and calmly will help {S} save energy while treading water.",
-          "{S} can build stamina by treading water for a few seconds longer each lesson.",
-          "A helpful next step for {S} is to keep {their} mouth and nose above the water at all times.",
-          "{S} {is} working toward 30 seconds of steady treading water, and relaxing {their} shoulders will help.",
-          "Making the hand circles small and quick will help {S} stay up without tiring."
+        tip: [
+          "keep {their} legs kicking and move {their} hands in small circles for the whole 30 seconds",
+          "stay upright, like standing in the water, and keep {their} chin above the surface"
         ] },
       { label: "Holding breath underwater (5 sec.)",
         group: "Breathing and underwater",
-        praise: [
-          "{S} held {their} breath underwater for 5 seconds with {their} whole face under, staying calm and relaxed.",
-          "A relaxed 5-second breath hold underwater showed {S} growing more comfortable with {their} face in the water.",
-          "Staying still and calm under the water, {S} held {their} breath for the full 5 seconds.",
-          "{S} held {their} breath underwater for 5 seconds and came back up to the surface calmly.",
-          "{S} took a big breath, put {their} whole face under and held {their} breath for 5 seconds.",
-          "{S} counted along and stayed completely still and calm underwater.",
-          "Holding {their} breath for the full 5 seconds showed {S} gaining confidence below the surface.",
-          "{S} went under without hesitating and came up smoothly after the time was up.",
-          "{S} showed strong breath control, staying relaxed with {their} face under the water.",
-          "{S} held {their} breath underwater and surfaced with a big smile."
+        term: "holding {their} breath underwater",
+        did: [
+          "going fully under and staying there for 5 seconds",
+          "staying calm and relaxed for the full 5 seconds"
         ],
-        critique: [
-          "{S} {is} working on holding {their} breath for 5 seconds by taking a big breath first and staying relaxed under the water.",
-          "A helpful next step for {S} is to practise short breath holds, counting slowly with {their} face in the water.",
-          "{S} will keep improving by keeping {their} face in the water and not rushing back up while building up to 5 seconds.",
-          "{S} {is} still working on holding {their} breath for 5 seconds, and taking a big breath in first will help.",
-          "{S} will keep improving by adding one more second to each breath hold.",
-          "Counting slowly in {their} head will help {S} stay relaxed underwater.",
-          "{S} can build breath holding with games, such as seeing how long a bubble stays still.",
-          "A helpful next step for {S} is to keep {their} face still and not rush to come up.",
-          "{S} {is} working toward a calm 5-second breath hold, and blowing a few bubbles at the end will help.",
-          "Practising with just {their} face in the water at bath time will help {S} feel at ease."
+        tip: [
+          "take a full breath before going under and count slowly to 5",
+          "stay relaxed underwater and build up one second at a time to 5 seconds"
         ] },
       { label: "Submerge and exhale (5 times)",
         group: "Breathing and underwater",
-        praise: [
-          "{S} went under the water and blew bubbles five times in a row, with {their} whole face under each time.",
-          "Five smooth turns of going under and blowing bubbles showed {S} controlling {their} breathing comfortably in the water.",
-          "With {their} face under the water, {S} blew steady bubbles and then came up for a breath, repeating the pattern five times.",
-          "{S} repeated going under and blowing out five times, staying relaxed and comfortable with {their} face in the water.",
-          "{S} went under and blew bubbles five times in a row, coming up for a quick breath each time.",
-          "{S} put {their} whole face under every time and blew a steady stream of bubbles.",
-          "Five smooth rounds of bubbles showed {S} has solid control of {their} breathing in the water.",
-          "{S} kept a calm rhythm, breathing in at the top and out under the water.",
-          "{S} repeated the skill with the same relaxed face all five times.",
-          "{S} made the skill look easy, with steady bubbles on every go."
+        term: "going underwater and blowing bubbles",
+        did: [
+          "going fully under and breathing out 5 times in a row",
+          "keeping a steady rhythm of breathing for all 5 turns"
         ],
-        critique: [
-          "{S} {is} working on putting {their} whole face under the water and blowing bubbles steadily the whole time to reach five repeats.",
-          "A helpful next step for {S} is to blow slow, steady bubbles underwater before coming up for a breath.",
-          "{S} will keep improving by taking a breath at the surface, going fully under and blowing out slowly until {their} face is back above the water.",
-          "{S} {is} still learning to put {their} whole face under five times, and a quick breath between each go will help.",
-          "{S} will keep improving by blowing out for as long as {their} face is under the water.",
-          "Counting each go aloud will help {S} keep track of all five.",
-          "{S} can build rhythm by practising slowly while holding the wall.",
-          "A helpful next step for {S} is to breathe in quickly at the top and out slowly underwater.",
-          "{S} {is} working toward five smooth rounds, and humming underwater will help {S} keep bubbles flowing.",
-          "Pacing {their} breath so bubbles last longer will help {S} stay relaxed."
+        tip: [
+          "take a quick breath each time {he} come{s} up, then blow bubbles the whole time {he} {is} under",
+          "practise a steady rhythm of breathing in above the water and out below it until {he} can do it 5 times"
         ] },
       { label: "Open eyes underwater",
         group: "Breathing and underwater",
-        praise: [
-          "{S} opened {their} eyes underwater with {their} whole face under the water, showing growing comfort.",
-          "Curious and comfortable, {S} kept {their} eyes open while {their} face was under the water.",
-          "Keeping {their} eyes open underwater was a real success for {S}, who stayed calm and relaxed.",
-          "{S} opened {their} eyes underwater and stayed relaxed while looking around.",
-          "{S} opened {their} eyes underwater and looked at the pool floor with curiosity.",
-          "{S} kept {their} eyes open while {their} whole face was under the water.",
-          "Looking around underwater came easily to {S}, who stayed calm and relaxed.",
-          "{S} spotted a toy on the bottom and kept {their} eyes open to watch it.",
-          "{S} showed strong comfort underwater, with {their} eyes open and bubbles floating up.",
-          "{S} opened {their} eyes underwater with a big smile and wanted to try again."
+        term: "opening {their} eyes underwater",
+        did: [
+          "putting {their} whole face in and looking around calmly",
+          "keeping {their} eyes open with {their} face fully underwater"
         ],
-        critique: [
-          "{S} {is} working on opening {their} eyes once {their} face is under the water, staying relaxed and blowing gentle bubbles.",
-          "A helpful next step for {S} is to look at a toy or the pool floor for a moment with {their} face in the water.",
-          "{S} will keep improving by taking a breath, putting {their} whole face in and keeping {their} eyes open a little longer each time.",
-          "{S} {is} still getting used to opening {their} eyes underwater, and blowing gentle bubbles while looking will help.",
-          "{S} will keep improving by opening {their} eyes for a moment and then a little longer each time.",
-          "Looking at a bright toy on the bottom will help {S} focus.",
-          "{S} can build comfort by practising with goggles first and then without them.",
-          "A helpful next step for {S} is to keep {their} whole face in the water while opening {their} eyes.",
-          "{S} {is} working toward looking around underwater, and relaxing {their} face will help.",
-          "Practising at bath time by looking at a toy beneath the water will help {S}."
+        tip: [
+          "start with a quick look at a toy underwater, then keep {their} eyes open a little longer each time",
+          "blow gentle bubbles while looking, which can make it feel more comfortable"
         ] },
       { label: "Float on front (5 sec.)",
         group: "Floats, glides and rolls",
-        praise: [
-          "{S} held a calm front float for 5 seconds, with {their} face in the water.",
-          "{S} stayed relaxed and still on {their} front for 5 seconds.",
-          "{S} kept {their} face down and {their} body near the surface during the front float.",
-          "{S} looked comfortable lying on {their} front and held the float for 5 seconds.",
-          "{S} settled into the front float quickly and kept {their} arms and legs relaxed.",
-          "On {their} front, {S} stayed stretched out and quiet for 5 seconds.",
-          "The front float was a real strength for {S}, who kept {their} face in the water without rushing.",
-          "With {their} face in the water, {S} floated calmly on {their} front.",
-          "A relaxed, steady front float showed how comfortable {S} {is} with {their} face in the water.",
-          "Lying flat on {their} front, {S} stayed balanced for 5 seconds."
+        term: "the front float",
+        did: [
+          "lying flat and relaxed with {their} face in the water for 5 seconds",
+          "staying still on {their} front for 5 seconds and then standing up"
         ],
-        critique: [
-          "{S} {is} still working on the front float and will find it easier by taking a big breath before putting {their} face in.",
-          "{S} will keep improving {their} front float by looking straight down so {their} hips can rise toward the surface.",
-          "{S} can build up the front float one second at a time until {S} reaches 5 seconds.",
-          "{S} {is} learning to stay still on {their} front, and relaxing {their} arms and legs will help.",
-          "{S} will have a steadier front float by keeping {their} whole face in the water instead of lifting {their} chin.",
-          "A helpful next step for {S} on the front float is to blow slow bubbles while staying relaxed.",
-          "To float longer on {their} front, {S} can stretch {their} arms out in front for balance.",
-          "Practising short front floats with an instructor close by will help {S} feel secure.",
-          "On {their} front, {S} can work toward 5 seconds by keeping {their} body long and quiet.",
-          "{S} can try a gentle front float near the wall first, with {their} face in the water, before trying it away from the edge."
+        tip: [
+          "look straight down at the bottom, which helps {their} hips and legs stay up",
+          "take a big breath, relax {their} arms and legs and count to 5"
         ] },
       { label: "Float on back (5 sec.)",
         group: "Floats, glides and rolls",
-        praise: [
-          "{S} held a calm back float for 5 seconds, with {their} ears in the water.",
-          "{S} stayed relaxed and still on {their} back for 5 seconds.",
-          "{S} kept {their} head back and {their} tummy near the surface during the back float.",
-          "{S} looked comfortable lying on {their} back and held the float for 5 seconds.",
-          "{S} settled into the back float quickly and breathed calmly.",
-          "On {their} back, {S} stayed stretched out and quiet for 5 seconds.",
-          "The back float was a real strength for {S}, who rested {their} head in the water with ease.",
-          "With {their} ears under the surface, {S} floated calmly on {their} back.",
-          "A relaxed, steady back float showed {S} trusting the water to hold {their} body up.",
-          "Looking up while lying on {their} back, {S} stayed balanced for 5 seconds."
+        term: "the back float",
+        did: [
+          "lying calmly on {their} back with {their} ears in the water for 5 seconds",
+          "staying still on {their} back for 5 seconds and then standing up"
         ],
-        critique: [
-          "{S} {is} still working on the back float and will find it easier by resting {their} head back until {their} ears are in the water.",
-          "{S} will keep improving {their} back float by pushing {their} tummy up toward the surface.",
-          "{S} can build up the back float one second at a time until {S} reaches 5 seconds.",
-          "{S} {is} learning to stay still on {their} back, and slow, calm breathing will help.",
-          "{S} will have a steadier back float by looking straight up instead of toward {their} toes.",
-          "A helpful next step for {S} on the back float is to spread {their} arms out to the sides for balance.",
-          "To float longer on {their} back, {S} can keep {their} hips up and {their} chin slightly raised.",
-          "Practising short back floats with an instructor supporting {their} head will help {S} feel secure.",
-          "On {their} back, {S} can work toward 5 seconds by keeping {their} whole body loose.",
-          "{S} can try letting {their} ears rest in the water at the wall before floating on {their} back on {their} own."
+        tip: [
+          "rest {their} head back until {their} ears are in the water",
+          "push {their} tummy up toward the surface to stop {their} hips from sinking"
         ] },
       { label: "Rolling laterally front to back and back to front",
         group: "Floats, glides and rolls",
-        praise: [
-          "{S} rolled smoothly from front to back and from back to front, staying relaxed both ways.",
-          "Smooth rolls in both directions showed {S} moving confidently between {their} front and back.",
-          "Rolling from front to back and back to front, {S} stayed calm and kept {their} movements relaxed.",
-          "{S} rolled over in both directions and settled into a calm, steady position each time.",
-          "{S} rolled from the front onto the back and from the back onto the front with a calm, relaxed body.",
-          "{S} turned {their} head and shoulders first and rolled over smoothly in each direction.",
-          "Rolling over in both directions looked easy for {S}, who settled quickly into each float.",
-          "{S} showed strong body awareness, turning over without losing {their} balance.",
-          "{S} rolled slowly and with control, keeping {their} body close to the surface.",
-          "{S} finished each roll in a still, relaxed float."
+        term: "rolling from front to back and back to front",
+        did: [
+          "rolling over both ways while keeping {their} body flat",
+          "turning from {their} front to {their} back and over again with control"
         ],
-        critique: [
-          "{S} {is} working on tilting {their} head back so {their} ears are in the water when rolling onto {their} back, then staying still.",
-          "A helpful next step for {S} is to roll slowly and stay still in a float before rolling the other way.",
-          "{S} will keep improving by putting {their} face back in the water when rolling onto {their} front and staying calm in both directions.",
-          "{S} {is} still learning to roll over smoothly, and turning {their} head and shoulders first will help.",
-          "{S} will keep improving by letting {their} ears rest in the water when rolling onto {their} back.",
-          "Putting {their} face back in the water when rolling onto the front will help {S} stay balanced.",
-          "{S} can build rolling skills by practising one direction at a time.",
-          "A helpful next step for {S} is to pause in a still float after each roll.",
-          "{S} {is} working toward smooth rolls in both directions, and keeping {their} body long will help.",
-          "Rolling slowly and calmly will help {S} stay in control."
+        tip: [
+          "turn {their} head first and let {their} shoulders and hips follow",
+          "keep {their} body long and near the surface as {he} roll{s}"
         ] },
       { label: "Glide on front (3 m)",
         group: "Floats, glides and rolls",
-        praise: [
-          "{S} pushed off and glided 3 m on {their} front, staying long and straight.",
-          "{S} kept {their} arms stretched ahead and {their} face down during the front glide.",
-          "{S} travelled 3 m on {their} front with a smooth, quiet glide.",
-          "{S} stayed relaxed and flat near the surface on the front glide.",
-          "{S} held a neat stretched shape all the way through the 3 m front glide.",
-          "On {their} front, {S} glided smoothly with {their} head between {their} arms.",
-          "The front glide went smoothly for {S}, who stayed streamlined for 3 m.",
-          "With {their} face in the water, {S} glided calmly on {their} front.",
-          "A long, steady front glide showed how well {S} can hold {their} body in line.",
-          "Stretching out on {their} front, {S} made the 3 m glide look easy."
+        term: "the front glide",
+        did: [
+          "pushing off and gliding 3 metres on {their} front with {their} face in",
+          "gliding 3 metres on {their} front with {their} arms stretched ahead"
         ],
-        critique: [
-          "{S} {is} still working on the front glide, and a firm push from the wall will help {S} travel 3 m.",
-          "{S} will keep improving {their} front glide by stretching both arms out past {their} head.",
-          "{S} can glide further on {their} front by looking at the bottom of the pool.",
-          "{S} {is} learning to stay streamlined on {their} front, and squeezing {their} legs together will help.",
-          "{S} will have a smoother front glide by keeping {their} face in the water after the push.",
-          "A helpful next step for {S} on the front glide is to hold the stretched shape until {S} slows down.",
-          "To reach 3 m on {their} front, {S} can push off a little below the surface with {their} body flat.",
-          "Practising the stretched shape standing on the pool deck will help {S} feel the front glide.",
-          "On {their} front, {S} can work on keeping {their} hips up and {their} arms close to {their} ears.",
-          "{S} can try a short front glide toward the instructor first, then add distance up to 3 m."
+        tip: [
+          "stretch {their} arms past {their} head and look down at the bottom",
+          "push off the wall firmly and blow bubbles while holding the glide"
         ] },
       { label: "Glide on back (3 m)",
         group: "Floats, glides and rolls",
-        praise: [
-          "{S} pushed off and glided 3 m on {their} back, staying long and straight.",
-          "{S} kept {their} ears in the water and {their} tummy up during the back glide.",
-          "{S} travelled 3 m on {their} back with a smooth, quiet glide.",
-          "{S} stayed relaxed and flat near the surface on the back glide.",
-          "{S} held a steady body position all the way through the 3 m back glide.",
-          "On {their} back, {S} glided smoothly while looking straight up.",
-          "The back glide went smoothly for {S}, who stayed calm for 3 m.",
-          "With {their} head resting back, {S} glided calmly on {their} back.",
-          "A long, steady back glide showed {S} feeling at ease lying back in the water.",
-          "Pushing gently from the wall, {S} made the 3 m back glide look easy."
+        term: "the back glide",
+        did: [
+          "pushing off and gliding 3 metres on {their} back with {their} ears in the water",
+          "staying flat on {their} back while gliding 3 metres"
         ],
-        critique: [
-          "{S} {is} still working on the back glide, and resting {their} head back before pushing off will help.",
-          "{S} will keep improving {their} back glide by pushing {their} tummy up toward the surface.",
-          "{S} can glide further on {their} back with a smooth, firm push from the wall.",
-          "{S} {is} learning to stay flat on {their} back, and looking straight up will stop {their} hips from sinking.",
-          "{S} will have a smoother back glide by keeping {their} legs together and still.",
-          "A helpful next step for {S} on the back glide is to push off gently so water stays clear of {their} face.",
-          "To reach 3 m on {their} back, {S} can stay long and wait for the glide to slow before standing.",
-          "Practising with the instructor supporting {their} shoulders will help {S} relax into the back glide.",
-          "On {their} back, {S} can work on keeping {their} ears in the water for the whole glide.",
-          "{S} can try floating on {their} back first, then add a small push to start the glide."
+        tip: [
+          "look straight up, keep {their} arms by {their} sides and {their} tummy near the surface",
+          "push off gently, then hold still and let the glide carry {him}"
         ] },
       { label: "Glide on side (3 m)",
         group: "Floats, glides and rolls",
-        praise: [
-          "{S} glided on {their} side for 3 metres, staying stretched out and relaxed.",
-          "{S} pushed off onto {their} side and glided 3 metres with {their} body close to the surface.",
-          "A smooth side glide of 3 metres showed {S} developing balance and a long, straight body position.",
-          "Keeping {their} arms stretched out in front of {their} head, {S} covered 3 metres in a side glide.",
-          "{S} pushed off the wall onto {their} side and glided 3 metres with {their} body long and straight.",
-          "{S} stayed stretched out and still during the whole glide.",
-          "{S} showed strong balance, gliding on {their} side with a steady body.",
-          "With {their} arms stretched forward, {S} glided smoothly across the water.",
-          "{S} made the side glide look easy, travelling a long way from one push.",
-          "{S} kept calm and quiet, letting {their} body slide through the water."
+        term: "the side glide",
+        did: [
+          "gliding 3 metres on {their} side with {their} bottom arm stretched out in front",
+          "resting {their} head on {their} bottom arm while gliding 3 metres on {their} side"
         ],
-        critique: [
-          "{S} {is} still working on the side glide and {is} encouraged to keep {their} arms stretched out in front of {their} head for the full 3 metres.",
-          "A helpful next step for {S} is to keep {their} body close to the surface while gliding on {their} side.",
-          "{S} will keep improving by staying relaxed and still after pushing off and letting {their} body glide long and straight.",
-          "{S} {is} still working on the side glide, and a strong push off the wall will help.",
-          "{S} will keep improving by stretching {their} arms out in front of {their} head.",
-          "Squeezing {their} legs together will help {S} stay streamlined.",
-          "{S} can build the glide by staying still after the push until {their} body slows down.",
-          "A helpful next step for {S} is to keep {their} ear resting on {their} shoulder as {S} glides.",
-          "{S} {is} working toward a 3-metre glide, and keeping {their} body flat will help.",
-          "Practising the shape on land will help {S} feel what to do in the water."
+        tip: [
+          "rest {their} head on {their} bottom arm, stretched out in front, with {their} top arm by {their} side",
+          "push off firmly from the wall and stay on {their} side until the glide ends"
         ] },
       { label: "Flutter kick on front (5 m)",
         group: "Kicks",
-        praise: [
-          "{S} flutter kicked 5 m on {their} front with a steady rhythm.",
-          "{S} kicked from the hips on {their} front and kept {their} legs close together.",
-          "{S} kept {their} face down and {their} legs moving during the front kick.",
-          "{S} stayed flat near the surface while kicking 5 m on {their} front.",
-          "{S} made small, quick kicks on {their} front and travelled with control.",
-          "On {their} front, {S} kept a relaxed flutter kick going for 5 m.",
-          "The front flutter kick was a strength for {S}, who kept moving without stopping.",
-          "With a slight bend in the knees, {S} kicked smoothly on {their} front.",
-          "A steady kick on {their} front showed {S} growing in leg strength.",
-          "Blowing bubbles and kicking on {their} front, {S} moved forward confidently."
+        term: "the front flutter kick",
+        did: [
+          "keeping {their} legs moving steadily for 5 metres",
+          "staying flat on the water for the full 5 metres"
         ],
-        critique: [
-          "{S} {is} still working on the front flutter kick, and kicking from the hips instead of bending the knees deeply will help.",
-          "{S} will keep improving {their} front kick by keeping {their} face in the water so {their} legs stay high.",
-          "{S} can move further on {their} front with small, quick kicks and pointed toes.",
-          "{S} {is} building toward 5 m of kicking on {their} front, and keeping the kick going without pauses will help.",
-          "{S} will have a stronger front kick by keeping {their} ankles loose and floppy.",
-          "A helpful next step for {S} on the front kick is to blow bubbles while looking down.",
-          "To stay flat on {their} front, {S} can make small splashes with {their} feet at the surface.",
-          "Practising the front kick while holding the wall will help {S} feel the movement from the hips.",
-          "On {their} front, {S} can work on keeping both legs close together with only a slight bend in the knees.",
-          "{S} can try short lengths of front kicking with a kickboard before building up to 5 m."
+        tip: [
+          "kick from the hips with only a slight bend in the knees",
+          "keep {their} face in the water and make small, quick kicks near the surface"
         ] },
       { label: "Flutter kick on back (5 m)",
         group: "Kicks",
-        praise: [
-          "{S} flutter kicked 5 m on {their} back with a steady rhythm.",
-          "{S} kicked from the hips on {their} back and kept {their} ears in the water.",
-          "{S} kept {their} tummy up and {their} legs moving during the back kick.",
-          "{S} stayed flat near the surface while kicking 5 m on {their} back.",
-          "{S} made small, even kicks on {their} back and travelled with control.",
-          "On {their} back, {S} kept a relaxed flutter kick going for 5 m.",
-          "The back flutter kick was a strength for {S}, who kept moving without stopping.",
-          "With pointed toes, {S} kicked smoothly on {their} back.",
-          "A steady kick on {their} back showed {S} growing in leg strength.",
-          "Looking straight up and kicking on {their} back, {S} moved along confidently."
+        term: "the back flutter kick",
+        did: [
+          "keeping {their} legs moving steadily for 5 metres",
+          "keeping {their} ears in the water for the full 5 metres"
         ],
-        critique: [
-          "{S} {is} still working on the back flutter kick, and pushing {their} hips up toward the surface will help.",
-          "{S} will keep improving {their} back kick by resting {their} head back with {their} ears in the water.",
-          "{S} can move further on {their} back by kicking from the hips with pointed toes.",
-          "{S} {is} building toward 5 m of kicking on {their} back, and keeping the kick going without pauses will help.",
-          "{S} will have a stronger back kick by keeping {their} knees just under the surface.",
-          "A helpful next step for {S} on the back kick is to look straight up instead of at {their} feet.",
-          "To stay flat on {their} back, {S} can make the water bubble with {their} toes.",
-          "Practising the back kick with a floating aid held on {their} tummy will help {S} keep {their} hips high.",
-          "On {their} back, {S} can work on small, quick kicks with only a slight bend in the knees.",
-          "{S} can try short lengths of back kicking before building up to 5 m."
+        tip: [
+          "push {their} hips up and kick from the hips with {their} toes pointed",
+          "keep {their} knees just under the water and make small, quick kicks"
         ] },
       { label: "Water Smart message: Wear a Lifejacket",
         group: "Safety, rescue and first aid",
-        praise: [
-          "{S} joined in the Water Smart talk about wearing a lifejacket and showed an understanding of why it keeps swimmers safe around water.",
-          "Taking part in the Water Smart message to wear a lifejacket, {S} shared ideas and knew when a lifejacket should be worn.",
-          "A thoughtful contribution to the Wear a Lifejacket message showed {S} understands how a lifejacket helps near water.",
-          "{S} listened carefully and joined in the Water Smart message about wearing a lifejacket, answering questions with confidence.",
-          "{S} listened carefully to the Wear a Lifejacket message and shared why it matters.",
-          "{S} answered questions about lifejackets with confidence and clear ideas.",
-          "Joining in the discussion showed that {S} knows when a lifejacket should be worn.",
-          "{S} showed strong understanding, explaining how a lifejacket helps near water.",
-          "{S} took part eagerly and gave thoughtful answers during the talk.",
-          "{S} made a clear link between wearing a lifejacket and staying safe."
+        term: "the Wear a Lifejacket safety message",
+        did: [
+          "explaining when to wear a lifejacket and how it should fit",
+          "joining in our talk about why everyone should wear a lifejacket in a boat"
         ],
-        critique: [
-          "{S} {is} working on joining in the Water Smart message about wearing a lifejacket by listening closely and sharing one reason a lifejacket keeps swimmers safe.",
-          "A helpful next step for {S} is to talk with family about when a lifejacket should be worn near water.",
-          "{S} will keep improving by answering questions about lifejackets and describing in {their} own words why a lifejacket matters.",
-          "{S} {is} still getting used to the Wear a Lifejacket message, and listening for the main idea will help.",
-          "{S} will keep improving by sharing one reason a lifejacket is important.",
-          "Talking with family about when to wear a lifejacket will help {S} remember.",
-          "{S} can build understanding by describing a time a lifejacket would be needed.",
-          "A helpful next step for {S} is to answer a question during the safety talk.",
-          "{S} {is} working toward joining in every Water Smart message, and watching for lifejackets near water will help.",
-          "Looking for lifejackets on boats and docks will help {S} connect the message to real life."
+        tip: [
+          "explain how to check that a lifejacket fits properly",
+          "talk with family about who should wear a lifejacket in a boat"
         ] }
     ]
   },
@@ -425,341 +185,146 @@ Object.assign(LEVEL_DATA, {
     skills: [
       { label: "Jump into deep water (assisted)",
         group: "Entries and exits",
-        praise: [
-          "{S} jumped into deep water with help, came up calmly and returned to the side.",
-          "{S} entered feet first with the instructor's support and surfaced with control.",
-          "{S} showed courage jumping into deep water with help close by.",
-          "{S} stayed calm after the assisted jump and headed safely back to the wall.",
-          "{S} came back to the surface smoothly and made {their} way to the side.",
-          "With support, {S} made a feet-first jump into deep water.",
-          "A calm return to the surface and the side followed each assisted jump.",
-          "Jumping into deep water with help showed {S} gaining confidence.",
-          "{S} looked ready at the edge and jumped when the instructor gave the signal.",
-          "The assisted deep water jump was a real step forward for {S}."
+        term: "jumping into deep water with help",
+        did: [
+          "jumping in feet first, coming up calmly and returning to the side with help",
+          "showing courage by jumping into deep water with support"
         ],
-        critique: [
-          "{S} {is} still building confidence for the assisted jump, and a calm breath at the edge will help.",
-          "{S} will keep improving by jumping feet first with legs together.",
-          "{S} can look for the wall as soon as {S} comes back to the surface.",
-          "{S} {is} learning to stay calm after the jump, and having the instructor close will help.",
-          "{S} will return more safely by kicking steadily toward the side.",
-          "A helpful next step for {S} is to jump toward the instructor's support and then turn to the wall.",
-          "Practising from a sitting position first will help {S} feel ready to jump.",
-          "With help nearby, {S} can work on a controlled return to the surface.",
-          "Counting down together will help {S} jump with less hesitation.",
-          "{S} can build up with several short, supported jumps each lesson."
+        tip: [
+          "take a calm breath at the edge, then jump in feet first toward the instructor",
+          "turn toward the wall as soon as {he} come{s} up and kick to it"
         ] },
       { label: "Sideways entry wearing a PFD",
         group: "Entries and exits",
-        praise: [
-          "{S} entered the water sideways wearing a lifejacket, moving with control and staying calm.",
-          "{S} felt comfortable in the deeper water and entered sideways in a lifejacket with confidence.",
-          "A controlled sideways entry in a lifejacket was a highlight, and {S} moved safely after getting in.",
-          "Staying relaxed and in control, {S} did a sideways entry with a lifejacket on.",
-          "{S} sat at the edge, turned sideways and slid into deep water in a lifejacket with control.",
-          "{S} entered sideways with confidence, staying in control of {their} body.",
-          "A controlled sideways entry showed that {S} knows how to enter the water safely.",
-          "{S} slipped in sideways and stayed calm, ready for the next step.",
-          "{S} showed strong technique, holding the edge before lowering {their} body into the water.",
-          "{S} moved smoothly into the water sideways and came up with a smile."
+        term: "the sideways entry in a lifejacket",
+        did: [
+          "going in side-on with {their} body under control",
+          "doing up {their} lifejacket correctly and coming back up calmly"
         ],
-        critique: [
-          "{S} {is} still working on the sideways entry and {is} encouraged to practise at a calm pace, staying in control on the way in.",
-          "A helpful next step for {S} is to practise entering sideways in a lifejacket with the instructor close by.",
-          "{S} will keep improving by taking a calm moment at the edge and entering sideways slowly.",
-          "{S} {is} still learning the sideways entry, and sitting on the edge before turning will help.",
-          "{S} will keep improving by holding the wall with both hands while turning and lowering {their} body.",
-          "Practising each part slowly will help {S} stay in control on the way in.",
-          "{S} can build confidence by trying the sideways entry with the instructor close by.",
-          "A helpful next step for {S} is to take a calm breath before sliding in.",
-          "{S} {is} working toward a smooth sideways entry, and keeping {their} body close to the wall will help.",
-          "Taking {their} time at the edge will help {S} feel prepared for each entry."
+        tip: [
+          "do up the lifejacket on land, then enter sideways with {their} body under control",
+          "take a calm breath at the edge before going in sideways"
         ] },
       { label: "Tread water (15 sec.)",
         group: "Treading water and movement",
-        praise: [
-          "{S} treaded water for 15 seconds, staying upright with a steady kick and {their} mouth and nose above the water.",
-          "Staying upright and moving {their} hands in small circles, {S} treaded water for the full 15 seconds.",
-          "Fifteen steady seconds of treading water showed {S} building stamina and staying calm.",
-          "{S} treaded water with control for 15 seconds, keeping {their} head above the water the whole time.",
-          "{S} treaded water for 15 seconds with {their} head up and {their} body upright.",
-          "{S} kept a steady kick going and moved {their} hands in small circles.",
-          "Treading water for the full 15 seconds showed {S} building stamina and staying calm.",
-          "{S} kept {their} mouth and nose above the water without stopping.",
-          "{S} stayed relaxed in deep water and treaded water with control.",
-          "{S} held {their} spot steadily and breathed calmly throughout."
+        term: "treading water",
+        did: [
+          "keeping {their} head above the water for 15 seconds",
+          "staying upright with a steady kick and moving {their} hands for 15 seconds"
         ],
-        critique: [
-          "{S} {is} working on staying upright with {their} mouth and nose above the water while treading water for 15 seconds.",
-          "A helpful next step for {S} is to keep a steady kick going while moving {their} hands in small circles to stay up.",
-          "{S} will keep improving by breathing slowly and keeping {their} kick going, so {their} body stays upright and {their} head stays above the water.",
-          "{S} {is} still working on treading water, and keeping {their} body upright will help.",
-          "{S} will keep improving by kicking steadily while {their} hands make small circles.",
-          "Breathing slowly and calmly will help {S} save energy.",
-          "{S} can build stamina by treading water for a few seconds longer each lesson.",
-          "A helpful next step for {S} is to keep {their} mouth and nose above the water at all times.",
-          "{S} {is} working toward 15 seconds of steady treading water, and relaxing {their} shoulders will help.",
-          "Making the hand circles small and quick will help {S} stay up."
+        tip: [
+          "keep a steady kick going and move {their} hands in small circles to stay up",
+          "stay upright and breathe slowly to save energy while building up to 15 seconds"
         ] },
       { label: "Recovering an object from the bottom in chest-deep water",
         group: "Breathing and underwater",
-        praise: [
-          "{S} picked up an object from the bottom in chest-deep water, going under with control and coming back up calmly with it.",
-          "Going under the water in chest-deep water, {S} found the object on the bottom and came back up in control.",
-          "A successful object pick-up from chest-deep water showed {S} staying relaxed underwater and coming back up calmly.",
-          "{S} picked up an object from the pool bottom in chest-deep water, staying calm and in control from start to finish.",
-          "{S} took a breath, opened {their} eyes underwater and picked up the object from the bottom.",
-          "{S} went down in chest-deep water, found the object and came back up smoothly.",
-          "Recovering the object took focus, and {S} stayed relaxed underwater from start to finish.",
-          "{S} showed strong confidence underwater, reaching the bottom without hesitating.",
-          "{S} came back to the surface calmly with the object in hand.",
-          "{S} located the object quickly and returned to the surface in control."
+        term: "picking up an object from the bottom in chest-deep water",
+        did: [
+          "going under, grabbing the object and bringing it to the surface",
+          "staying calm underwater while reaching the bottom for the object"
         ],
-        critique: [
-          "{S} {is} working on taking a breath, going under with {their} eyes open and reaching down to pick up the object.",
-          "A helpful next step for {S} is to practise going fully under the water and blowing steady bubbles while looking for the object.",
-          "{S} will keep improving by staying relaxed underwater and coming back up to the surface calmly once {S} {has} the object.",
-          "{S} {is} still working on recovering the object, and opening {their} eyes underwater to find it will help.",
-          "{S} will keep improving by taking a big breath in before going down.",
-          "Bending {their} knees and reaching down will help {S} get to the bottom.",
-          "{S} can build skill by practising with an object in shallower water first.",
-          "A helpful next step for {S} is to keep {their} eyes on the object while reaching.",
-          "{S} {is} working toward collecting the object independently, and blowing a few bubbles on the way down will help.",
-          "Coming up slowly once {S} has the object will help {S} stay in control."
+        tip: [
+          "take a breath, bend {their} knees to get {their} whole body under and reach with {their} hand",
+          "keep {their} eyes open underwater to find the object before reaching for it"
         ] },
       { label: "Swim to Survive: wearing a PFD, jump into deep water, tread 30 sec., and swim/kick 15 m",
         group: "Fitness and sequences",
-        praise: [
-          "{S} finished the Swim to Survive sequence in a lifejacket, jumping into deep water, treading water for 30 seconds and swimming or kicking 15 m in order.",
-          "Wearing a lifejacket, {S} jumped into deep water, treaded water calmly for 30 seconds and travelled 15 m with a steady kick.",
-          "A deep-water jump, 30 seconds of treading water and a 15 m swim or kick all came together for {S} in a lifejacket, with calm control.",
-          "{S} stayed calm and in control through the Swim to Survive sequence, moving from a deep-water jump to treading water and then a 15 m swim in a lifejacket.",
-          "{S} linked the jump, the treading water and the swim in order while wearing a lifejacket.",
-          "{S} stayed calm from the deep-water jump through the 30 seconds of treading water.",
-          "Moving smoothly from treading water into a steady kick for 15 m showed {S} has stamina and control.",
-          "{S} showed strong determination, completing every part of the sequence in order.",
-          "{S} kept {their} head up, {their} body relaxed and {their} kick steady.",
-          "In a lifejacket, {S} handled each step calmly and finished with energy left."
+        term: "the Swim to Survive skills in a lifejacket",
+        did: [
+          "jumping into deep water, treading for 30 seconds and then covering 15 metres",
+          "completing all three parts in order without stopping"
         ],
-        critique: [
-          "{S} {is} working on linking each part of the Swim to Survive sequence in order: the jump, 30 seconds of treading water upright, then 15 m of swimming or kicking in a lifejacket.",
-          "A helpful next step for {S} is to change calmly from treading water straight into a steady kick over 15 m.",
-          "{S} will keep improving by keeping {their} mouth and nose above the water while treading for 30 seconds, then using a steady kick to cover the full 15 m.",
-          "{S} {is} still learning to link the three parts of Swim to Survive, and practising each part on its own first will help.",
-          "{S} will keep improving by keeping {their} mouth and nose above the water while treading.",
-          "Moving smoothly from treading water into a kick will help {S} keep {their} rhythm.",
-          "{S} can build stamina by repeating the sequence a few times each lesson.",
-          "A helpful next step for {S} is to take a calm breath between each part.",
-          "{S} {is} working toward a full, continuous sequence, and pacing {their} kick will help.",
-          "Practising the transition from treading water to swimming will help {S}."
+        tip: [
+          "stay calm while treading for 30 seconds, then go straight into swimming or kicking",
+          "save energy while treading so {he} can finish the full 15 metres in the lifejacket"
         ] },
       { label: "Flutter kick on front (7 m)",
         group: "Kicks",
-        praise: [
-          "{S} flutter kicked 7 m on {their} front with a steady rhythm.",
-          "{S} kicked from the hips on {their} front and kept {their} legs close together.",
-          "{S} kept {their} face down and {their} legs moving during the front kick.",
-          "{S} stayed flat near the surface while kicking 7 m on {their} front.",
-          "{S} made small, quick kicks on {their} front and travelled with control.",
-          "On {their} front, {S} kept a relaxed flutter kick going for 7 m.",
-          "The front flutter kick was a strength for {S}, who kept moving without stopping.",
-          "With a slight bend in the knees, {S} kicked smoothly on {their} front.",
-          "A steady kick on {their} front showed {S} growing in leg strength.",
-          "Blowing bubbles and kicking on {their} front, {S} moved forward confidently."
+        term: "the front flutter kick",
+        did: [
+          "keeping {their} legs moving steadily for 7 metres",
+          "staying flat on the water for the full 7 metres"
         ],
-        critique: [
-          "{S} {is} still working on the front flutter kick, and kicking from the hips instead of bending the knees deeply will help.",
-          "{S} will keep improving {their} front kick by keeping {their} face in the water so {their} legs stay high.",
-          "{S} can move further on {their} front with small, quick kicks and pointed toes.",
-          "{S} {is} building toward 7 m of kicking on {their} front, and keeping the kick going without pauses will help.",
-          "{S} will have a stronger front kick by keeping {their} ankles loose and floppy.",
-          "A helpful next step for {S} on the front kick is to blow bubbles while looking down.",
-          "To stay flat on {their} front, {S} can make small splashes with {their} feet at the surface.",
-          "Practising the front kick while holding the wall will help {S} feel the movement from the hips.",
-          "On {their} front, {S} can work on keeping both legs close together with only a slight bend in the knees.",
-          "{S} can try short lengths of front kicking with a kickboard before building up to 7 m."
+        tip: [
+          "kick from the hips with only a slight bend in the knees",
+          "keep {their} face in the water and make small, quick kicks near the surface"
         ] },
       { label: "Flutter kick on back (7 m)",
         group: "Kicks",
-        praise: [
-          "{S} flutter kicked 7 m on {their} back with a steady rhythm.",
-          "{S} kicked from the hips on {their} back and kept {their} ears in the water.",
-          "{S} kept {their} tummy up and {their} legs moving during the back kick.",
-          "{S} stayed flat near the surface while kicking 7 m on {their} back.",
-          "{S} made small, even kicks on {their} back and travelled with control.",
-          "On {their} back, {S} kept a relaxed flutter kick going for 7 m.",
-          "The back flutter kick was a strength for {S}, who kept moving without stopping.",
-          "With pointed toes, {S} kicked smoothly on {their} back.",
-          "A steady kick on {their} back showed {S} growing in leg strength.",
-          "Looking straight up and kicking on {their} back, {S} moved along confidently."
+        term: "the back flutter kick",
+        did: [
+          "keeping {their} legs moving steadily for 7 metres",
+          "keeping {their} ears in the water for the full 7 metres"
         ],
-        critique: [
-          "{S} {is} still working on the back flutter kick, and pushing {their} hips up toward the surface will help.",
-          "{S} will keep improving {their} back kick by resting {their} head back with {their} ears in the water.",
-          "{S} can move further on {their} back by kicking from the hips with pointed toes.",
-          "{S} {is} building toward 7 m of kicking on {their} back, and keeping the kick going without pauses will help.",
-          "{S} will have a stronger back kick by keeping {their} knees just under the surface.",
-          "A helpful next step for {S} on the back kick is to look straight up instead of at {their} feet.",
-          "To stay flat on {their} back, {S} can make the water bubble with {their} toes.",
-          "Practising the back kick with a floating aid held on {their} tummy will help {S} keep {their} hips high.",
-          "On {their} back, {S} can work on small, quick kicks with only a slight bend in the knees.",
-          "{S} can try short lengths of back kicking before building up to 7 m."
+        tip: [
+          "push {their} hips up and kick from the hips with {their} toes pointed",
+          "keep {their} knees just under the water and make small, quick kicks"
         ] },
       { label: "Flutter kick on side (5 m)",
         group: "Kicks",
-        praise: [
-          "{S} flutter kicked 5 m on {their} side with a steady rhythm.",
-          "{S} stayed balanced on {their} side and kicked from the hips.",
-          "{S} kept {their} bottom arm stretched ahead during the side kick.",
-          "{S} held a long, straight line while kicking 5 m on {their} side.",
-          "{S} rested {their} head on {their} arm and kept kicking smoothly on {their} side.",
-          "On {their} side, {S} kept a relaxed flutter kick going for 5 m.",
-          "The side flutter kick was a strength for {S}, who stayed balanced the whole way.",
-          "With {their} legs long, {S} kicked smoothly on {their} side.",
-          "A steady kick on {their} side showed {S} gaining balance and leg control.",
-          "Lying on {their} side with {their} face clear to breathe, {S} moved along with control."
+        term: "the side flutter kick",
+        did: [
+          "travelling 5 metres with {their} bottom arm stretched ahead",
+          "staying balanced on {their} side for the full 5 metres"
         ],
-        critique: [
-          "{S} {is} still working on the side flutter kick, and resting {their} ear on {their} bottom arm will help.",
-          "{S} will keep improving {their} side kick by keeping {their} bottom arm stretched out in front.",
-          "{S} can stay balanced on {their} side by keeping {their} top arm resting along {their} body.",
-          "{S} {is} building toward 5 m of kicking on {their} side, and keeping the kick going without pauses will help.",
-          "{S} will have a stronger side kick by kicking from the hips with legs passing close together.",
-          "A helpful next step for {S} on the side kick is to keep {their} body in one straight line.",
-          "To stop rolling off {their} side, {S} can keep one shoulder pointing to the ceiling.",
-          "Practising the side kick with one hand on a kickboard will help {S} find {their} balance.",
-          "On {their} side, {S} can work on pointing {their} toes and keeping only a slight bend in the knees.",
-          "{S} can try a short side glide first, then add the kick and build up to 5 m."
+        tip: [
+          "rest {their} ear on {their} bottom arm and keep {their} body in a straight line",
+          "kick from the hips and keep {their} top arm resting along {their} side"
         ] },
       { label: "Front glide kick into side glide kick (5 m)",
         group: "Kicks",
-        praise: [
-          "{S} moved smoothly from a front glide kick into a side glide kick over 5 m, staying stretched out long and straight.",
-          "A controlled change from front glide kick to side glide kick over 5 m showed {S} keeping a steady kick.",
-          "Over 5 m, {S} kept a steady flutter kick from the hips while turning from {their} front onto {their} side with control.",
-          "{S} combined a front glide kick and a side glide kick for 5 m, staying relaxed and balanced throughout.",
-          "{S} glided on the front, rolled onto {their} side and kept kicking for 5 m.",
-          "{S} stayed long and straight while turning smoothly from the front to the side.",
-          "A smooth change from front to side showed {S} has solid balance and a steady kick.",
-          "{S} kept {their} legs moving from the hips as {S} rolled onto {their} side.",
-          "{S} showed strong control, linking the two glides together.",
-          "{S} stayed relaxed throughout and held a steady kick for the whole distance."
+        term: "the front glide kick into side glide kick",
+        did: [
+          "starting on {their} front and rolling smoothly onto {their} side over 5 metres",
+          "holding each position while {their} legs kept working for 5 metres"
         ],
-        critique: [
-          "{S} {is} working on staying stretched out long and straight, and kicking from the hips with a slight bend in the knees as {S} rolls from front onto side.",
-          "A helpful next step for {S} is to practise each position on its own before joining them together over 5 m.",
-          "{S} will keep improving by keeping {their} kick going and {their} body long and straight while changing from the front glide to the side glide.",
-          "{S} {is} still learning to link the front glide and side glide, and practising each one on its own first will help.",
-          "{S} will keep improving by keeping {their} body long and straight while rolling.",
-          "Kicking from the hips with a slight bend in the knees will help {S} keep moving.",
-          "{S} can build confidence by rolling slowly onto {their} side.",
-          "A helpful next step for {S} is to keep {their} kick going through the whole change.",
-          "{S} {is} working toward a smooth change between positions, and staying relaxed will help.",
-          "Resting {their} ear on {their} shoulder will help {S} stay balanced on {their} side."
+        tip: [
+          "hold each position for 3 seconds, breathing out on {their} front and in on {their} side",
+          "keep kicking while {he} roll{s} from {their} front to {their} side"
         ] },
       { label: "Back glide kick with shoulder roll (5 m)",
         group: "Kicks",
-        praise: [
-          "{S} swam a back glide kick with a smooth shoulder roll over 5 m, keeping {their} ears in the water and {their} kick steady.",
-          "Staying relaxed on {their} back, {S} rolled {their} shoulders with control while kicking steadily for 5 m.",
-          "A steady back glide kick with a shoulder roll over 5 m showed {S} pushing {their} hips up and kicking with a slight bend in the knees.",
-          "{S} combined a relaxed shoulder roll with a steady kick on {their} back for 5 m.",
-          "{S} swam 5 m of back glide kick with a smooth shoulder roll and {their} ears in the water.",
-          "{S} kept {their} hips up and {their} kick steady while rolling {their} shoulders.",
-          "Staying relaxed on the back, {S} rolled {their} shoulders with control.",
-          "{S} pushed {their} tummy up and kicked with a slight bend in the knees.",
-          "{S} showed strong balance, with a still head and a smooth shoulder roll.",
-          "{S} made the shoulder roll look natural and moved steadily across the pool."
+        term: "the back glide kick with shoulder roll",
+        did: [
+          "lifting each shoulder out of the water in turn over 5 metres",
+          "staying on course while {their} shoulders took turns rolling"
         ],
-        critique: [
-          "{S} {is} working on pushing {their} hips up and kicking with a slight bend in the knees, pointing {their} toes, while rolling {their} shoulders on the back glide.",
-          "A helpful next step for {S} is to stay still with {their} ears in the water before adding the shoulder roll.",
-          "{S} will keep improving by pushing {their} tummy up to the surface and keeping {their} kick going so {their} body stays close to the top of the water.",
-          "{S} {is} still learning the shoulder roll, and staying still with {their} ears in the water first will help.",
-          "{S} will keep improving by pushing {their} hips up toward the surface.",
-          "Pointing {their} toes will help {S} kick smoothly on the back.",
-          "{S} can build skill by adding the shoulder roll once the kick is steady.",
-          "A helpful next step for {S} is to keep {their} head still while {their} shoulders roll.",
-          "{S} {is} working toward a smooth shoulder roll, and a steady kick will help.",
-          "Looking up at the ceiling will help {S} keep {their} head back and {their} body flat."
+        tip: [
+          "roll one shoulder out of the water, then the other, while {their} head stays still",
+          "keep {their} kick going steadily while {their} shoulders roll"
         ] },
       { label: "Front crawl (5 m) wearing a PFD",
         group: "Strokes and swimming",
-        praise: [
-          "{S} swam 5 m of front crawl wearing a lifejacket, using one arm after the other and a steady flutter kick.",
-          "Wearing a lifejacket, {S} kept {their} face in the water, blew bubbles and kicked from the hips with a slight bend in the knees over 5 m of front crawl.",
-          "Front crawl over 5 m in a lifejacket went well, as {S} kept {their} arms moving one after the other and {their} kick steady.",
-          "{S} showed improving front crawl, travelling 5 m in a lifejacket with a relaxed body and a steady flutter kick.",
-          "{S} swam 5 m of front crawl in a lifejacket with {their} face in the water and bubbles flowing.",
-          "{S} reached forward with one arm after the other and kept a steady flutter kick.",
-          "Front crawl in a lifejacket looked smooth for {S}, who stayed relaxed.",
-          "{S} kicked from the hips with a slight bend in the knees and moved steadily forward.",
-          "{S} showed strong coordination, using {their} arms and legs together.",
-          "{S} kept {their} body flat and moved across the pool without stopping."
+        term: "front crawl in a lifejacket",
+        did: [
+          "reaching with one arm after the other for 5 metres",
+          "keeping {their} legs and arms working together for 5 metres"
         ],
-        critique: [
-          "{S} {is} working on kicking from the hips with a slight bend in the knees, looking down and blowing bubbles while swimming front crawl in a lifejacket.",
-          "A helpful next step for {S} is to keep {their} arms moving one after the other without stopping, along with a steady flutter kick.",
-          "{S} will keep improving by keeping {their} face in the water and {their} kick going the whole way.",
-          "{S} {is} still learning front crawl in a lifejacket, and keeping {their} face in the water will help.",
-          "{S} will keep improving by reaching forward with one arm after the other.",
-          "Kicking from the hips with a slight bend in the knees will help {S} move forward.",
-          "{S} can build skill by practising the arm movements while standing in shallow water.",
-          "A helpful next step for {S} is to blow bubbles steadily while {their} face is in the water.",
-          "{S} {is} working toward smooth front crawl, and keeping {their} legs close to the surface will help.",
-          "Looking down at the bottom will help {S} keep {their} body flat."
+        tip: [
+          "reach forward with one arm after the other while {their} legs keep kicking",
+          "put {their} face in the water and kick from the hips while swimming in the lifejacket"
         ] },
       { label: "Interval training: 4 x 5 m flutter kick with 20 sec. rests",
         group: "Fitness and sequences",
-        praise: [
-          "{S} did four 5 m flutter kicks with 20-second rests in between, keeping a strong, steady kick each time.",
-          "Interval training showed {S} kicking steadily through all four 5 m rounds and resting calmly during each 20-second break.",
-          "A steady flutter kick over four rounds of 5 m, with 20-second rests in between, was a highlight for {S}.",
-          "{S} stayed focused and kept {their} kick steady through all four rounds of 5 m flutter kick with 20-second rests.",
-          "{S} kicked four rounds of 5 m and rested calmly between each one.",
-          "{S} kept {their} kick strong and even from the first round to the fourth.",
-          "Using the 20-second rests to breathe, {S} was ready for each new round.",
-          "{S} showed strong focus, repeating the kick with the same effort every time.",
-          "{S} paced the rounds well and did not slow down at the end.",
-          "{S} stayed relaxed during the rests and kicked with energy."
+        term: "the flutter kick interval set",
+        did: [
+          "finishing all 4 rounds of 5 metres with 20 second rests",
+          "staying just as steady on the last round as the first"
         ],
-        critique: [
-          "{S} {is} working on keeping the same steady flutter kick on every 5 m round, kicking from the hips with a slight bend in the knees.",
-          "A helpful next step for {S} is to use each 20-second rest to breathe calmly and get ready for the next round.",
-          "{S} will keep improving by pacing {their} kick so it stays steady from the first round to the fourth, rather than starting fast and slowing down.",
-          "{S} {is} still working on keeping the kick even across all four rounds, and starting at a steady pace will help.",
-          "{S} will keep improving by kicking from the hips with a slight bend in the knees.",
-          "Using the rest to breathe slowly will help {S} feel ready for the next round.",
-          "{S} can build stamina by pacing {their} effort across the four rounds.",
-          "A helpful next step for {S} is to keep {their} face in the water and blow bubbles while kicking.",
-          "{S} {is} working toward four even rounds, and not starting too fast will help.",
-          "Counting each round will help {S} keep track."
+        tip: [
+          "start at a pace {he} can keep for all 4 rounds",
+          "use each 20 second rest to catch {their} breath, then kick steadily from the hips"
         ] },
       { label: "Water Smart message: Wear a Lifejacket",
         group: "Safety, rescue and first aid",
-        praise: [
-          "{S} joined in the Water Smart talk about wearing a lifejacket and showed an understanding of why it keeps swimmers safe around water.",
-          "Taking part in the Water Smart message to wear a lifejacket, {S} shared ideas and knew when a lifejacket should be worn.",
-          "A thoughtful contribution to the Wear a Lifejacket message showed {S} understands how a lifejacket helps near water.",
-          "{S} listened carefully and joined in the Water Smart message about wearing a lifejacket, answering questions with confidence.",
-          "{S} listened carefully to the Wear a Lifejacket message and shared why it matters.",
-          "{S} answered questions about lifejackets with confidence and clear ideas.",
-          "Joining in the discussion showed that {S} knows when a lifejacket should be worn.",
-          "{S} showed strong understanding, explaining how a lifejacket helps near water.",
-          "{S} took part eagerly and gave thoughtful answers during the talk.",
-          "{S} made a clear link between wearing a lifejacket and staying safe."
+        term: "the Wear a Lifejacket safety message",
+        did: [
+          "explaining when to wear a lifejacket and how it should fit",
+          "joining in our talk about why everyone should wear a lifejacket in a boat"
         ],
-        critique: [
-          "{S} {is} working on joining in the Water Smart message about wearing a lifejacket by listening closely and sharing one reason a lifejacket keeps swimmers safe.",
-          "A helpful next step for {S} is to talk with family about when a lifejacket should be worn near water.",
-          "{S} will keep improving by answering questions about lifejackets and describing in {their} own words why a lifejacket matters.",
-          "{S} {is} still getting used to the Wear a Lifejacket message, and listening for the main idea will help.",
-          "{S} will keep improving by sharing one reason a lifejacket is important.",
-          "Talking with family about when to wear a lifejacket will help {S} remember.",
-          "{S} can build understanding by describing a time a lifejacket would be needed.",
-          "A helpful next step for {S} is to answer a question during the safety talk.",
-          "{S} {is} working toward joining in every Water Smart message, and watching for lifejackets near water will help.",
-          "Looking for lifejackets on boats and docks will help {S} connect the message to real life."
+        tip: [
+          "explain how to check that a lifejacket fits properly",
+          "talk with family about who should wear a lifejacket in a boat"
         ] }
     ]
   },
@@ -768,393 +333,168 @@ Object.assign(LEVEL_DATA, {
     skills: [
       { label: "Jump into deep water, return, and exit",
         group: "Entries and exits",
-        praise: [
-          "{S} jumped into deep water, came back up to the surface calmly and swam back to the side to climb out safely.",
-          "A confident jump into deep water was followed by a calm return to the surface and a safe exit, with {S} staying relaxed throughout.",
-          "Jumping into deep water, {S} came up with control, swam to the side and climbed out independently.",
-          "{S} jumped into deep water, returned to the side and climbed out safely, showing confidence and control.",
-          "{S} jumped into deep water, surfaced calmly and swam to the side before climbing out.",
-          "{S} stayed relaxed after the jump and kept {their} head above the water.",
-          "A confident jump, a calm return and a safe exit showed {S} has control in deep water.",
-          "{S} climbed out independently with a steady, careful movement.",
-          "{S} showed strong confidence in the deep end from the jump to the exit.",
-          "{S} handled each step in order and finished the exit safely."
+        term: "jumping into deep water and getting back out",
+        did: [
+          "jumping in feet first, swimming back to the side and climbing out",
+          "coming up calmly after the jump and getting out safely on {their} own"
         ],
-        critique: [
-          "{S} {is} working on jumping into deep water with control, swimming or kicking steadily back to the side and climbing out without rushing.",
-          "A helpful next step for {S} is to come back up to the surface calmly and then keep a steady kick going to the side.",
-          "{S} will keep improving by staying relaxed after the jump, keeping {their} head above the water and kicking steadily to the side before climbing out.",
-          "{S} {is} still building confidence in deep water, and taking a calm breath before the jump will help.",
-          "{S} will keep improving by kicking steadily to the side after surfacing.",
-          "Using both hands on the wall will help {S} climb out safely.",
-          "{S} can build skill by practising each step slowly.",
-          "A helpful next step for {S} is to look at the wall as soon as {S} comes up.",
-          "{S} {is} working toward an independent exit, and bringing one knee up at a time will help.",
-          "Keeping {their} head above the water while kicking will help {S} stay in control."
+        tip: [
+          "turn to the wall as soon as {he} surface{s} and kick steadily back",
+          "use both hands on the edge and bring one knee up at a time to climb out"
         ] },
       { label: "Sideways entry",
         group: "Entries and exits",
-        praise: [
-          "{S} did a sideways entry into the water with control, staying balanced and coming back up calmly.",
-          "A confident sideways entry showed {S} entering the water with control and finding {their} balance quickly.",
-          "Entering sideways, {S} stayed relaxed and in control from the edge to the surface.",
-          "{S} looked confident on the sideways entry and stayed calm once in the water.",
-          "{S} sat at the edge, turned and slid into the water sideways with control.",
-          "{S} stayed balanced during the entry and surfaced calmly.",
-          "A controlled sideways entry showed that {S} knows how to enter the water safely.",
-          "{S} held the edge with both hands and lowered {their} body into the water.",
-          "{S} showed strong confidence, entering sideways without hesitating.",
-          "{S} moved smoothly into the water and looked relaxed afterward."
+        term: "the sideways entry into deep water",
+        did: [
+          "going in side-on and coming back up with control",
+          "leaning in side-on with confidence"
         ],
-        critique: [
-          "{S} {is} working on entering sideways with control, taking a moment to feel ready and staying calm coming back up to the surface.",
-          "A helpful next step for {S} is to practise a slow, controlled sideways entry followed by a relaxed return to the surface.",
-          "{S} will keep improving by moving carefully during the sideways entry and staying relaxed once in the water.",
-          "{S} {is} still learning the sideways entry, and holding the edge with both hands will help.",
-          "{S} will keep improving by lowering {their} body into the water slowly.",
-          "Taking a moment to feel ready will help {S} stay in control.",
-          "{S} can build confidence by practising the entry with the instructor close by.",
-          "A helpful next step for {S} is to take a calm breath before entering.",
-          "{S} {is} working toward a smooth entry, and keeping {their} body close to the wall will help.",
-          "Looking at the water rather than the wall will help {S} stay balanced."
+        tip: [
+          "take a breath before going in sideways and stay calm while coming back up",
+          "practise from a sitting position at the edge before trying it from higher up"
         ] },
       { label: "Tread water (30 sec.)",
         group: "Treading water and movement",
-        praise: [
-          "{S} treaded water for a full 30 seconds, staying upright with a steady kick and {their} mouth and nose above the water.",
-          "Thirty seconds of calm, steady treading water showed {S} moving {their} hands in small circles and keeping a steady kick to hold {their} spot.",
-          "Keeping {their} head above the water for 30 seconds, {S} showed improved stamina and stayed relaxed and upright.",
-          "{S} treaded water for 30 seconds with relaxed breathing and a steady kick.",
-          "{S} treaded water for 30 seconds with {their} head up and {their} body upright.",
-          "{S} kept a steady kick going and moved {their} hands in small circles.",
-          "Treading water for the full 30 seconds showed {S} building stamina and staying calm.",
-          "{S} kept {their} mouth and nose above the water without stopping.",
-          "{S} stayed relaxed in deep water and treaded water with control.",
-          "{S} held {their} spot steadily and breathed calmly throughout."
+        term: "treading water",
+        did: [
+          "keeping {their} head above the water for 30 seconds",
+          "staying upright with a steady kick and moving {their} hands for 30 seconds"
         ],
-        critique: [
-          "{S} {is} working on treading water for the full 30 seconds by staying upright, keeping {their} mouth and nose above the water and kicking steadily.",
-          "A helpful next step for {S} is to move {their} hands in small circles to stay up, along with a steady kick.",
-          "{S} will keep improving by breathing slowly and steadily while treading water so {their} head stays above the water from start to finish.",
-          "{S} {is} still building stamina for treading water, and keeping {their} body upright will help.",
-          "{S} will keep improving by kicking steadily while {their} hands make small circles.",
-          "Breathing slowly and calmly will help {S} save energy.",
-          "{S} can build stamina by treading water for a few seconds longer each lesson.",
-          "A helpful next step for {S} is to keep {their} mouth and nose above the water at all times.",
-          "{S} {is} working toward a full 30 seconds, and relaxing {their} shoulders will help.",
-          "Making the hand circles small and quick will help {S} stay up."
+        tip: [
+          "keep a steady kick going and move {their} hands in small circles to stay up",
+          "stay upright and breathe slowly to save energy while building up to 30 seconds"
         ] },
       { label: "Recovering an object from the bottom in water just above head height",
         group: "Breathing and underwater",
-        praise: [
-          "{S} went down in water just above head height, picked up an object from the bottom and came back up to the surface with control.",
-          "Calm and relaxed underwater, {S} found the object on the pool bottom in water just above head height and brought it up safely.",
-          "A successful object pick-up from water just above head height showed {S} going fully under the water and coming back up in control.",
-          "{S} showed comfort underwater by collecting an object from the bottom in water just above head height and returning to the surface calmly.",
-          "{S} took a breath, opened {their} eyes underwater and picked up the object from the bottom.",
-          "{S} went down in water just above head height, found the object and came back up smoothly.",
-          "Recovering the object took focus, and {S} stayed relaxed underwater from start to finish.",
-          "{S} showed strong confidence underwater, reaching the bottom without hesitating.",
-          "{S} came back to the surface calmly with the object in hand.",
-          "{S} located the object quickly and returned to the surface in control."
+        term: "picking up an object from the bottom in deeper water",
+        did: [
+          "going down in water just over {their} head and bringing up the object",
+          "reaching the bottom in deeper water and returning to the surface with the object"
         ],
-        critique: [
-          "{S} {is} working on taking a breath, going under with {their} eyes open and reaching the bottom to collect the object before coming up.",
-          "A helpful next step for {S} is to practise going fully under the water while blowing out steadily.",
-          "{S} will keep improving by staying relaxed while looking for the object and coming back up calmly once {S} {has} it.",
-          "{S} {is} still working on recovering the object, and opening {their} eyes underwater to find it will help.",
-          "{S} will keep improving by taking a big breath in before going down.",
-          "Heading down head first or feet first with control will help {S} get to the bottom.",
-          "{S} can build skill by practising with an object in shallower water first.",
-          "A helpful next step for {S} is to keep {their} eyes on the object while reaching.",
-          "{S} {is} working toward collecting the object independently, and blowing bubbles on the way down will help.",
-          "Coming up slowly once {S} has the object will help {S} stay in control."
+        tip: [
+          "take a breath and go down feet first or head first with control to reach the bottom",
+          "keep {their} eyes open to spot the object, grab it and push off the bottom to come up"
         ] },
       { label: "Swim to Survive: jump into deep water, tread 15 sec., and swim/kick 10 m",
         group: "Fitness and sequences",
-        praise: [
-          "{S} finished the Swim to Survive sequence by jumping into deep water, treading water for 15 seconds and swimming or kicking 10 m.",
-          "Moving calmly from a deep-water jump to treading water and then a 10 m swim or kick, {S} showed control and confidence.",
-          "A jump, 15 seconds of treading water and a 10 m swim or kick all came together for {S} in order, with a steady kick.",
-          "{S} showed stamina and calm in the Swim to Survive sequence, finishing all three parts in order.",
-          "{S} jumped into deep water, treaded water for 15 seconds and swam 10 m without stopping.",
-          "{S} stayed calm through every part of the sequence and moved smoothly from one to the next.",
-          "Finishing the Swim to Survive sequence in order showed {S} has stamina and control.",
-          "{S} showed strong determination, completing the whole sequence.",
-          "{S} kept {their} head up, {their} body relaxed and {their} kick steady.",
-          "{S} handled each step calmly and finished with energy left."
+        term: "the Swim to Survive skills",
+        did: [
+          "jumping into deep water, treading for 15 seconds and swimming or kicking 10 metres",
+          "completing the jump, tread and 10 metre swim without stopping"
         ],
-        critique: [
-          "{S} {is} working on doing each part of the Swim to Survive sequence in order, treading water upright for 15 seconds before swimming or kicking 10 m.",
-          "A helpful next step for {S} is to change smoothly from treading water into a steady kick over 10 m.",
-          "{S} will keep improving by keeping {their} mouth and nose above the water while treading and pacing {their} kick so it stays steady for the full 10 m.",
-          "{S} {is} still learning to link the three parts of Swim to Survive, and practising each part on its own first will help.",
-          "{S} will keep improving by keeping {their} mouth and nose above the water while treading.",
-          "Moving smoothly from treading water into a steady kick will help {S} keep {their} rhythm.",
-          "{S} can build stamina by repeating the sequence a few times each lesson.",
-          "A helpful next step for {S} is to take a calm breath between each part.",
-          "{S} {is} working toward a full, continuous sequence, and pacing {their} kick will help.",
-          "Practising the transition from treading water to swimming will help {S}."
+        tip: [
+          "tread calmly for the full 15 seconds, then start swimming without holding the wall",
+          "practise swimming 10 metres on its own to build up stamina"
         ] },
       { label: "Flutter kick on front (10 m)",
         group: "Kicks",
-        praise: [
-          "{S} flutter kicked 10 m on {their} front with a steady rhythm.",
-          "{S} kicked from the hips on {their} front and kept {their} legs close together.",
-          "{S} kept {their} face down and {their} legs moving during the front kick.",
-          "{S} stayed flat near the surface while kicking 10 m on {their} front.",
-          "{S} made small, quick kicks on {their} front and travelled with control.",
-          "On {their} front, {S} kept a relaxed flutter kick going for 10 m.",
-          "The front flutter kick was a strength for {S}, who kept moving without stopping.",
-          "With a slight bend in the knees, {S} kicked smoothly on {their} front.",
-          "A steady kick on {their} front showed {S} growing in leg strength.",
-          "Blowing bubbles and kicking on {their} front, {S} moved forward confidently."
+        term: "the front flutter kick",
+        did: [
+          "keeping {their} legs moving steadily for 10 metres",
+          "staying flat on the water for the full 10 metres"
         ],
-        critique: [
-          "{S} {is} still working on the front flutter kick, and kicking from the hips instead of bending the knees deeply will help.",
-          "{S} will keep improving {their} front kick by keeping {their} face in the water so {their} legs stay high.",
-          "{S} can move further on {their} front with small, quick kicks and pointed toes.",
-          "{S} {is} building toward 10 m of kicking on {their} front, and keeping the kick going without pauses will help.",
-          "{S} will have a stronger front kick by keeping {their} ankles loose and floppy.",
-          "A helpful next step for {S} on the front kick is to blow bubbles while looking down.",
-          "To stay flat on {their} front, {S} can make small splashes with {their} feet at the surface.",
-          "Practising the front kick while holding the wall will help {S} feel the movement from the hips.",
-          "On {their} front, {S} can work on keeping both legs close together with only a slight bend in the knees.",
-          "{S} can try short lengths of front kicking with a kickboard before building up to 10 m."
+        tip: [
+          "kick from the hips with only a slight bend in the knees",
+          "keep {their} face in the water and make small, quick kicks near the surface"
         ] },
       { label: "Flutter kick on back (10 m)",
         group: "Kicks",
-        praise: [
-          "{S} flutter kicked 10 m on {their} back with a steady rhythm.",
-          "{S} kicked from the hips on {their} back and kept {their} ears in the water.",
-          "{S} kept {their} tummy up and {their} legs moving during the back kick.",
-          "{S} stayed flat near the surface while kicking 10 m on {their} back.",
-          "{S} made small, even kicks on {their} back and travelled with control.",
-          "On {their} back, {S} kept a relaxed flutter kick going for 10 m.",
-          "The back flutter kick was a strength for {S}, who kept moving without stopping.",
-          "With pointed toes, {S} kicked smoothly on {their} back.",
-          "A steady kick on {their} back showed {S} growing in leg strength.",
-          "Looking straight up and kicking on {their} back, {S} moved along confidently."
+        term: "the back flutter kick",
+        did: [
+          "keeping {their} legs moving steadily for 10 metres",
+          "keeping {their} ears in the water for the full 10 metres"
         ],
-        critique: [
-          "{S} {is} still working on the back flutter kick, and pushing {their} hips up toward the surface will help.",
-          "{S} will keep improving {their} back kick by resting {their} head back with {their} ears in the water.",
-          "{S} can move further on {their} back by kicking from the hips with pointed toes.",
-          "{S} {is} building toward 10 m of kicking on {their} back, and keeping the kick going without pauses will help.",
-          "{S} will have a stronger back kick by keeping {their} knees just under the surface.",
-          "A helpful next step for {S} on the back kick is to look straight up instead of at {their} feet.",
-          "To stay flat on {their} back, {S} can make the water bubble with {their} toes.",
-          "Practising the back kick with a floating aid held on {their} tummy will help {S} keep {their} hips high.",
-          "On {their} back, {S} can work on small, quick kicks with only a slight bend in the knees.",
-          "{S} can try short lengths of back kicking before building up to 10 m."
+        tip: [
+          "push {their} hips up and kick from the hips with {their} toes pointed",
+          "keep {their} knees just under the water and make small, quick kicks"
         ] },
       { label: "Flutter kick on side (7 m)",
         group: "Kicks",
-        praise: [
-          "{S} flutter kicked 7 m on {their} side with a steady rhythm.",
-          "{S} stayed balanced on {their} side and kicked from the hips.",
-          "{S} kept {their} bottom arm stretched ahead during the side kick.",
-          "{S} held a long, straight line while kicking 7 m on {their} side.",
-          "{S} rested {their} head on {their} arm and kept kicking smoothly on {their} side.",
-          "On {their} side, {S} kept a relaxed flutter kick going for 7 m.",
-          "The side flutter kick was a strength for {S}, who stayed balanced the whole way.",
-          "With {their} legs long, {S} kicked smoothly on {their} side.",
-          "A steady kick on {their} side showed {S} gaining balance and leg control.",
-          "Lying on {their} side with {their} face clear to breathe, {S} moved along with control."
+        term: "the side flutter kick",
+        did: [
+          "travelling 7 metres with {their} bottom arm stretched ahead",
+          "staying balanced on {their} side for the full 7 metres"
         ],
-        critique: [
-          "{S} {is} still working on the side flutter kick, and resting {their} ear on {their} bottom arm will help.",
-          "{S} will keep improving {their} side kick by keeping {their} bottom arm stretched out in front.",
-          "{S} can stay balanced on {their} side by keeping {their} top arm resting along {their} body.",
-          "{S} {is} building toward 7 m of kicking on {their} side, and keeping the kick going without pauses will help.",
-          "{S} will have a stronger side kick by kicking from the hips with legs passing close together.",
-          "A helpful next step for {S} on the side kick is to keep {their} body in one straight line.",
-          "To stop rolling off {their} side, {S} can keep one shoulder pointing to the ceiling.",
-          "Practising the side kick with one hand on a kickboard will help {S} find {their} balance.",
-          "On {their} side, {S} can work on pointing {their} toes and keeping only a slight bend in the knees.",
-          "{S} can try a short side glide first, then add the kick and build up to 7 m."
+        tip: [
+          "rest {their} ear on {their} bottom arm and keep {their} body in a straight line",
+          "kick from the hips and keep {their} top arm resting along {their} side"
         ] },
       { label: "Front glide kick into side glide kick (7 m)",
         group: "Kicks",
-        praise: [
-          "{S} moved smoothly from a front glide kick into a side glide kick over 7 m, kicking steadily and staying stretched out long and straight.",
-          "Over 7 m, {S} turned from {their} front onto {their} side with a smooth change, kicking from the hips and staying long and straight.",
-          "Staying balanced and relaxed, {S} linked a front glide kick and a side glide kick together for 7 m.",
-          "{S} kept a steady, controlled kick going from front glide to side glide over the full 7 m.",
-          "{S} glided on the front, rolled onto {their} side and kept kicking for 7 m.",
-          "{S} stayed long and straight while turning smoothly from the front to the side.",
-          "A smooth change from front to side showed {S} has balance and a steady kick.",
-          "{S} kept {their} legs moving from the hips as {S} rolled onto {their} side.",
-          "{S} showed strong control, linking the two glides together over the full distance.",
-          "{S} stayed relaxed throughout and held a steady kick for 7 m."
+        term: "the front glide kick into side glide kick",
+        did: [
+          "starting on {their} front and rolling smoothly onto {their} side over 7 metres",
+          "holding each position while {their} legs kept working for 7 metres"
         ],
-        critique: [
-          "{S} {is} working on staying long and straight and kicking from the hips with a slight bend in the knees while moving from the front glide onto the side.",
-          "A helpful next step for {S} is to practise the change from front to side slowly before building up to the full 7 m.",
-          "{S} will keep improving by keeping {their} kick going through the whole change from front to side and staying relaxed for 7 m.",
-          "{S} {is} still learning to link the front glide and side glide, and practising each on its own first will help.",
-          "{S} will keep improving by keeping {their} body long and straight while rolling.",
-          "Kicking from the hips with a slight bend in the knees will help {S} keep moving.",
-          "{S} can build confidence by rolling slowly onto {their} side.",
-          "A helpful next step for {S} is to keep {their} kick going through the whole change.",
-          "{S} {is} working toward a smooth change between positions, and staying relaxed will help.",
-          "Resting {their} ear on {their} shoulder will help {S} stay balanced on {their} side."
+        tip: [
+          "hold each position for 3 seconds, breathing out on {their} front and in on {their} side",
+          "keep kicking while {he} roll{s} from {their} front to {their} side"
         ] },
       { label: "Back glide kick with shoulder roll (7 m)",
         group: "Kicks",
-        praise: [
-          "{S} swam a back glide kick with a shoulder roll over 7 m, keeping {their} ears in the water and a steady kick.",
-          "Staying relaxed and close to the top of the water, {S} rolled {their} shoulders smoothly while kicking on {their} back for 7 m.",
-          "A strong back glide kick over 7 m showed {S} pushing {their} hips up and kicking with a slight bend in the knees.",
-          "{S} combined a controlled shoulder roll with a steady back kick for the full 7 m.",
-          "{S} swam 7 m of back glide kick with a smooth shoulder roll and {their} ears in the water.",
-          "{S} kept {their} hips up and {their} kick steady while rolling {their} shoulders.",
-          "Staying relaxed on the back, {S} rolled {their} shoulders with control.",
-          "{S} pushed {their} tummy up and kicked with a slight bend in the knees.",
-          "{S} showed strong balance, with a still head and a smooth shoulder roll.",
-          "{S} made the shoulder roll look natural and moved steadily across the pool."
+        term: "the back glide kick with shoulder roll",
+        did: [
+          "lifting each shoulder out of the water in turn over 7 metres",
+          "staying on course while {their} shoulders took turns rolling"
         ],
-        critique: [
-          "{S} {is} working on pushing {their} hips up and kicking with a slight bend in the knees, pointing {their} toes, through the whole back glide with shoulder roll.",
-          "A helpful next step for {S} is to push {their} tummy up to the surface to keep {their} body as close to the top of the water as possible over 7 m.",
-          "{S} will keep improving by staying relaxed with {their} ears in the water and keeping {their} kick going while rolling {their} shoulders.",
-          "{S} {is} still learning the back glide with shoulder roll, and staying still with {their} ears in the water first will help.",
-          "{S} will keep improving by pushing {their} hips up toward the surface.",
-          "Pointing {their} toes will help {S} kick smoothly on the back.",
-          "{S} can build skill by adding the shoulder roll once the kick is steady.",
-          "A helpful next step for {S} is to keep {their} head still while {their} shoulders roll.",
-          "{S} {is} working toward 7 m of smooth shoulder rolls, and a steady kick will help.",
-          "Looking up at the ceiling will help {S} keep {their} head back."
+        tip: [
+          "roll one shoulder out of the water, then the other, while {their} head stays still",
+          "keep {their} kick going steadily while {their} shoulders roll"
         ] },
       { label: "Whip kick in a vertical position (30 sec.) with aid",
         group: "Kicks",
-        praise: [
-          "{S} did a whip kick upright for 30 seconds with a floating aid, keeping {their} feet flexed and kicking {their} ankles out and back.",
-          "Keeping {their} feet flexed, {S} did 30 seconds of upright whip kick with a floating aid and did not flutter kick in between.",
-          "A steady upright whip kick was held for the full 30 seconds with a floating aid, showing {S} building coordination and control.",
-          "{S} stayed upright and kept {their} whip kick controlled for 30 seconds with a floating aid.",
-          "{S} held an upright whip kick for 30 seconds, using a floating aid and keeping {their} feet flexed.",
-          "{S} kicked {their} ankles out and back and stayed in one spot.",
-          "A controlled whip kick showed {S} is building coordination and balance.",
-          "{S} did not flutter kick between whip kicks and kept {their} movements even.",
-          "{S} showed strong focus, keeping the same rhythm for the full time.",
-          "{S} stayed upright and relaxed throughout the kick."
+        term: "the whip kick in an upright position",
+        did: [
+          "staying upright for 30 seconds with both legs moving together",
+          "using a floating aid and keeping a steady rhythm for 30 seconds"
         ],
-        critique: [
-          "{S} {is} working on keeping {their} feet flexed and kicking {their} ankles out and back, without flutter kicking in between.",
-          "A helpful next step for {S} is to practise slow, controlled whip kicks while staying upright with a floating aid for 30 seconds.",
-          "{S} will keep improving by keeping {their} feet flexed on every whip kick and finishing each kick long and straight before starting the next.",
-          "{S} {is} still learning the whip kick, and keeping {their} feet flexed will help.",
-          "{S} will keep improving by kicking {their} ankles out and then back together.",
-          "Finishing each kick long and straight will help {S} get more power.",
-          "{S} can build skill by practising slowly while holding the wall.",
-          "A helpful next step for {S} is to avoid flutter kicking in between each whip kick.",
-          "{S} {is} working toward 30 seconds of steady whip kick, and keeping {their} body upright will help.",
-          "Practising the leg movement while sitting at the pool edge will help {S}."
+        tip: [
+          "bring {their} heels up toward {their} bottom with knees apart and feet wider than knees",
+          "move both legs at the same time and do not flutter kick between whip kicks"
         ] },
       { label: "Front crawl (5 m)",
         group: "Strokes and swimming",
-        praise: [
-          "{S} swam 5 m of front crawl with one arm after the other and a steady flutter kick, keeping {their} face in the water.",
-          "Kicking from the hips with a slight bend in the knees and blowing bubbles, {S} swam 5 m of front crawl with control.",
-          "A relaxed, steady front crawl over 5 m showed {S} keeping {their} arms moving one after the other and {their} kick going.",
-          "{S} showed improved front crawl over 5 m, including turning {their} head to the side to breathe as {their} arm came up.",
-          "{S} swam 5 m of front crawl, reaching with one arm after the other and keeping {their} kick going.",
-          "{S} turned {their} head to the side to breathe as {their} arm came up, then put {their} face back in.",
-          "Smooth, steady front crawl showed {S} is gaining coordination.",
-          "{S} blew bubbles while {their} face was in the water and breathed with a quick turn of {their} head.",
-          "{S} showed strong rhythm, with {their} arms and legs working together.",
-          "{S} stayed relaxed and moved forward without stopping."
+        term: "front crawl",
+        did: [
+          "covering 5 metres with a steady kick and {their} arms taking turns",
+          "keeping a smooth breathing rhythm for 5 metres"
         ],
-        critique: [
-          "{S} {is} working on kicking from the hips with a slight bend in the knees, looking down and blowing bubbles while swimming front crawl.",
-          "A helpful next step for {S} is to turn {their} head to the side to breathe when {their} arm comes up, then put {their} face back in the water with the arm.",
-          "{S} will keep improving by keeping {their} arms moving one after the other without stopping and {their} kick steady for the full 5 m.",
-          "{S} {is} still learning front crawl, and keeping {their} face in the water and blowing bubbles will help.",
-          "{S} will keep improving by turning {their} head to breathe just as {their} arm comes up.",
-          "Kicking from the hips with a slight bend in the knees will help {S} move forward.",
-          "{S} can build skill by practising the breathing with a kickboard.",
-          "A helpful next step for {S} is to keep {their} arms moving one after the other without pausing.",
-          "{S} {is} working toward smooth front crawl, and a steady kick will help.",
-          "Looking at the bottom of the pool will help {S} keep {their} head down."
+        tip: [
+          "turn {their} head to the side to breathe, then put {their} face back in with {their} arm",
+          "blow out underwater and kick steadily from the hips for the whole distance"
         ] },
       { label: "Back crawl (5 m)",
         group: "Strokes and swimming",
-        praise: [
-          "{S} swam 5 m of back crawl with {their} arms moving one after the other and a steady kick, keeping {their} ears in the water.",
-          "Pushing {their} hips up and kicking with a slight bend in the knees, {S} swam 5 m of back crawl with control.",
-          "A relaxed back crawl over 5 m showed {S} keeping {their} arms moving one after the other without stopping.",
-          "{S} showed improved back crawl, combining a steady kick with smooth arm movements for 5 m.",
-          "{S} crossed 5 m on {their} back, with {their} arms taking turns and {their} ears resting in the water.",
-          "{S} pushed {their} hips up and kicked steadily with {their} toes pointed.",
-          "Smooth, relaxed back crawl showed {S} is gaining coordination.",
-          "{S} kept {their} head still and {their} arms moving in a steady rhythm.",
-          "{S} showed strong balance, with {their} body close to the surface.",
-          "{S} stayed relaxed and moved across the pool without stopping."
+        term: "back crawl",
+        did: [
+          "covering 5 metres with a steady kick and {their} arms taking turns",
+          "keeping {their} hips up and arms moving for 5 metres"
         ],
-        critique: [
-          "{S} {is} working on keeping {their} arms moving one after the other without stopping while swimming back crawl.",
-          "A helpful next step for {S} is to push {their} hips up and kick with a slight bend in the knees, pointing {their} toes.",
-          "{S} will keep improving by staying relaxed on {their} back with {their} ears in the water and pushing {their} tummy up to stay close to the top of the water.",
-          "{S} {is} still learning back crawl, and keeping {their} arms moving one after the other will help.",
-          "{S} will keep improving by pushing {their} hips up toward the surface.",
-          "Pointing {their} toes and kicking with a slight bend in the knees will help {S} move forward.",
-          "{S} can build skill by practising the arm movements while standing in shallow water.",
-          "A helpful next step for {S} is to keep {their} ears in the water and {their} head still.",
-          "{S} {is} working toward smooth back crawl, and a steady kick will help.",
-          "Looking up at the ceiling will help {S} keep {their} body flat."
+        tip: [
+          "keep {their} head still with {their} hips up near the surface",
+          "reach each arm straight back past {their} shoulder and keep {their} kick going"
         ] },
       { label: "Interval training: 4 x 7 m flutter kick with 20 sec. rests",
         group: "Fitness and sequences",
-        praise: [
-          "{S} did four 7 m flutter kicks with 20-second rests in between, keeping a strong, steady kick each time.",
-          "Interval training showed {S} kicking steadily through all four 7 m rounds and resting calmly during each 20-second break.",
-          "A steady flutter kick over four rounds of 7 m, with 20-second rests, was a highlight for {S}.",
-          "{S} stayed focused through all four rounds of 7 m flutter kick, keeping {their} kick going from the hips.",
-          "{S} kicked four rounds of 7 m and rested calmly between each one.",
-          "{S} kept {their} kick strong and even from the first round to the fourth.",
-          "Using the 20-second rests to breathe, {S} was ready for each new round.",
-          "{S} showed strong focus, repeating the kick with the same effort every time.",
-          "{S} paced the rounds well and did not slow down at the end.",
-          "{S} stayed relaxed during the rests and kicked with energy."
+        term: "the flutter kick interval set",
+        did: [
+          "finishing all 4 rounds of 7 metres with 20 second rests",
+          "staying just as steady on the last round as the first"
         ],
-        critique: [
-          "{S} {is} working on keeping a steady flutter kick from the hips, with a slight bend in the knees, on every 7 m round.",
-          "A helpful next step for {S} is to use each 20-second rest to breathe calmly before the next round.",
-          "{S} will keep improving by keeping {their} kick at an even pace from the first round to the last, rather than slowing down.",
-          "{S} {is} still working on keeping the kick even across four rounds, and starting at a steady pace will help.",
-          "{S} will keep improving by kicking from the hips with a slight bend in the knees.",
-          "Using the rest to breathe slowly will help {S} feel ready for the next round.",
-          "{S} can build stamina by pacing {their} effort across all four rounds.",
-          "A helpful next step for {S} is to keep {their} face in the water and blow bubbles while kicking.",
-          "{S} {is} working toward four even rounds, and not starting too fast will help.",
-          "Counting each round will help {S} keep track."
+        tip: [
+          "start at a pace {he} can keep for all 4 rounds",
+          "use each 20 second rest to catch {their} breath, then kick steadily from the hips"
         ] },
       { label: "Water Smart message: Swim to Survive",
         group: "Safety, rescue and first aid",
-        praise: [
-          "{S} joined in the Swim to Survive talk and shared how to stay safe after falling in.",
-          "{S} remembered to follow the bubbles to the surface.",
-          "{S} explained that staying calm and taking a breath comes first.",
-          "{S} knew to look for safety before starting to swim.",
-          "{S} described how to swim, rest and swim again to get there.",
-          "Answering questions about Swim to Survive showed what {S} {has} learned.",
-          "A clear idea of the safety steps showed that {S} listened closely.",
-          "Taking part in the Water Smart talk was a strength for {S}.",
-          "{S} shared the Swim to Survive steps with confidence.",
-          "{S} took an active part in practising the water safety message."
+        term: "the Swim to Survive safety message",
+        did: [
+          "remembering to stay calm, take a breath and look for safety",
+          "explaining what to do after a surprise fall into deep water"
         ],
-        critique: [
-          "{S} {is} still learning the Swim to Survive message, and repeating one step at a time will help.",
-          "{S} will keep improving by remembering to follow the bubbles to the surface.",
-          "{S} can practise saying the steps: stay calm, take a breath and look for safety.",
-          "{S} {is} building understanding of the message, and joining in the talk will help.",
-          "{S} will remember more by explaining swim, rest, swim in {their} own words.",
-          "A helpful next step for {S} is to share one Swim to Survive step during the next safety talk.",
-          "Talking about the steps with family will help {S} remember them.",
-          "With a quick review each lesson, {S} can work on naming the steps in order.",
-          "Acting out each step will help the message stick.",
-          "{S} can listen for the key words of the message during water activities."
+        tip: [
+          "practise saying the steps: follow the bubbles up, stay calm, breathe and look for safety",
+          "remember \"swim, rest, swim\" to get to safety"
         ] }
     ]
   },
@@ -1163,263 +503,113 @@ Object.assign(LEVEL_DATA, {
     skills: [
       { label: "Forward roll entry into deep water wearing a PFD, with controlled return to surface",
         group: "Entries and exits",
-        praise: [
-          "Wearing a lifejacket, {S} did a forward roll into deep water with confidence and came back up to the surface calmly.",
-          "A smooth forward roll into deep water was followed by a controlled return to the surface, with {S} staying relaxed.",
-          "Rolling forward into deep water in a lifejacket, {S} stayed calm and came back up with control.",
-          "{S} looked confident on the forward roll entry, going into deep water and coming back up calmly.",
-          "{S} rolled forward into deep water in a lifejacket and surfaced calmly with control.",
-          "{S} tucked {their} chin, rolled smoothly and came back up with a smile.",
-          "A confident forward roll entry showed that {S} is comfortable in deep water.",
-          "{S} stayed relaxed after the roll and kept {their} movements slow and steady.",
-          "{S} showed strong courage, rolling in without hesitating.",
-          "{S} checked {their} lifejacket, set up at the edge and then rolled in smoothly."
+        term: "the forward roll entry in a lifejacket",
+        did: [
+          "tipping forward into deep water and coming up calmly",
+          "staying tucked and controlled all the way in"
         ],
-        critique: [
-          "{S} {is} working on checking that {their} lifejacket is done up, rolling forward smoothly and coming back up calmly.",
-          "A helpful next step for {S} is to practise a slow, controlled roll followed by a relaxed return to the surface.",
-          "{S} will keep improving by staying calm after rolling into deep water and keeping {their} movements slow and steady on the way back up.",
-          "{S} {is} still learning the forward roll entry, and tucking {their} chin and rolling slowly will help.",
-          "{S} will keep improving by taking time to check {their} lifejacket and get set at the edge before rolling.",
-          "Staying calm after the roll and letting the lifejacket lift {their} body will help {S} come back up in control.",
-          "{S} can build confidence by practising the roll in shallower water first.",
-          "A helpful next step for {S} is to look at the wall when surfacing.",
-          "{S} {is} working toward a smooth forward roll, and keeping {their} body tucked will help.",
-          "Taking a calm breath before the roll will help {S} feel ready."
+        tip: [
+          "tuck {their} chin to {their} chest and roll forward slowly",
+          "check the lifejacket is snug, then stay tucked until {he} {is} in the water"
         ] },
       { label: "Tread water (45 sec.)",
         group: "Treading water and movement",
-        praise: [
-          "{S} treaded water for 45 seconds, staying upright with a steady kick and {their} mouth and nose above the water.",
-          "Forty-five seconds of steady treading water showed {S} moving {their} hands in small circles and keeping a steady kick, with calm breathing.",
-          "Keeping {their} head above the water for the full 45 seconds, {S} showed improved stamina and control.",
-          "{S} stayed upright while treading water for 45 seconds.",
-          "{S} treaded water for 45 seconds with {their} head up and {their} body upright.",
-          "{S} kept a steady kick going and moved {their} hands in small circles.",
-          "Treading water for the full 45 seconds showed {S} building stamina and staying calm.",
-          "{S} kept {their} mouth and nose above the water without stopping.",
-          "{S} stayed relaxed in deep water and breathed calmly throughout.",
-          "{S} held {their} spot steadily and treaded water with confidence."
+        term: "treading water",
+        did: [
+          "keeping {their} head above the water for 45 seconds",
+          "staying upright with a steady kick and moving {their} hands for 45 seconds"
         ],
-        critique: [
-          "{S} {is} working on building stamina for treading water by staying upright, keeping {their} mouth and nose above the water and kicking steadily.",
-          "A helpful next step for {S} is to keep moving {their} hands in small circles while {their} legs keep a steady kick going.",
-          "{S} will keep improving by blowing out slowly and keeping {their} kick going, so {their} body stays upright and {their} head stays above the water for the full 45 seconds.",
-          "{S} {is} still building stamina for treading water, and keeping {their} body upright will help.",
-          "{S} will keep improving by kicking steadily while {their} hands make small circles.",
-          "Breathing slowly and calmly will help {S} save energy.",
-          "{S} can build stamina by treading water for a few seconds longer each lesson.",
-          "A helpful next step for {S} is to keep {their} mouth and nose above the water at all times.",
-          "{S} {is} working toward a full 45 seconds, and relaxing {their} shoulders will help.",
-          "Making the hand circles small and quick will help {S} stay up."
+        tip: [
+          "keep a steady kick going and move {their} hands in small circles to stay up",
+          "stay upright and breathe slowly to save energy while building up to 45 seconds"
         ] },
       { label: "Handstand in shallow water (hands on bottom, feet off bottom, head submerged)",
         group: "Breathing and underwater",
-        praise: [
-          "{S} did a handstand in shallow water with {their} hands on the bottom, {their} feet off the bottom and {their} head under the water.",
-          "Showing confidence upside down, {S} held a handstand in the shallow water and stood back up with control.",
-          "A balanced handstand with hands on the bottom and head under the water showed {S} staying calm throughout.",
-          "{S} lifted {their} feet off the bottom into a handstand while keeping {their} head under the water.",
-          "{S} placed {their} hands on the bottom, lifted {their} feet and held a handstand with {their} head underwater.",
-          "{S} stayed balanced upside down and returned to standing with control.",
-          "A steady handstand showed {S} is comfortable and calm underwater.",
-          "{S} kept {their} legs straight and still while {their} head was under.",
-          "{S} showed strong body awareness, holding the position without wobbling.",
-          "{S} smiled after each handstand and wanted to try again."
+        term: "the underwater handstand",
+        did: [
+          "putting {their} hands on the bottom and lifting {their} feet while {their} head was under",
+          "balancing in a handstand with {their} head fully underwater"
         ],
-        critique: [
-          "{S} {is} working on taking a breath, placing {their} hands on the bottom and lifting {their} feet off while keeping {their} head under the water.",
-          "A helpful next step for {S} is to practise keeping {their} head under the water and lifting {their} feet off the bottom one step at a time.",
-          "{S} will keep improving by keeping {their} hands on the bottom and {their} head under the water, staying relaxed while lifting {their} feet up.",
-          "{S} {is} still learning the handstand, and placing {their} hands firmly on the bottom first will help.",
-          "{S} will keep improving by lifting {their} feet slowly while keeping {their} head under.",
-          "Taking a breath in before going down will help {S} stay relaxed.",
-          "{S} can build skill by practising a tuck position before extending {their} legs.",
-          "A helpful next step for {S} is to look at the bottom of the pool.",
-          "{S} {is} working toward a steady handstand, and keeping {their} body straight will help.",
-          "Practising near the wall will help {S} feel secure."
+        tip: [
+          "place both hands flat on the bottom before kicking {their} feet up",
+          "blow out gently through {their} nose and look at {their} hands to stay balanced"
         ] },
       { label: "Swim to Survive: jump into deep water, tread 30 sec., and swim/kick 15 m",
         group: "Fitness and sequences",
-        praise: [
-          "{S} finished the Swim to Survive sequence by jumping into deep water, treading water for 30 seconds and swimming or kicking 15 m.",
-          "Moving calmly from a deep-water jump into treading water and then a 15 m swim or kick, {S} showed strong control and stamina.",
-          "A jump, 30 seconds of treading water and a 15 m swim or kick all came together for {S} in order, with a steady kick.",
-          "{S} stayed calm and strong throughout the Swim to Survive sequence, finishing all three parts in order.",
-          "{S} jumped into deep water, treaded water for 30 seconds and swam 15 m without stopping.",
-          "{S} stayed calm through every part of the sequence and moved smoothly from one to the next.",
-          "Finishing the Swim to Survive sequence in order showed {S} has stamina and control.",
-          "{S} showed strong determination, completing the whole sequence.",
-          "{S} kept {their} head up, {their} body relaxed and {their} kick steady.",
-          "{S} handled each step calmly and finished with energy left."
+        term: "the Swim to Survive skills",
+        did: [
+          "jumping into deep water, treading for 30 seconds and swimming or kicking 15 metres",
+          "completing the jump, tread and 15 metre swim without stopping"
         ],
-        critique: [
-          "{S} {is} working on doing each part of the Swim to Survive sequence in order, treading water upright for 30 seconds before swimming or kicking 15 m.",
-          "A helpful next step for {S} is to change smoothly from treading water into a steady kick over the full 15 m.",
-          "{S} will keep improving by keeping {their} mouth and nose above the water while treading, then breathing steadily and pacing {their} kick over 15 m.",
-          "{S} {is} still learning to link the three parts of Swim to Survive, and practising each part on its own first will help.",
-          "{S} will keep improving by keeping {their} mouth and nose above the water while treading.",
-          "Moving smoothly from treading water into a steady kick will help {S} keep {their} rhythm.",
-          "{S} can build stamina by repeating the sequence a few times each lesson.",
-          "A helpful next step for {S} is to take a calm breath between each part.",
-          "{S} {is} working toward a full, continuous sequence, and pacing {their} kick will help.",
-          "Practising the transition from treading water to swimming will help {S}."
+        tip: [
+          "tread calmly for the full 30 seconds, then start swimming without holding the wall",
+          "practise swimming 15 metres on its own to build up stamina"
         ] },
       { label: "Flutter kick on side (10 m)",
         group: "Kicks",
-        praise: [
-          "{S} flutter kicked on {their} side for 10 m, keeping a steady kick and a long, straight body.",
-          "Balanced and relaxed on {their} side, {S} kicked steadily from the hips for the full 10 m.",
-          "A controlled side flutter kick over 10 m showed {S} staying long and straight with a slight bend in the knees on each kick.",
-          "{S} held {their} position and a steady kick on the side flutter kick for 10 m.",
-          "{S} kicked on {their} side for 10 m with a long, straight body and a steady rhythm.",
-          "{S} stayed balanced on {their} side and kicked from the hips.",
-          "A controlled side kick showed {S} has balance and strong leg control.",
-          "{S} kept {their} legs moving with a slight bend in the knees the whole way.",
-          "{S} showed strong focus, holding {their} position for the full 10 m.",
-          "{S} stayed relaxed and moved steadily across the pool."
+        term: "the side flutter kick",
+        did: [
+          "travelling 10 metres with {their} bottom arm stretched ahead",
+          "staying balanced on {their} side for the full 10 metres"
         ],
-        critique: [
-          "{S} {is} working on staying long and straight on {their} side and kicking steadily from the hips with a slight bend in the knees for the full 10 m.",
-          "A helpful next step for {S} is to practise a steady kick over short distances on {their} side before building up to 10 m.",
-          "{S} will keep improving by keeping {their} kick going and {their} body long and straight, kicking from the hips rather than only the knees.",
-          "{S} {is} still building the side flutter kick, and staying long and straight will help.",
-          "{S} will keep improving by kicking from the hips rather than only the knees.",
-          "Resting {their} ear on {their} shoulder will help {S} stay balanced.",
-          "{S} can build stamina by practising short distances first.",
-          "A helpful next step for {S} is to keep {their} lower arm stretched out in front.",
-          "{S} {is} working toward a steady 10 m kick, and keeping {their} legs close together will help.",
-          "Relaxing {their} ankles will help {S} kick smoothly."
+        tip: [
+          "rest {their} ear on {their} bottom arm and keep {their} body in a straight line",
+          "kick from the hips and keep {their} top arm resting along {their} side"
         ] },
       { label: "Whip kick on back (5 m)",
         group: "Kicks",
-        praise: [
-          "{S} did 5 m of whip kick on {their} back, keeping {their} feet flexed and kicking {their} ankles out and back.",
-          "Staying relaxed on {their} back with {their} ears in the water, {S} used a controlled whip kick for the full 5 m.",
-          "A smooth whip kick on the back over 5 m showed {S} not flutter kicking in between each kick.",
-          "{S} showed improved whip kick over 5 m on {their} back, with a steady, controlled pace.",
-          "{S} used a whip kick on {their} back for 5 m, with {their} feet flexed and {their} ankles moving out and back.",
-          "{S} kept {their} ears in the water and stayed relaxed.",
-          "A smooth whip kick showed {S} is gaining coordination and control.",
-          "{S} did not flutter kick between kicks and kept the rhythm even.",
-          "{S} showed strong focus, holding the same pace for the full distance.",
-          "{S} finished each kick with {their} legs long and straight."
+        term: "the whip kick on {their} back",
+        did: [
+          "moving both legs together to travel 5 metres",
+          "moving both legs together for 5 metres on {their} back"
         ],
-        critique: [
-          "{S} {is} working on keeping {their} feet flexed on every kick and bringing {their} ankles out and back, without flutter kicking in between.",
-          "A helpful next step for {S} is to practise slow, controlled kicks while staying still on {their} back with {their} ears in the water.",
-          "{S} will keep improving by finishing each whip kick long and straight and pushing {their} tummy up to stay close to the top of the water.",
-          "{S} {is} still learning the whip kick on the back, and keeping {their} feet flexed will help.",
-          "{S} will keep improving by bringing {their} ankles out and back with each kick.",
-          "Avoiding flutter kicking in between will help {S} keep the whip kick clean.",
-          "{S} can build skill by practising slowly at the wall.",
-          "A helpful next step for {S} is to push {their} tummy up toward the surface.",
-          "{S} {is} working toward 5 m of steady whip kick, and staying relaxed will help.",
-          "Finishing each kick long and straight will help {S} glide between kicks."
+        tip: [
+          "bring {their} heels toward {their} bottom, kick around and finish with feet together",
+          "pause briefly with {their} legs together after each kick and glide"
         ] },
       { label: "Front crawl (10 m)",
         group: "Strokes and swimming",
-        praise: [
-          "{S} swam 10 m of front crawl with one arm after the other and a steady flutter kick from the hips with a slight bend in the knees.",
-          "Front crawl over 10 m showed {S} keeping {their} face in the water, blowing bubbles and turning {their} head to the side to breathe as {their} arm came up.",
-          "A relaxed, steady front crawl for 10 m was a highlight for {S}, whose arms kept moving and whose kick kept going.",
-          "{S} showed improved stamina and technique in front crawl, putting {their} face back in the water with {their} arm over the full 10 m.",
-          "{S} swam 10 m of front crawl, turning {their} head to breathe as {their} arm came up.",
-          "{S} reached with one arm after the other and kept a steady kick throughout.",
-          "Smooth front crawl over 10 m showed {S} is gaining stamina and technique.",
-          "{S} blew bubbles with {their} face in the water and breathed with a quick head turn.",
-          "{S} showed strong rhythm, with {their} arms and legs working together.",
-          "{S} stayed relaxed and moved forward without stopping."
+        term: "front crawl",
+        did: [
+          "covering 10 metres with a steady kick and {their} arms taking turns",
+          "keeping a smooth breathing rhythm for 10 metres"
         ],
-        critique: [
-          "{S} {is} working on kicking from the hips with a slight bend in the knees, looking down and blowing bubbles while swimming front crawl for 10 m.",
-          "A helpful next step for {S} is to turn {their} head to the side for a breath as {their} arm comes up, then put {their} face back in with the arm.",
-          "{S} will keep improving by keeping {their} arms moving one after the other without stopping and {their} kick steady all the way through the 10 m.",
-          "{S} {is} still building front crawl over 10 m, and keeping {their} face in the water will help.",
-          "{S} will keep improving by turning {their} head to breathe just as {their} arm comes up.",
-          "Kicking from the hips with a slight bend in the knees will help {S} move forward.",
-          "{S} can build stamina by practising longer distances a little at a time.",
-          "A helpful next step for {S} is to keep {their} arms moving without pausing.",
-          "{S} {is} working toward smooth front crawl, and a steady kick will help.",
-          "Looking at the bottom of the pool will help {S} keep {their} head down."
+        tip: [
+          "turn {their} head to the side to breathe, then put {their} face back in with {their} arm",
+          "blow out underwater and kick steadily from the hips for the whole distance"
         ] },
       { label: "Back crawl (10 m)",
         group: "Strokes and swimming",
-        praise: [
-          "{S} swam 10 m of back crawl with {their} arms moving one after the other and a steady kick, keeping {their} ears in the water.",
-          "Pushing {their} hips up and kicking with a slight bend in the knees and toes pointed, {S} swam 10 m of back crawl with control.",
-          "A relaxed back crawl for 10 m showed {S} keeping {their} arms moving one after the other without stopping.",
-          "{S} showed improved back crawl stamina, keeping a steady kick and smooth arm movements for the full 10 m.",
-          "{S} crossed 10 m on {their} back, with {their} arms taking turns and {their} ears resting in the water.",
-          "{S} pushed {their} hips up and kicked steadily with {their} toes pointed.",
-          "Smooth, relaxed back crawl over 10 m showed {S} is gaining stamina and coordination.",
-          "{S} kept {their} head still and {their} arms in a steady rhythm.",
-          "{S} showed strong balance, with {their} body close to the surface.",
-          "{S} stayed relaxed and moved across the pool without stopping."
+        term: "back crawl",
+        did: [
+          "covering 10 metres with a steady kick and {their} arms taking turns",
+          "keeping {their} hips up and arms moving for 10 metres"
         ],
-        critique: [
-          "{S} {is} working on keeping {their} arms moving one after the other without stopping for the full 10 m of back crawl.",
-          "A helpful next step for {S} is to push {their} hips up and point {their} toes while kicking with a slight bend in the knees.",
-          "{S} will keep improving by pushing {their} tummy up to stay as close to the top of the water as possible and keeping {their} ears in the water.",
-          "{S} {is} still building back crawl over 10 m, and keeping {their} arms moving one after the other will help.",
-          "{S} will keep improving by pushing {their} hips up toward the surface.",
-          "Pointing {their} toes and kicking with a slight bend in the knees will help {S} move forward.",
-          "{S} can build stamina by practising longer distances a little at a time.",
-          "A helpful next step for {S} is to keep {their} ears in the water and {their} head still.",
-          "{S} {is} working toward smooth back crawl, and a steady kick will help.",
-          "Looking up at the ceiling will help {S} keep {their} body flat."
+        tip: [
+          "keep {their} head still with {their} hips up near the surface",
+          "reach each arm straight back past {their} shoulder and keep {their} kick going"
         ] },
       { label: "Interval training: 4 x 10 m flutter kick with 20 sec. rests",
         group: "Fitness and sequences",
-        praise: [
-          "{S} did four 10 m flutter kicks with 20-second rests in between, keeping a strong, steady kick each time.",
-          "Interval training showed {S} kicking steadily through all four 10 m rounds and resting calmly during each 20-second break.",
-          "A steady flutter kick over four rounds of 10 m, with 20-second rests in between, was a highlight for {S}.",
-          "{S} stayed focused through all four rounds of 10 m flutter kick, keeping {their} kick going from the hips.",
-          "{S} kicked four rounds of 10 m and rested calmly between each one.",
-          "{S} kept {their} kick strong and even from the first round to the fourth.",
-          "Using the 20-second rests to breathe, {S} was ready for each new round.",
-          "{S} showed strong focus, repeating the kick with the same effort every time.",
-          "{S} paced the rounds well and did not slow down at the end.",
-          "{S} stayed relaxed during the rests and kicked with energy."
+        term: "the flutter kick interval set",
+        did: [
+          "finishing all 4 rounds of 10 metres with 20 second rests",
+          "staying just as steady on the last round as the first"
         ],
-        critique: [
-          "{S} {is} working on keeping a steady flutter kick from the hips, with a slight bend in the knees, on every 10 m round.",
-          "A helpful next step for {S} is to use each 20-second rest to catch {their} breath and get ready for the next round.",
-          "{S} will keep improving by keeping {their} kick at an even pace from the first round to the fourth, rather than slowing down.",
-          "{S} {is} still working on keeping the kick even across four rounds, and starting at a steady pace will help.",
-          "{S} will keep improving by kicking from the hips with a slight bend in the knees.",
-          "Using the rest to breathe slowly will help {S} feel ready for the next round.",
-          "{S} can build stamina by pacing {their} effort across all four rounds.",
-          "A helpful next step for {S} is to keep {their} face in the water and blow bubbles while kicking.",
-          "{S} {is} working toward four even rounds, and not starting too fast will help.",
-          "Counting each round will help {S} keep track."
+        tip: [
+          "start at a pace {he} can keep for all 4 rounds",
+          "use each 20 second rest to catch {their} breath, then kick steadily from the hips"
         ] },
       { label: "Water Smart message: Swim to Survive",
         group: "Safety, rescue and first aid",
-        praise: [
-          "{S} joined in the Swim to Survive talk and shared how to stay safe after falling in.",
-          "{S} remembered to follow the bubbles to the surface.",
-          "{S} explained that staying calm and taking a breath comes first.",
-          "{S} knew to look for safety before starting to swim.",
-          "{S} described how to swim, rest and swim again to get there.",
-          "Answering questions about Swim to Survive showed what {S} {has} learned.",
-          "A clear idea of the safety steps showed that {S} listened closely.",
-          "Taking part in the Water Smart talk was a strength for {S}.",
-          "{S} shared the Swim to Survive steps with confidence.",
-          "{S} took an active part in practising the water safety message."
+        term: "the Swim to Survive safety message",
+        did: [
+          "remembering to stay calm, take a breath and look for safety",
+          "explaining what to do after a surprise fall into deep water"
         ],
-        critique: [
-          "{S} {is} still learning the Swim to Survive message, and repeating one step at a time will help.",
-          "{S} will keep improving by remembering to follow the bubbles to the surface.",
-          "{S} can practise saying the steps: stay calm, take a breath and look for safety.",
-          "{S} {is} building understanding of the message, and joining in the talk will help.",
-          "{S} will remember more by explaining swim, rest, swim in {their} own words.",
-          "A helpful next step for {S} is to share one Swim to Survive step during the next safety talk.",
-          "Talking about the steps with family will help {S} remember them.",
-          "With a quick review each lesson, {S} can work on naming the steps in order.",
-          "Acting out each step will help the message stick.",
-          "{S} can listen for the key words of the message during water activities."
+        tip: [
+          "practise saying the steps: follow the bubbles up, stay calm, breathe and look for safety",
+          "remember \"swim, rest, swim\" to get to safety"
         ] }
     ]
   }

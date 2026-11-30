@@ -4,471 +4,201 @@ Object.assign(LEVEL_DATA, {
     skills: [
       { label: "Enter and exit shallow water",
         group: "Entries and exits",
-        praise: [
-          "You entered and left the shallow water with control and care.",
-          "You went in feet first and got out again safely.",
-          "Your movements at the pool edge stayed calm on the way in and the way out.",
-          "You used a steady, safe routine for both entry and exit.",
-          "You moved with confidence while entering and exiting the shallow end.",
-          "Your feet-first entry and controlled exit showed strong pool awareness.",
-          "You stayed balanced getting into and out of the water.",
-          "You took your time at the edge and moved safely.",
-          "You kept control through every entry and exit.",
-          "Your safe approach to the shallow water was consistent each time."
+        term: "getting in and out of the shallow water",
+        did: [
+          "going in feet first and getting out with control",
+          "moving safely and carefully both in and out of the pool"
         ],
-        critique: [
-          "You are working on entering and exiting shallow water, so go in feet first and move steadily.",
-          "You will keep improving by holding the side as you get in and out.",
-          "You can make your exit safer by finding a firm handhold before you climb.",
-          "You are building confidence at the edge, so pause before each entry.",
-          "Your entry and exit will improve if you watch where you place your feet.",
-          "A helpful next step is to sit on the edge, turn and lower yourself in feet first.",
-          "To stay balanced, keep your weight close to the wall as you move.",
-          "Practising both ways in and out will help you feel at ease.",
-          "Your movements will feel smoother if you take one step at a time.",
-          "You can use the steps or ladder facing the wall when getting out."
+        tip: [
+          "go in feet first and keep a hand on the side while getting in and out",
+          "slow down at the edge so each step in and out is controlled"
         ] },
       { label: "Jump into chest-deep water with controlled return to surface and safe return to side",
         group: "Entries and exits",
-        praise: [
-          "You jumped into chest-deep water with confidence and came back up to the surface calmly.",
-          "Your jump into chest-deep water was well controlled, and you moved safely back to the side.",
-          "You looked calm and steady after each jump, then made your way back to the side safely.",
-          "Coming back up to the surface calmly and getting safely back to the side were real strengths in your chest-deep jumps.",
-          "You jumped into chest-deep water, bent your knees on landing and stood up steadily.",
-          "You looked ahead during each jump and kept your balance on entry.",
-          "Your jumps were controlled, and you made your way back to the side calmly.",
-          "You stayed relaxed after landing and moved to the wall without hurrying.",
-          "A smooth landing and a calm return to the side showed your growing confidence in deeper water.",
-          "You jumped in with confidence and settled quickly each time."
+        term: "jumping into chest-deep water",
+        did: [
+          "jumping in feet first, coming up calmly and getting back to the side",
+          "showing control from the jump all the way back to the side"
         ],
-        critique: [
-          "You are working on coming back up to the surface calmly after your jump, then moving safely back to the side.",
-          "Your jump into chest-deep water is still developing, so try to stay calm after you land and take your time getting back to the side.",
-          "A helpful next step is to take a moment after each jump, come back up to the surface calmly, and move safely back to the side.",
-          "You are still building confidence with the jump, so take a calm breath at the edge before you go.",
-          "Your landings will become steadier if you bend your knees as you enter the water.",
-          "You can build control by looking at a spot straight ahead while you jump.",
-          "Your return to the side will feel smoother if you pause after landing and then walk to the wall.",
-          "A helpful next step is to practise the jump with a partner or instructor close by.",
-          "Starting with a smaller jump will help you work up to chest-deep water with confidence.",
-          "Keeping your arms slightly out to the sides will help you balance after landing."
+        tip: [
+          "take a breath before jumping and stay calm while coming back up",
+          "head straight for the side as soon as {he} surface{s}"
         ] },
       { label: "Tread water (15-30 sec.) wearing a PFD",
         group: "Treading water and movement",
-        praise: [
-          "You treaded water in your lifejacket, staying upright in the water with your mouth and nose above the surface the whole time.",
-          "Your hands moved in small circles to help you stay up while you treaded water, and you stayed relaxed.",
-          "You kept a steady kick going, which helped you stay in place while treading water in your lifejacket.",
-          "Staying upright with your mouth and nose above the water showed real confidence while you treaded in your lifejacket.",
-          "You treaded water in your lifejacket with your head up and your body upright.",
-          "You moved your hands in small, steady circles and kept a gentle kick going.",
-          "You stayed relaxed and breathed evenly while treading water.",
-          "Your mouth and nose stayed above the surface for the whole time.",
-          "A steady rhythm in your hands and legs showed that you understand how to stay in one place.",
-          "You gained stamina quickly and held your position with less effort."
+        term: "treading water in a lifejacket",
+        did: [
+          "staying upright with {their} mouth and nose above the water for 15-30 seconds",
+          "moving {their} hands and legs steadily to stay up for 15-30 seconds"
         ],
-        critique: [
-          "You are working on building your treading time, so stay upright in the water and keep your mouth and nose above the surface.",
-          "Your treading in a lifejacket is still developing, so try moving your hands in small circles to stay up and keep a steady kick going.",
-          "You will keep improving by staying upright, moving your hands in small circles, and keeping your kick steady so your mouth and nose stay above the water.",
-          "You are still building your treading time, so keep your body upright and your head above the water.",
-          "Your hand circles will help you stay up if you keep them small and quick.",
-          "You can build stamina by kicking steadily and breathing slowly as you tread.",
-          "Your treading will improve as you relax your shoulders and avoid rushing your movements.",
-          "A helpful next step is to add a few seconds to each attempt in your lifejacket.",
-          "Practising near the wall will help you feel secure while you work on your rhythm.",
-          "Keeping your legs moving even when you feel tired will help you finish the time."
+        tip: [
+          "keep {their} legs kicking and move {their} hands in small circles for the whole 15-30 seconds",
+          "stay upright, like standing in the water, and keep {their} chin above the surface"
         ] },
       { label: "Holding breath underwater (5-10 sec.)",
         group: "Breathing and underwater",
-        praise: [
-          "You held your breath underwater with a calm, relaxed face and body, then came back up to the surface calmly.",
-          "Your breath control underwater was steady, and you stayed relaxed while you held your breath beneath the surface.",
-          "You looked confident holding your breath and staying under for the full count.",
-          "Staying calm with your face under the water helped you hold your breath for the whole time.",
-          "You took a breath, put your face under and held your breath calmly for the full count.",
-          "You stayed still and relaxed under the water.",
-          "Your breath control was steady, and you came back up smoothly.",
-          "You showed growing comfort with your face underwater.",
-          "Counting slowly in your head helped you stay calm for the whole hold.",
-          "You held your breath for longer with each attempt."
+        term: "holding {their} breath underwater",
+        did: [
+          "going fully under and staying there for 5-10 seconds",
+          "staying calm and relaxed for the full 5-10 seconds"
         ],
-        critique: [
-          "You are working on holding your breath underwater, so take a breath, put your face under, and stay calm and relaxed for the full count.",
-          "Your breath holding is still developing, so try short turns under the water and add a little more time as you feel comfortable.",
-          "A helpful next step is to take a breath before you go under, keep your body loose, and hold your breath for 5 to 10 seconds.",
-          "You are still working on holding your breath, so take a full breath before you go under.",
-          "Your breath hold will improve as you relax your face and body underwater.",
-          "You can build up the time by adding one second to each attempt.",
-          "Your confidence will grow with short, repeated turns under the water.",
-          "A helpful next step is to count slowly in your head to help you stay relaxed.",
-          "Blowing a few gentle bubbles at the end of each hold will help you feel comfortable.",
-          "Practising with only your face in the water first will help you feel at ease."
+        tip: [
+          "take a full breath before going under and count slowly to 5-10",
+          "stay relaxed underwater and build up one second at a time to 5-10 seconds"
         ] },
       { label: "Submerge and exhale (5 times)",
         group: "Breathing and underwater",
-        praise: [
-          "You went fully under five times and breathed out underwater each time.",
-          "You kept your whole body submerged on each of the five tries.",
-          "Your underwater breathing out was controlled across all five repeats.",
-          "You came up for air calmly between each submersion.",
-          "You repeated the skill five times with a steady rhythm.",
-          "You released your air slowly while below the surface.",
-          "You stayed relaxed going under again and again.",
-          "Your breath control improved as you worked through the repeats.",
-          "You completed all five without rushing.",
-          "Your calm exhaling underwater showed growing comfort."
+        term: "going underwater and blowing bubbles",
+        did: [
+          "going fully under and breathing out 5 times in a row",
+          "keeping a steady rhythm of breathing for all 5 turns"
         ],
-        critique: [
-          "You are working on five repeats, so take one calm breath between each submersion.",
-          "You will keep improving by going fully under on every try.",
-          "You can control your exhale by releasing a slow stream of bubbles.",
-          "You are building a rhythm, so breathe in at the top and out below.",
-          "Your skill will improve if you bend your knees to sink smoothly.",
-          "A helpful next step is to hum gently as you breathe out underwater.",
-          "To stay relaxed, begin with two or three repeats and add more.",
-          "Practising at the wall will help you feel secure while going under.",
-          "Your breathing will feel easier if you do not empty your lungs all at once.",
-          "You can count each repeat aloud to keep your pace even."
+        tip: [
+          "take a quick breath each time {he} come{s} up, then blow bubbles the whole time {he} {is} under",
+          "practise a steady rhythm of breathing in above the water and out below it until {he} can do it 5 times"
         ] },
       { label: "Open eyes underwater",
         group: "Breathing and underwater",
-        praise: [
-          "You opened your eyes underwater with your whole face submerged.",
-          "You looked around calmly below the surface with your eyes open.",
-          "You kept your face fully under while your eyes stayed open.",
-          "You showed growing comfort by looking underwater.",
-          "You found objects below the surface with your eyes open.",
-          "You stayed relaxed as you opened your eyes underwater.",
-          "Your underwater viewing was steady and confident.",
-          "You held your eyes open long enough to see clearly.",
-          "You put your full face in and opened your eyes without hesitation.",
-          "Seeing underwater looked more natural for you each time."
+        term: "opening {their} eyes underwater",
+        did: [
+          "putting {their} whole face in and looking around calmly",
+          "keeping {their} eyes open with {their} face fully underwater"
         ],
-        critique: [
-          "You are working on opening your eyes underwater, so put your whole face in first.",
-          "You will keep improving by opening your eyes for a moment and then a little longer.",
-          "You can focus underwater by looking at one object on the bottom.",
-          "You are building comfort, so practise with goggles before trying without them.",
-          "Your confidence will grow if you blow gentle bubbles while you look.",
-          "A helpful next step is to relax your face before you open your eyes.",
-          "To feel at ease, try a quick look and come up to rest.",
-          "Practising in shallow water will let you stand up whenever you need.",
-          "Your view will be calmer if you move slowly under the surface.",
-          "You can count fingers underwater with a partner as practice."
+        tip: [
+          "start with a quick look at a toy underwater, then keep {their} eyes open a little longer each time",
+          "blow gentle bubbles while looking, which can make it feel more comfortable"
         ] },
       { label: "Swim to Survive: wearing a PFD, jump into deep water, tread 15 sec., and kick on back 5 m",
         group: "Fitness and sequences",
-        praise: [
-          "Wearing a lifejacket, you moved smoothly from one Swim to Survive skill to the next without stopping.",
-          "You jumped in wearing your lifejacket, treaded water for 15 seconds and kicked 5 m on your back, all in order.",
-          "You looked confident linking each Swim to Survive skill together and stayed relaxed through the whole sequence.",
-          "Moving through the whole Swim to Survive sequence without stopping showed your growing water confidence and stamina.",
-          "You went straight from each Swim to Survive skill into the one after it, never pausing between them.",
-          "You trusted your lifejacket and kept your head up through the whole sequence.",
-          "You finished the skills in order and within the time and distance limits.",
-          "Your steady pace showed that you understand how to save energy.",
-          "Linking each skill together showed your growing stamina and confidence.",
-          "You kept your breathing even from the first skill to the last."
+        term: "the Swim to Survive skills in a lifejacket",
+        did: [
+          "jumping into deep water, treading for 15 seconds and kicking 5 metres on {their} back",
+          "completing all three parts in order without stopping"
         ],
-        critique: [
-          "You are working on moving straight from the jump to treading water and your back kick, wearing your lifejacket.",
-          "Your Swim to Survive sequence is still developing, so practise each skill on its own until you can link them all within the distance and time limits.",
-          "A helpful next step is to keep the Swim to Survive skills in order, staying calm and relaxed so you finish within the distance and time limits.",
-          "You are still learning to link the skills, so practise each one on its own in your lifejacket first.",
-          "Your sequence will improve as you move straight from one skill into the next.",
-          "You can build confidence by repeating the whole sequence a few times each session.",
-          "Your pacing will improve if you choose a speed you can hold for the full distance.",
-          "A helpful next step is to take a calm breath between the skills without stopping.",
-          "Letting your lifejacket support you while treading will help you save energy for the back kick.",
-          "Practising the order of the skills will help you move through them without hesitating."
+        tip: [
+          "stay calm while treading for 15 seconds, then lie back and start kicking",
+          "let the lifejacket help {him} while treading so {he} {is} ready for the 5 metre back kick"
         ] },
       { label: "Float on front",
         group: "Floats, glides and rolls",
-        praise: [
-          "You held a relaxed front float with your face in the water.",
-          "You recovered from your front float to a standing position with control.",
-          "Your body rested calmly near the surface on your front.",
-          "You stayed still and balanced during your front float.",
-          "You kept your face down comfortably while floating on your front.",
-          "Your front float showed growing trust in the water.",
-          "You stretched out on your front without tension.",
-          "You started and finished your front float smoothly.",
-          "You remained relaxed on your front throughout.",
-          "Your steady front float was a clear strength."
+        term: "the front float",
+        did: [
+          "lying flat and calm with {their} face in the water",
+          "staying relaxed and then standing back up with control"
         ],
-        critique: [
-          "You are working on your front float, so keep your face in the water to help your hips rise.",
-          "You will keep improving by relaxing your neck and shoulders on your front.",
-          "You can balance your front float by spreading your arms slightly.",
-          "You are building recovery skill, so tuck your knees under you to stand from the front float.",
-          "Your front float will improve if you take a full breath before lying down.",
-          "A helpful next step is to blow slow bubbles while floating on your front.",
-          "To stay flat on your front, look straight down at the bottom.",
-          "Practising the front float while holding the wall will build confidence.",
-          "Your body will feel lighter on your front if you stay loose.",
-          "You can add a few seconds at a time to your front float."
+        tip: [
+          "put {their} face in and look down so {their} hips rise toward the surface",
+          "relax {their} arms and legs, then tuck {their} knees under to stand"
         ] },
       { label: "Float on back",
         group: "Floats, glides and rolls",
-        praise: [
-          "You held a relaxed back float with your ears in the water.",
-          "You recovered from your back float to a standing position with control.",
-          "Your body rested calmly near the surface on your back.",
-          "You stayed still and balanced during your back float.",
-          "You kept your head resting back comfortably while floating on your back.",
-          "Your back float showed growing trust in the water.",
-          "You lay on your back without tension.",
-          "You started and finished your back float smoothly.",
-          "You breathed steadily while floating on your back.",
-          "Your calm back float was a clear strength."
+        term: "the back float",
+        did: [
+          "lying back calmly with {their} ears in the water",
+          "staying relaxed and then standing back up with control"
         ],
-        critique: [
-          "You are working on your back float, so rest your head back until your ears are in the water.",
-          "You will keep improving by lifting your tummy toward the surface on your back.",
-          "You can balance your back float by spreading your arms out to the sides.",
-          "You are building recovery skill, so tuck your knees and sit up to stand from the back float.",
-          "Your back float will improve if you look straight up.",
-          "A helpful next step is to take slow breaths and keep some air in your lungs on your back.",
-          "To stop your legs sinking on your back, keep your hips high.",
-          "Practising the back float with a partner supporting your shoulders will help.",
-          "Your body will settle on your back if you stay loose.",
-          "You can add a few seconds at a time to your back float."
+        tip: [
+          "rest {their} head back and lift {their} hips toward the surface",
+          "breathe slowly and keep some air in {their} lungs to stay afloat"
         ] },
       { label: "Roll laterally front to back and back to front",
         group: "Floats, glides and rolls",
-        praise: [
-          "You rolled from front to back and back to front with control.",
-          "You began in a float and turned over smoothly both ways.",
-          "Your body stayed flat near the surface as you rolled.",
-          "You controlled each rollover in both directions.",
-          "You turned over calmly without losing balance.",
-          "Your rolls from front to back and back again looked relaxed.",
-          "You led each roll with your head and shoulders.",
-          "You settled into a steady float after each turn.",
-          "You showed strong body awareness while rolling.",
-          "Rolling both ways came with confidence."
+        term: "rolling from front to back and back to front",
+        did: [
+          "rolling over both ways while keeping {their} body flat",
+          "turning from {their} front to {their} back and over again with control"
         ],
-        critique: [
-          "You are working on rolling from front to back and back to front, so begin from a settled float.",
-          "You will keep improving by turning your head first so your body follows the roll.",
-          "You can stay flat while rolling by keeping your hips near the surface.",
-          "You are building control, so practise one direction of the roll at a time.",
-          "Your roll will improve if you reach one arm across your body to start it.",
-          "A helpful next step is to breathe in just before rolling onto your front.",
-          "To stay balanced through the roll, keep your legs long and close together.",
-          "Practising slow rolls near the wall will build confidence.",
-          "Your rollover will feel smoother if you relax and avoid rushing.",
-          "You can pause in each float before you roll back again."
+        tip: [
+          "turn {their} head first and let {their} shoulders and hips follow",
+          "keep {their} body long and near the surface as {he} roll{s}"
         ] },
       { label: "Glide on front (3-5 m)",
         group: "Floats, glides and rolls",
-        praise: [
-          "You glided on your front for 3-5 m with your face in the water.",
-          "You kept your arms stretched ahead during your front glide.",
-          "Your front glide stayed long, flat and relaxed.",
-          "You blew out slowly as you glided on your front.",
-          "You pushed off smoothly into a controlled front glide.",
-          "Your head stayed between your arms on the front glide.",
-          "Stretching out on your front, you travelled the full distance.",
-          "You held a streamlined shape throughout your front glide.",
-          "Your calm front glide showed growing comfort with your face in the water.",
-          "You waited for your front glide to slow before standing up."
+        term: "the front glide",
+        did: [
+          "pushing off and gliding 3-5 metres on {their} front with {their} face in",
+          "gliding 3-5 metres on {their} front with {their} arms stretched ahead"
         ],
-        critique: [
-          "You are working on your front glide, so put your face in the water as you push off.",
-          "You will keep improving your front glide by stretching your arms out past your head.",
-          "You can glide further on your front by squeezing your legs together.",
-          "You are building toward 3-5 m on your front, so start with a firm push from the wall.",
-          "Your front glide will improve as you look down instead of forward.",
-          "A helpful next step for your front glide is to blow out gently the whole way.",
-          "To stay flat on your front, push off just below the surface with your body level.",
-          "Practising the stretched shape standing on the pool deck will help your front glide.",
-          "Your front glide will feel smoother if you keep still until you slow down.",
-          "You can try a short front glide toward the wall first, then move further out."
+        tip: [
+          "stretch {their} arms past {their} head and look down at the bottom",
+          "push off the wall firmly and blow bubbles while holding the glide"
         ] },
       { label: "Glide on back (3-5 m)",
         group: "Floats, glides and rolls",
-        praise: [
-          "You glided on your back for 3-5 m with your ears in the water.",
-          "You kept your tummy near the surface during your back glide.",
-          "Your back glide stayed long, flat and relaxed.",
-          "You breathed calmly as you glided on your back.",
-          "You pushed off smoothly into a controlled back glide.",
-          "Your head stayed still on the back glide as you looked straight up.",
-          "Lying back comfortably, you travelled the full distance.",
-          "You held a steady shape throughout your back glide.",
-          "Your calm back glide showed growing trust in the water.",
-          "You waited for your back glide to slow before standing up."
+        term: "the back glide",
+        did: [
+          "pushing off and gliding 3-5 metres on {their} back with {their} ears in the water",
+          "staying flat on {their} back while gliding 3-5 metres"
         ],
-        critique: [
-          "You are working on your back glide, so rest your head back before you push off.",
-          "You will keep improving your back glide by lifting your hips toward the surface.",
-          "You can glide further on your back by keeping your legs together and still.",
-          "You are building toward 3-5 m on your back, so start with a gentle, firm push.",
-          "Your back glide will improve as you look straight up instead of at your feet.",
-          "A helpful next step for your back glide is to keep your ears in the water the whole way.",
-          "To keep water off your face on your back, push off gently and level.",
-          "Practising a back float first will help your back glide.",
-          "Your back glide will feel smoother if your chin stays slightly raised.",
-          "You can hold a floating aid on your chest for your first back glides, then try without it."
+        tip: [
+          "look straight up, keep {their} arms by {their} sides and {their} tummy near the surface",
+          "push off gently, then hold still and let the glide carry {him}"
         ] },
       { label: "Glide on side (3-5 m)",
         group: "Floats, glides and rolls",
-        praise: [
-          "You glided on your side for 3-5 m with a long, relaxed stretch through your bottom arm.",
-          "You kept your bottom arm stretched ahead during your side glide.",
-          "Your side glide stayed long and balanced.",
-          "You rested your head on your bottom arm as you glided on your side.",
-          "You pushed off smoothly into a controlled side glide.",
-          "Your body stayed in one straight line on the side glide.",
-          "Balanced on your side, you travelled the full distance.",
-          "You kept your top arm resting along your body throughout your side glide.",
-          "Your calm side glide showed growing balance in the water.",
-          "You held your position on your side until the glide slowed."
+        term: "the side glide",
+        did: [
+          "gliding 3-5 metres on {their} side with {their} bottom arm stretched out in front",
+          "resting {their} head on {their} bottom arm while gliding 3-5 metres on {their} side"
         ],
-        critique: [
-          "You are working on your side glide, so rest your ear on your bottom arm.",
-          "You will keep improving your side glide by stacking your shoulders one above the other.",
-          "You can glide further on your side by keeping your legs together and long.",
-          "You are building toward 3-5 m on your side, so start with a firm push from the wall.",
-          "Your side glide will improve as you keep your bottom arm reaching straight ahead.",
-          "A helpful next step for your side glide is to keep your face turned just clear of the water.",
-          "To stop rolling onto your front or back, keep your top hip pointing up on your side.",
-          "Practising your side glide on both sides will help your balance.",
-          "Your side glide will feel steadier if your head stays in line with your body.",
-          "You can hold a kickboard in your front hand for your first side glides."
+        tip: [
+          "rest {their} head on {their} bottom arm, stretched out in front, with {their} top arm by {their} side",
+          "push off firmly from the wall and stay on {their} side until the glide ends"
         ] },
       { label: "Flutter kick on front (10-15 m)",
         group: "Kicks",
-        praise: [
-          "You flutter kicked on your front for 10-15 m with a steady rhythm.",
-          "You kicked from your hips on your front with a slight bend in your knees.",
-          "Your front kick stayed relaxed with your face in the water.",
-          "You blew steady bubbles while kicking on your front.",
-          "You kept your body flat during your front flutter kick.",
-          "Your small, quick kicks moved you forward on your front.",
-          "Kicking on your front, you kept going over the full distance.",
-          "You kept your legs close together on your front kick.",
-          "Your front flutter kick showed growing leg strength.",
-          "You stayed calm and moved steadily on your front."
+        term: "the front flutter kick",
+        did: [
+          "keeping {their} legs moving steadily for 10-15 metres",
+          "staying flat on the water for the full 10-15 metres"
         ],
-        critique: [
-          "You are working on your front kick, so kick from your hips with only a slight bend in your knees.",
-          "You will keep improving your front kick by looking down so your hips stay high.",
-          "You can move further on your front with small, quick kicks.",
-          "You are building toward 10-15 m on your front, so keep your kick going without pausing.",
-          "Your front kick will improve as you relax your ankles and point your toes.",
-          "A helpful next step for your front kick is to blow bubbles slowly while you kick.",
-          "To keep your legs up on your front, make small splashes with your feet.",
-          "Practising the front kick at the wall will help you feel the movement.",
-          "Your front kick will feel smoother if your legs move close to each other.",
-          "You can use a kickboard to practise your front kick before going without it."
+        tip: [
+          "kick from the hips with only a slight bend in the knees",
+          "keep {their} face in the water and make small, quick kicks near the surface"
         ] },
       { label: "Flutter kick on back (10-15 m)",
         group: "Kicks",
-        praise: [
-          "You flutter kicked on your back for 10-15 m with a steady rhythm.",
-          "You kicked from your hips on your back with your toes pointed.",
-          "Your back kick stayed relaxed with your ears in the water.",
-          "You kept your tummy near the surface while kicking on your back.",
-          "You kept your body flat during your back flutter kick.",
-          "Your small, even kicks moved you along on your back.",
-          "Kicking on your back, you kept going over the full distance.",
-          "You kept your head still on your back kick.",
-          "Your back flutter kick showed growing leg strength.",
-          "You stayed calm and moved steadily on your back."
+        term: "the back flutter kick",
+        did: [
+          "keeping {their} legs moving steadily for 10-15 metres",
+          "keeping {their} ears in the water for the full 10-15 metres"
         ],
-        critique: [
-          "You are working on your back kick, so push your hips up toward the surface.",
-          "You will keep improving your back kick by keeping your knees just under the water.",
-          "You can move further on your back with small, quick kicks from your hips.",
-          "You are building toward 10-15 m on your back, so keep your kick going without pausing.",
-          "Your back kick will improve as you relax your ankles and point your toes.",
-          "A helpful next step for your back kick is to look straight up with your head resting back.",
-          "To stay flat on your back, make the water bubble at your toes.",
-          "Practising with a floating aid held on your chest will help your back kick.",
-          "Your back kick will feel smoother if you avoid a cycling motion with your knees.",
-          "You can try short lengths of back kick before building up the distance."
+        tip: [
+          "push {their} hips up and kick from the hips with {their} toes pointed",
+          "keep {their} knees just under the water and make small, quick kicks"
         ] },
       { label: "Flutter kick on side (10-15 m)",
         group: "Kicks",
-        praise: [
-          "You flutter kicked on your side for 10-15 m with a steady rhythm.",
-          "You kicked from your hips while balanced on your side.",
-          "Your side kick stayed relaxed with your bottom arm stretched ahead.",
-          "You rested your head on your arm while kicking on your side.",
-          "You kept your body in a straight line during your side kick.",
-          "Your even kicks moved you along on your side.",
-          "Kicking on your side, you kept going over the full distance.",
-          "You held your top arm along your body on your side kick.",
-          "Your side flutter kick showed growing balance and leg control.",
-          "You stayed calm and moved steadily on your side."
+        term: "the side flutter kick",
+        did: [
+          "travelling 10-15 metres with {their} bottom arm stretched ahead",
+          "staying balanced on {their} side for the full 10-15 metres"
         ],
-        critique: [
-          "You are working on your side kick, so rest your ear on your bottom arm.",
-          "You will keep improving your side kick by keeping your body long and straight.",
-          "You can stay balanced on your side by keeping your shoulders stacked.",
-          "You are building toward 10-15 m on your side, so keep your kick going without pausing.",
-          "Your side kick will improve as you kick from your hips with relaxed ankles.",
-          "A helpful next step for your side kick is to practise on both your left and right side.",
-          "To stop yourself rolling off your side, keep your bottom arm reaching forward.",
-          "Practising your side kick with a kickboard in your front hand will help your balance.",
-          "Your side kick will feel smoother if your legs move close to each other.",
-          "You can start with a side glide, then add the kick."
+        tip: [
+          "rest {their} ear on {their} bottom arm and keep {their} body in a straight line",
+          "kick from the hips and keep {their} top arm resting along {their} side"
         ] },
       { label: "Interval training: 2 x 9-12 m flutter kick with 10-15 sec. rests",
         group: "Fitness and sequences",
-        praise: [
-          "You kicked both repeats with a strong, steady flutter kick and recovered well during the short rests.",
-          "Your kick stayed steady over both repeats, and your breathing settled nicely during each rest.",
-          "You kept a steady pace through the interval set, kicking from your hips on each of the two repeats.",
-          "Finishing two flutter kick repeats with only short rests showed your improving stamina.",
-          "You kicked both repeats with a strong, steady rhythm and used the rests well.",
-          "You kept your kick even across the two repeats.",
-          "You settled your breathing during each short rest and started the second repeat ready.",
-          "Your pace stayed controlled from the first repeat to the last.",
-          "You kicked from your hips with a slight bend in your knees on both repeats.",
-          "You showed growing stamina by finishing both repeats strongly."
+        term: "the flutter kick interval set",
+        did: [
+          "finishing all 2 rounds of 9-12 metres with 10-15 second rests",
+          "staying just as steady on the last round as the first"
         ],
-        critique: [
-          "You are working on finishing both repeats with a strong, steady flutter kick from your hips.",
-          "Your interval kicking is still developing, so keep your kick going without stopping for the whole distance of each repeat.",
-          "A helpful next step is to use each rest to catch your breath, then start the next repeat kicking from your hips with a slight bend in your knees.",
-          "You are still building stamina for the repeats, so start at a pace you can hold.",
-          "Your kick will stay steadier if you keep it going without stopping for the whole distance.",
-          "You can use each rest to breathe slowly and get ready for the next repeat.",
-          "Your kicking will improve as you relax your ankles and kick from your hips.",
-          "A helpful next step is to keep your face in the water and blow bubbles while you kick.",
-          "Pacing yourself will help you finish the second repeat as strongly as the first.",
-          "Counting your breaths during the rest will help you recover."
+        tip: [
+          "start at a pace {he} can keep for all 2 rounds",
+          "use each 10-15 second rest to catch {their} breath, then kick steadily from the hips"
         ] },
       { label: "Water Smart messages: Swim with a Buddy, Wear a Lifejacket, Check the Ice, Swim to Survive, Within Arms' Reach",
         group: "Safety, rescue and first aid",
-        praise: [
-          "You took an active part in the Water Smart talks and explained each of the five safety messages with understanding.",
-          "Your thoughtful answers about each Water Smart message showed you understand how to stay safe around pools, lakes, and ice.",
-          "You showed strong awareness of water safety by explaining how a buddy, a lifejacket, checking the ice, and staying within arms' reach protect people.",
-          "Taking part in the Water Smart messages with interest and real examples showed that you understand why these safety habits matter.",
-          "In the Water Smart talks, you talked through all five safety messages and showed that you understood each one.",
-          "You gave clear, practical examples for each message.",
-          "You showed a strong awareness of how a buddy, a lifejacket and checking the ice protect people.",
-          "You joined the discussion with interest and connected each message to real situations.",
-          "Your answers showed that you can make safe choices in pools, lakes and on ice.",
-          "You explained the safety messages in your own words."
+        term: "the Water Smart safety messages",
+        did: [
+          "discussing lifejackets, swimming with a buddy and ice safety",
+          "showing understanding of how to stay safe around pools, lakes and ice"
         ],
-        critique: [
-          "You are encouraged to join the Water Smart talks and explain all five safety messages in your own words.",
-          "Your Water Smart knowledge is still developing, so try describing when you would wear a lifejacket and how you would check the ice.",
-          "You are reminded to share an example of each Water Smart message, including swimming with a buddy and staying within arms' reach.",
-          "You are still getting familiar with all five Water Smart messages, so try to explain each one in your own words.",
-          "Your understanding will grow as you think of an example for each message.",
-          "You can build your knowledge by talking about these messages with friends and family.",
-          "Your answers will improve if you describe how you would check the ice.",
-          "A helpful next step is to answer at least one question in each safety talk.",
-          "Looking for water safety signs will help you connect the messages to real life.",
-          "Describing when you would wear a lifejacket will help you remember each message."
+        tip: [
+          "explain each message in {their} own words with a real example",
+          "pick one message to share with family, such as always wearing a lifejacket in a boat"
         ] }
     ]
   },
@@ -477,367 +207,157 @@ Object.assign(LEVEL_DATA, {
     skills: [
       { label: "Jump into deep water, return, and exit",
         group: "Entries and exits",
-        praise: [
-          "You jumped into deep water with confidence, came back up calmly, and swam to the side to get out safely.",
-          "Your deep water jump was controlled, and you came back up to the surface calmly before heading to the side.",
-          "You looked relaxed as you made your way back to the side and climbed out safely.",
-          "A calm return to the surface and a safe exit at the side were clear strengths in your deep water jumps.",
-          "You jumped into deep water, surfaced calmly and swam to the side before climbing out.",
-          "You stayed relaxed after the jump and kept your head above the water.",
-          "Your exit was steady and careful, with both hands on the wall.",
-          "You handled each step in order and finished with control.",
-          "A calm return to the surface showed growing confidence in deep water.",
-          "You climbed out safely without rushing."
+        term: "jumping into deep water and getting back out",
+        did: [
+          "jumping in feet first, swimming back to the side and climbing out",
+          "coming up calmly after the jump and getting out safely on {their} own"
         ],
-        critique: [
-          "You are working on coming back up to the surface calmly after your deep water jump, then swimming to the side and getting out safely.",
-          "Your deep water jump is still developing, so stay calm after you land and move safely back to the side to get out.",
-          "A helpful next step is to come back up to the surface calmly, swim to the side, and get out without rushing.",
-          "You are still building confidence in deep water, so take a calm breath before you jump.",
-          "Your return to the side will improve if you kick steadily and keep your head above the water.",
-          "You can build control by looking at the wall as soon as you surface.",
-          "Your exit will feel safer if you use both hands and bring one knee up at a time.",
-          "A helpful next step is to practise each part of the sequence slowly.",
-          "Staying relaxed after you land will help you surface in control.",
-          "Practising with an instructor nearby will help you feel secure."
+        tip: [
+          "turn to the wall as soon as {he} surface{s} and kick steadily back",
+          "use both hands on the edge and bring one knee up at a time to climb out"
         ] },
       { label: "Sideways entry into deep water wearing a PFD",
         group: "Entries and exits",
-        praise: [
-          "You entered deep water sideways in your lifejacket with control and came back up to the surface calmly.",
-          "Your sideways entry into deep water was confident, and your lifejacket kept you up as you came back to the surface.",
-          "You looked more comfortable with each sideways entry and stayed relaxed once you were in the water.",
-          "A controlled entry and a calm return to the surface showed your growing comfort with sideways entries in a lifejacket.",
-          "You sat at the edge, turned and entered deep water sideways in your lifejacket with control.",
-          "You let your lifejacket hold you up and stayed relaxed after the entry.",
-          "Your balance was steady, and you surfaced calmly.",
-          "You held the edge with both hands as you lowered your body into the water.",
-          "Each entry looked smoother than the last.",
-          "You showed growing confidence entering deep water in a lifejacket."
+        term: "the sideways entry in a lifejacket",
+        did: [
+          "going in side-on with control",
+          "coming back to the surface calmly after going in side-on"
         ],
-        critique: [
-          "You are working on your sideways entry into deep water, so go in with control and come back up to the surface calmly.",
-          "Your sideways entry in a lifejacket is still developing, so practise a slow, steady entry from the edge into deep water.",
-          "You are reminded to stay in control as you enter sideways, then come back up to the surface and move safely to the side.",
-          "You are still learning the sideways entry, so hold the edge firmly while you turn.",
-          "Your entry will improve if you lower yourself slowly rather than dropping in.",
-          "You can build confidence by taking a calm breath before each entry.",
-          "Your balance will improve if you keep your body close to the wall.",
-          "A helpful next step is to practise the entry with an instructor close by.",
-          "Checking that your lifejacket is snug before you enter will help you feel secure.",
-          "Letting the lifejacket hold you up will help you relax in the deep water."
+        tip: [
+          "check the lifejacket on land, then lean sideways into the water with control",
+          "stay relaxed after the entry and let the lifejacket bring {him} back up"
         ] },
       { label: "Tread water (30 sec.) wearing a PFD",
         group: "Treading water and movement",
-        praise: [
-          "You treaded water for the full 30 seconds in your lifejacket, staying upright with your mouth and nose above the water.",
-          "Your hands moved in small circles to hold you up, and your steady kick kept you in place while you treaded.",
-          "Staying upright and relaxed with your mouth and nose above the water, you treaded in your lifejacket with confidence.",
-          "You showed solid stamina by combining a steady kick with small hand circles while treading water.",
-          "You treaded water in your lifejacket for the full 30 seconds with your head up.",
-          "You moved your hands in small circles and kept a steady kick going.",
-          "You stayed relaxed and breathed evenly throughout.",
-          "Your mouth and nose stayed above the water the whole time.",
-          "A steady rhythm showed that you understand how to hold your position.",
-          "You finished the time with energy to spare."
+        term: "treading water in a lifejacket",
+        did: [
+          "staying upright with {their} mouth and nose above the water for 30 seconds",
+          "moving {their} hands and legs steadily to stay up for 30 seconds"
         ],
-        critique: [
-          "You are working on treading for a full 30 seconds in your lifejacket, so stay upright with your mouth and nose above the water.",
-          "Your treading is still developing, so try moving your hands in small circles to stay up and keep your kick steady.",
-          "A helpful next step is to stay upright, move your hands in small circles, and keep kicking so your mouth and nose stay above the water the whole time.",
-          "You are still building your treading time, so keep your body upright and your head above the water.",
-          "Your hand circles will help you stay up if you keep them small and quick.",
-          "You can build stamina by kicking steadily and breathing slowly as you tread.",
-          "Your treading will improve as you relax your shoulders.",
-          "A helpful next step is to add a few seconds to each attempt.",
-          "Practising near the wall will help you feel secure while you work on your rhythm.",
-          "Keeping your legs moving even when you feel tired will help you finish the time."
+        tip: [
+          "keep {their} legs kicking and move {their} hands in small circles for the whole 30 seconds",
+          "stay upright, like standing in the water, and keep {their} chin above the surface"
         ] },
       { label: "Submerge and exhale (10 times) with full face submerged",
         group: "Breathing and underwater",
-        praise: [
-          "You went under and blew out ten times with your whole face in the water, keeping your breathing slow and steady.",
-          "Your blowing out underwater was relaxed and even across all ten tries, with your face fully under each time.",
-          "Your breath control was strong across ten tries, with your face under the water and a slow, steady release of air.",
-          "You looked comfortable and confident going under ten times without rushing.",
-          "You went under ten times, blowing out slowly with your whole face in the water.",
-          "You kept a steady breathing rhythm from the first try to the last.",
-          "Your breath control was strong, and you stayed relaxed throughout.",
-          "You looked comfortable and unhurried underwater.",
-          "You repeated the skill smoothly without pausing.",
-          "Your breathing stayed even and controlled across all ten tries."
+        term: "going underwater and blowing bubbles",
+        did: [
+          "going fully under and breathing out 10 times in a row",
+          "keeping a steady rhythm of breathing for all 10 turns"
         ],
-        critique: [
-          "You are working on keeping your whole face under the water and blowing out steadily on each of the ten tries.",
-          "Your underwater breathing is still developing, so try a slow, steady breath out before you come back up to the surface.",
-          "A helpful next step is to take a breath, put your whole face under, and blow out in a relaxed way on every try.",
-          "You are still building a steady rhythm, so take a quick breath at the top and a slow breath out below.",
-          "Your breath control will improve as you keep your whole face under the water.",
-          "You can build endurance by counting each try aloud.",
-          "Your breathing will feel easier if you relax your shoulders.",
-          "A helpful next step is to blow out for as long as your face is under the water.",
-          "Humming gently underwater will help you let the air out evenly.",
-          "Practising at the wall will help you stay relaxed while you repeat the skill."
+        tip: [
+          "take a quick breath each time {he} come{s} up, then blow bubbles the whole time {he} {is} under",
+          "practise a steady rhythm of breathing in above the water and out below it until {he} can do it 10 times"
         ] },
       { label: "Recovering an object from the bottom in chest-deep water",
         group: "Breathing and underwater",
-        praise: [
-          "You picked up an object from the bottom in chest-deep water with your eyes open, then came back up calmly.",
-          "Your object pick-up was controlled, and you found the object underwater and brought it to the surface with confidence.",
-          "Opening your eyes underwater and staying relaxed helped you pick up the object from the bottom.",
-          "You went under with confidence and came back up to the surface calmly while holding the object.",
-          "You took a breath, opened your eyes underwater and picked up the object from the bottom.",
-          "You went down in chest-deep water, found the object and came back up smoothly.",
-          "You stayed relaxed underwater and surfaced with the object in hand.",
-          "You showed strong confidence reaching the bottom without hesitating.",
-          "Keeping your eyes open helped you locate the object quickly.",
-          "You returned to the surface calmly and held the object firmly."
+        term: "picking up an object from the bottom in chest-deep water",
+        did: [
+          "going under, grabbing the object and bringing it to the surface",
+          "staying calm underwater while reaching the bottom for the object"
         ],
-        critique: [
-          "You are working on putting your whole face under, opening your eyes, and reaching the bottom to pick up the object.",
-          "Your object pick-up is still developing, so practise going under in a controlled way and coming back up calmly.",
-          "You are reminded to keep your eyes open underwater, take a breath before you go under, and come back up to the surface calmly with the object.",
-          "You are still working on recovering the object, so open your eyes underwater to find it.",
-          "Your technique will improve if you take a full breath before you go down.",
-          "You can build skill by bending your knees and reaching down to the bottom.",
-          "Your confidence will grow with practice in shallower water first.",
-          "A helpful next step is to keep your eyes on the object while you reach.",
-          "Blowing a few bubbles on the way down will help you stay calm underwater.",
-          "Coming up slowly once you have the object will help you stay in control."
+        tip: [
+          "take a breath, bend {their} knees to get {their} whole body under and reach with {their} hand",
+          "keep {their} eyes open underwater to find the object before reaching for it"
         ] },
       { label: "Swim to Survive: jump into deep water, tread 30 sec., and swim/kick on back 10 m",
         group: "Fitness and sequences",
-        praise: [
-          "You jumped into deep water, treaded for 30 seconds and travelled 10 m on your back.",
-          "You completed the whole sequence without stopping.",
-          "You moved from the jump into treading water calmly.",
-          "You set off on your back with control after treading.",
-          "You met both the time and distance requirements.",
-          "Your Swim to Survive sequence flowed from one part to the next.",
-          "You stayed composed in deep water from the entry to the finish.",
-          "You paced yourself so you had energy for the 10 m on your back.",
-          "Your steady treading set you up well for the final swim.",
-          "You showed growing water confidence across the full sequence."
+        term: "the Swim to Survive skills",
+        did: [
+          "jumping into deep water, treading for 30 seconds and covering 10 metres on {their} back",
+          "completing the jump, tread and 10 metres on {their} back without stopping"
         ],
-        critique: [
-          "You are working on the sequence, so go straight from treading into your swim or kick on your back.",
-          "You will keep improving by keeping your mouth and nose above the water for the full 30 seconds.",
-          "You can save energy while treading with slow, smooth movements.",
-          "You are building toward 10 m on your back, so practise that distance on its own.",
-          "Your sequence will improve if you take a calm breath after surfacing.",
-          "A helpful next step is to practise the jump and tread together first.",
-          "To keep going on your back, rest your head in the water and kick steadily.",
-          "Practising the full order will help you move through it without pausing.",
-          "Your treading will feel easier with small hand circles and a steady kick.",
-          "You can repeat the sequence a few times to build stamina."
+        tip: [
+          "move straight from treading water onto {their} back without stopping",
+          "tread with slow, steady movements to save energy for the 10 metres"
         ] },
       { label: "Flutter kick on front (10-15 m)",
         group: "Kicks",
-        praise: [
-          "You flutter kicked on your front for 10-15 m with a steady rhythm.",
-          "You kicked from your hips on your front with a slight bend in your knees.",
-          "Your front kick stayed relaxed with your face in the water.",
-          "You blew steady bubbles while kicking on your front.",
-          "You kept your body flat during your front flutter kick.",
-          "Your small, quick kicks moved you forward on your front.",
-          "Kicking on your front, you kept going over the full distance.",
-          "You kept your legs close together on your front kick.",
-          "Your front flutter kick showed growing leg strength.",
-          "You stayed calm and moved steadily on your front."
+        term: "the front flutter kick",
+        did: [
+          "keeping {their} legs moving steadily for 10-15 metres",
+          "staying flat on the water for the full 10-15 metres"
         ],
-        critique: [
-          "You are working on your front kick, so kick from your hips with only a slight bend in your knees.",
-          "You will keep improving your front kick by looking down so your hips stay high.",
-          "You can move further on your front with small, quick kicks.",
-          "You are building toward 10-15 m on your front, so keep your kick going without pausing.",
-          "Your front kick will improve as you relax your ankles and point your toes.",
-          "A helpful next step for your front kick is to blow bubbles slowly while you kick.",
-          "To keep your legs up on your front, make small splashes with your feet.",
-          "Practising the front kick at the wall will help you feel the movement.",
-          "Your front kick will feel smoother if your legs move close to each other.",
-          "You can use a kickboard to practise your front kick before going without it."
+        tip: [
+          "kick from the hips with only a slight bend in the knees",
+          "keep {their} face in the water and make small, quick kicks near the surface"
         ] },
       { label: "Flutter kick on back (10-15 m)",
         group: "Kicks",
-        praise: [
-          "You flutter kicked on your back for 10-15 m with a steady rhythm.",
-          "You kicked from your hips on your back with your toes pointed.",
-          "Your back kick stayed relaxed with your ears in the water.",
-          "You kept your tummy near the surface while kicking on your back.",
-          "You kept your body flat during your back flutter kick.",
-          "Your small, even kicks moved you along on your back.",
-          "Kicking on your back, you kept going over the full distance.",
-          "You kept your head still on your back kick.",
-          "Your back flutter kick showed growing leg strength.",
-          "You stayed calm and moved steadily on your back."
+        term: "the back flutter kick",
+        did: [
+          "keeping {their} legs moving steadily for 10-15 metres",
+          "keeping {their} ears in the water for the full 10-15 metres"
         ],
-        critique: [
-          "You are working on your back kick, so push your hips up toward the surface.",
-          "You will keep improving your back kick by keeping your knees just under the water.",
-          "You can move further on your back with small, quick kicks from your hips.",
-          "You are building toward 10-15 m on your back, so keep your kick going without pausing.",
-          "Your back kick will improve as you relax your ankles and point your toes.",
-          "A helpful next step for your back kick is to look straight up with your head resting back.",
-          "To stay flat on your back, make the water bubble at your toes.",
-          "Practising with a floating aid held on your chest will help your back kick.",
-          "Your back kick will feel smoother if you avoid a cycling motion with your knees.",
-          "You can try short lengths of back kick before building up the distance."
+        tip: [
+          "push {their} hips up and kick from the hips with {their} toes pointed",
+          "keep {their} knees just under the water and make small, quick kicks"
         ] },
       { label: "Flutter kick on side (10-15 m)",
         group: "Kicks",
-        praise: [
-          "You flutter kicked on your side for 10-15 m with a steady rhythm.",
-          "You kicked from your hips while balanced on your side.",
-          "Your side kick stayed relaxed with your bottom arm stretched ahead.",
-          "You rested your head on your arm while kicking on your side.",
-          "You kept your body in a straight line during your side kick.",
-          "Your even kicks moved you along on your side.",
-          "Kicking on your side, you kept going over the full distance.",
-          "You held your top arm along your body on your side kick.",
-          "Your side flutter kick showed growing balance and leg control.",
-          "You stayed calm and moved steadily on your side."
+        term: "the side flutter kick",
+        did: [
+          "travelling 10-15 metres with {their} bottom arm stretched ahead",
+          "staying balanced on {their} side for the full 10-15 metres"
         ],
-        critique: [
-          "You are working on your side kick, so rest your ear on your bottom arm.",
-          "You will keep improving your side kick by keeping your body long and straight.",
-          "You can stay balanced on your side by keeping your shoulders stacked.",
-          "You are building toward 10-15 m on your side, so keep your kick going without pausing.",
-          "Your side kick will improve as you kick from your hips with relaxed ankles.",
-          "A helpful next step for your side kick is to practise on both your left and right side.",
-          "To stop yourself rolling off your side, keep your bottom arm reaching forward.",
-          "Practising your side kick with a kickboard in your front hand will help your balance.",
-          "Your side kick will feel smoother if your legs move close to each other.",
-          "You can start with a side glide, then add the kick."
+        tip: [
+          "rest {their} ear on {their} bottom arm and keep {their} body in a straight line",
+          "kick from the hips and keep {their} top arm resting along {their} side"
         ] },
       { label: "Whip kick in a vertical position (15-30 sec.) with aid",
         group: "Kicks",
-        praise: [
-          "You did whip kick while upright in the water, with your feet flexed and your ankles kicking out and back in a stretched-out position.",
-          "Your whip kick was steady and controlled with your feet flexed, and the floating aid helped you stay upright.",
-          "Keeping your feet flexed and your kick going, you stayed upright using whip kick for the whole time.",
-          "You kept your whip kick controlled without flutter kicking in between, finishing each kick stretched out.",
-          "You held an upright whip kick with a floating aid, keeping your feet flexed.",
-          "You kicked your ankles out and back and stayed in one spot.",
-          "Your kick was controlled and showed growing coordination.",
-          "You avoided flutter kicking between kicks and kept your rhythm even.",
-          "You stayed upright and relaxed for the full time.",
-          "You finished each kick stretched out, which kept your movements clean."
+        term: "the whip kick in an upright position",
+        did: [
+          "staying upright for 15-30 seconds with both legs moving together",
+          "using a floating aid and keeping a steady rhythm for 15-30 seconds"
         ],
-        critique: [
-          "You are working on keeping your feet flexed and kicking your ankles out and back in a stretched-out position during whip kick.",
-          "Your whip kick is still developing, so try kicking without any flutter kicking in between.",
-          "A helpful next step is to flex your feet, kick your ankles out and back, and finish each kick stretched out while you stay upright with the floating aid.",
-          "You are still learning the whip kick, so keep your feet flexed on every kick.",
-          "Your kick will improve as you move your ankles out and then back together.",
-          "You can build power by finishing each kick with your legs long and straight.",
-          "Your rhythm will feel steadier if you practise slowly while holding the wall.",
-          "A helpful next step is to avoid flutter kicking in between each whip kick.",
-          "Staying upright with your head above the water will help you hold your position.",
-          "Practising the leg movement while sitting at the pool edge will help you feel the pattern."
+        tip: [
+          "bring {their} heels up toward {their} bottom with knees apart and feet wider than knees",
+          "move both legs at the same time and do not flutter kick between whip kicks"
         ] },
       { label: "Front crawl (10-15 m)",
         group: "Strokes and swimming",
-        praise: [
-          "You swam 10-15 m of front crawl with a steady, clear stroke.",
-          "You breathed to the side in front crawl and kept your rhythm for 10-15 m.",
-          "Your front crawl stayed long and smooth over the full distance.",
-          "You kicked steadily from your hips throughout your front crawl.",
-          "You kept your face down between breaths during your 10-15 m front crawl.",
-          "Your arm recovery and breathing in front crawl worked well together.",
-          "Swimming 10-15 m of front crawl without stopping showed your stamina.",
-          "You held a flat body position through your front crawl.",
-          "Your relaxed breathing kept your front crawl controlled to the end.",
-          "You paced your front crawl sensibly and finished the 10-15 m strongly."
+        term: "front crawl",
+        did: [
+          "covering 10-15 metres with a steady kick and {their} arms taking turns",
+          "keeping a smooth breathing rhythm for 10-15 metres"
         ],
-        critique: [
-          "You are working on your front crawl, so blow out underwater before you turn your head to breathe.",
-          "You will keep improving your front crawl by keeping one ear in the water as you breathe to the side.",
-          "You can make your front crawl smoother by reaching forward fully before each pull.",
-          "You are building toward 10-15 m of front crawl, so pace yourself from the first stroke.",
-          "Your front crawl will improve with a steady kick from your hips and relaxed ankles.",
-          "A helpful next step in front crawl is to pull right down past your hips.",
-          "To stay flat in front crawl, look at the bottom of the pool between breaths.",
-          "Practising side breathing with a kickboard will help your front crawl.",
-          "Your front crawl rhythm will settle if you breathe in a regular pattern.",
-          "You can add a little distance to your front crawl each session until 10-15 m feels steady."
+        tip: [
+          "turn {their} head to the side to breathe, then put {their} face back in with {their} arm",
+          "blow out underwater and kick steadily from the hips for the whole distance"
         ] },
       { label: "Back crawl (10-15 m)",
         group: "Strokes and swimming",
-        praise: [
-          "You swam 10-15 m of back crawl with your arms taking turns smoothly.",
-          "You kept your ears in the water and your hips high in back crawl for 10-15 m.",
-          "Your back crawl stayed long and smooth over the full distance.",
-          "You kicked steadily with pointed toes throughout your back crawl.",
-          "You held your head still during your 10-15 m back crawl.",
-          "Your shoulder roll and arm action in back crawl worked well together.",
-          "Swimming 10-15 m of back crawl without stopping showed your stamina.",
-          "You held a flat body position through your back crawl.",
-          "Your relaxed breathing kept your back crawl controlled to the end.",
-          "You swam a straight line on your back crawl and finished the 10-15 m strongly."
+        term: "back crawl",
+        did: [
+          "covering 10-15 metres with a steady kick and {their} arms taking turns",
+          "keeping {their} hips up and arms moving for 10-15 metres"
         ],
-        critique: [
-          "You are working on your back crawl, so keep your arms moving one after the other without pausing.",
-          "You will keep improving your back crawl by pushing your hips up toward the surface.",
-          "You can make your back crawl smoother by entering the water little finger first.",
-          "You are building toward 10-15 m of back crawl, so pace yourself from the first stroke.",
-          "Your back crawl will improve with a steady kick from your hips and knees that stay under the surface.",
-          "A helpful next step in back crawl is to let your shoulders roll with each arm.",
-          "To swim a straighter back crawl, keep your head still and look straight up.",
-          "Practising back crawl kick with your arms at your sides will help your body position.",
-          "Your back crawl arms should reach straight back beside your ears.",
-          "You can add a little distance to your back crawl each session until 10-15 m feels steady."
+        tip: [
+          "keep {their} head still with {their} hips up near the surface",
+          "reach each arm straight back past {their} shoulder and keep {their} kick going"
         ] },
       { label: "Interval training: 4 x 9-12 m flutter kick with 10-15 sec. rests",
         group: "Fitness and sequences",
-        praise: [
-          "You finished all four flutter kick repeats with a strong, steady kick and recovered well during each short rest.",
-          "Your kick stayed steady and came from your hips across all four repeats.",
-          "You kept an even pace through the interval set, with a slight bend in your knees on every repeat.",
-          "Finishing four repeats with only short rests showed your improving stamina and steady kicking.",
-          "You finished all four flutter kick repeats and used each rest to recover.",
-          "You kept your kick steady and even from the first repeat to the last.",
-          "You kicked from your hips with a slight bend in your knees each time.",
-          "Your pacing was sensible, and you finished the set with energy left.",
-          "Your breathing settled quickly during each rest.",
-          "You showed growing stamina across the four repeats."
+        term: "the flutter kick interval set",
+        did: [
+          "finishing all 4 rounds of 9-12 metres with 10-15 second rests",
+          "staying just as steady on the last round as the first"
         ],
-        critique: [
-          "You are working on finishing all four repeats with a strong, steady flutter kick that starts at your hips.",
-          "Your interval kicking is still developing, so keep your kick going without stopping for the whole distance of every repeat.",
-          "A helpful next step is to use each short rest to recover, then start the next repeat kicking from your hips with a slight bend in your knees.",
-          "You are still building stamina for the set, so start at a pace you can hold across all four repeats.",
-          "Your kick will stay steadier if you keep it going without stopping.",
-          "You can use each rest to breathe slowly and prepare for the next repeat.",
-          "Your kicking will improve as you relax your ankles and kick from your hips.",
-          "A helpful next step is to keep your face in the water and blow bubbles while you kick.",
-          "Pacing yourself will help you finish the last repeat as strongly as the first.",
-          "Counting your breaths during the rest will help you recover."
+        tip: [
+          "start at a pace {he} can keep for all 4 rounds",
+          "use each 10-15 second rest to catch {their} breath, then kick steadily from the hips"
         ] },
       { label: "Active participation in Water Smart messages",
         group: "Safety, rescue and first aid",
-        praise: [
-          "You took an active part in the Water Smart talks and shared thoughtful ideas about staying safe in and around the water.",
-          "Your answers in the Water Smart messages showed you understand how to make safe choices at the pool and beyond.",
-          "You showed strong awareness of water safety by answering questions and giving examples in the Water Smart talks.",
-          "Joining in the Water Smart messages with interest showed that you understand why these safety habits matter.",
-          "You joined the Water Smart talks and shared thoughtful ideas about staying safe near water.",
-          "You answered questions with clear examples from your own experience.",
-          "You showed a strong understanding of why safe habits matter at the pool and beyond.",
-          "You took part with interest and connected each message to everyday situations.",
-          "Your answers showed that you can make safe choices around water.",
-          "You explained the safety messages in your own words."
+        term: "the Water Smart safety lessons",
+        did: [
+          "joining in the water safety activities and listening carefully",
+          "taking part in our talks about staying safe around water"
         ],
-        critique: [
-          "You are encouraged to join the Water Smart talks by answering questions and sharing an example of safe behaviour.",
-          "Your Water Smart participation is still developing, so try describing how you would stay safe around water.",
-          "You are reminded to join in the Water Smart talks and explain a safety message in your own words.",
-          "You are still getting familiar with the Water Smart messages, so try to explain each one in your own words.",
-          "Your understanding will grow as you think of an example for each message.",
-          "You can build your knowledge by talking about these messages with friends and family.",
-          "Your answers will improve if you describe when you would use each safety habit.",
-          "A helpful next step is to answer at least one question in each safety talk.",
-          "Looking for water safety signs will help you connect the messages to real life.",
-          "Describing how you would stay safe near open water will help you remember each message."
+        tip: [
+          "share one water safety rule in class or at home",
+          "remember to only go near water with an adult watching"
         ] }
     ]
   },
@@ -846,341 +366,146 @@ Object.assign(LEVEL_DATA, {
     skills: [
       { label: "Forward roll entry into deep water wearing a PFD",
         group: "Entries and exits",
-        praise: [
-          "You did a forward roll into deep water in your lifejacket with control and came back up to the surface calmly.",
-          "Your forward roll entry was smooth and confident, and your lifejacket held you up as you came back to the surface.",
-          "A controlled roll into the water and a calm return to the surface showed your growing comfort with forward roll entries.",
-          "You stayed calm once you were in the water after a safe, controlled forward roll.",
-          "You rolled forward into deep water in your lifejacket and surfaced with control.",
-          "You tucked your chin and kept your body compact during the roll.",
-          "You let your lifejacket hold you up and stayed relaxed afterward.",
-          "Your roll was smooth and unhurried, showing growing confidence.",
-          "You found the surface easily and looked around calmly.",
-          "You moved safely to the side after surfacing."
+        term: "the forward roll entry in a lifejacket",
+        did: [
+          "tipping forward into deep water and coming up calmly",
+          "staying tucked and controlled all the way in"
         ],
-        critique: [
-          "You are working on rolling into the water with control and coming back up to the surface calmly in your lifejacket.",
-          "Your forward roll entry is still developing, so practise a slow, steady roll from the edge.",
-          "You are reminded to stay in control as you roll into deep water, then come back up to the surface and move safely to the side.",
-          "You are still learning the forward roll entry, so tuck your chin and roll slowly from the edge.",
-          "Your roll will improve if you keep your knees close to your chest.",
-          "You can build confidence by practising the roll in shallower water first.",
-          "Your return to the surface will feel smoother if you stay relaxed after the roll.",
-          "A helpful next step is to look for the wall as soon as you surface.",
-          "Taking a calm breath at the edge will help you feel ready to roll.",
-          "Letting your lifejacket lift you will help you come up in control."
+        tip: [
+          "tuck {their} chin to {their} chest and roll forward slowly",
+          "check the lifejacket is snug, then stay tucked until {he} {is} in the water"
         ] },
       { label: "Tuck jump (cannonball) into deep water",
         group: "Entries and exits",
-        praise: [
-          "You did a tuck jump into deep water with confidence, bringing your knees up as you entered and coming back up to the surface calmly.",
-          "Your cannonball entry was well timed and controlled, and you came back up to the surface calmly.",
-          "A confident jump and a calm return to the surface were clear strengths in your tuck jumps.",
-          "You stayed relaxed and calm as you came back up after each tuck jump into deep water.",
-          "You jumped high, pulled your knees up and entered the water in a tight tuck.",
-          "You timed the jump well and surfaced calmly.",
-          "Your cannonball was compact and controlled.",
-          "You stayed relaxed as you came back up after each jump.",
-          "You showed strong confidence in deep water, jumping in again and again.",
-          "You kept your body tucked until you entered the water."
+        term: "the tuck jump (cannonball)",
+        did: [
+          "jumping in with a tight tuck and coming back up calmly",
+          "pulling {their} knees in for a cannonball and surfacing with control"
         ],
-        critique: [
-          "You are working on your tuck jump into deep water, so jump with control and come back up to the surface calmly.",
-          "Your tuck jump is still developing, so practise a confident jump with your knees pulled up and a calm return to the surface.",
-          "A helpful next step is to stay in control as you jump into deep water, then come back up and move safely to the side.",
-          "You are still learning the tuck jump, so pull your knees tightly toward your chest.",
-          "Your jump will improve if you jump strongly upward before you tuck.",
-          "You can build confidence by practising the tuck from a low height first.",
-          "Your entry will feel more controlled if you hold your tuck until you enter the water.",
-          "A helpful next step is to kick up to the surface calmly after the jump.",
-          "Wrapping your arms around your knees will help you stay compact.",
-          "Looking ahead during the jump will help you stay balanced."
+        tip: [
+          "jump up and out first, then pull {their} knees tight to {their} chest",
+          "stay tucked until {he} {is} in the water, then kick calmly back up"
         ] },
       { label: "Tread water (30-60 sec.)",
         group: "Treading water and movement",
-        praise: [
-          "You treaded water for the full time, staying upright with your mouth and nose above the water throughout.",
-          "Your hands moved in small circles and your steady kick kept you balanced and relaxed while treading.",
-          "Staying upright with a steady kick, you built impressive stamina treading water on your own.",
-          "You treaded with confidence, using your hands and legs together to keep your mouth and nose above the water.",
-          "You treaded water for the full time with your head up and your body upright.",
-          "You kept a steady kick going and moved your hands in small, even circles.",
-          "You stayed relaxed and breathed evenly throughout.",
-          "Your mouth and nose stayed above the water the whole time.",
-          "You showed strong stamina, holding the same rhythm from start to finish.",
-          "A smooth, steady technique helped you save energy."
+        term: "treading water",
+        did: [
+          "keeping {their} head above the water for 30-60 seconds",
+          "staying upright with a steady kick and moving {their} hands for 30-60 seconds"
         ],
-        critique: [
-          "You are working on building your treading time, so stay upright with your mouth and nose above the water.",
-          "Your treading for 30 to 60 seconds is still developing, so try moving your hands in small circles and keeping a steady kick.",
-          "A helpful next step is to stay upright, move your hands in small circles, and keep your kick steady so your mouth and nose stay above the water for the full time.",
-          "You are still building your treading time, so keep your body upright and your head above the water.",
-          "Your hand circles will help you stay up if you keep them small and quick.",
-          "You can build stamina by kicking steadily and breathing slowly as you tread.",
-          "Your treading will improve as you relax your shoulders.",
-          "A helpful next step is to add a few seconds to each attempt.",
-          "Keeping your legs moving even when you feel tired will help you finish the time.",
-          "Practising near the wall will help you feel secure while you work on your rhythm."
+        tip: [
+          "keep a steady kick going and move {their} hands in small circles to stay up",
+          "stay upright and breathe slowly to save energy while building up to 30-60 seconds"
         ] },
       { label: "Handstand in shallow water (hands on bottom, feet off bottom, head submerged)",
         group: "Breathing and underwater",
-        praise: [
-          "You did a handstand in shallow water with your hands on the bottom, your feet off the bottom, and your head under the water.",
-          "Your handstand showed solid control, with your hands planted on the bottom and your feet lifted clear while your head stayed under the water.",
-          "Staying calm with your head under the water, you lifted your feet off the bottom and held a steady handstand.",
-          "You looked confident balancing on your hands in shallow water with your head fully under.",
-          "You placed your hands on the bottom, lifted your feet and held a handstand with your head under.",
-          "You stayed balanced and returned to standing with control.",
-          "A steady handstand showed that you are calm and comfortable underwater.",
-          "You kept your legs straight and still while your head was submerged.",
-          "You showed strong body awareness, holding the position without wobbling.",
-          "You looked relaxed and in control throughout."
+        term: "the underwater handstand",
+        did: [
+          "putting {their} hands on the bottom and lifting {their} feet while {their} head was under",
+          "balancing in a handstand with {their} head fully underwater"
         ],
-        critique: [
-          "You are working on placing your hands on the bottom, lifting your feet off the bottom, and keeping your head under the water.",
-          "Your handstand is still developing, so practise lifting your feet off the bottom while you stay calm underwater.",
-          "A helpful next step is to keep your head under and your hands on the bottom as you lift your feet up for the handstand.",
-          "You are still learning the handstand, so place your hands firmly on the bottom first.",
-          "Your balance will improve if you lift your feet slowly while keeping your head under.",
-          "You can build skill by practising a tuck position before extending your legs.",
-          "Your handstand will feel steadier if you look at the bottom of the pool.",
-          "A helpful next step is to take a breath before going down to stay relaxed.",
-          "Practising near the wall will help you feel secure.",
-          "Keeping your body straight will help you hold the position longer."
+        tip: [
+          "place both hands flat on the bottom before kicking {their} feet up",
+          "blow out gently through {their} nose and look at {their} hands to stay balanced"
         ] },
       { label: "Swim underwater (5 m)",
         group: "Breathing and underwater",
-        praise: [
-          "You swam 5 m underwater with your body fully submerged.",
-          "You stayed below the surface for the whole 5 m.",
-          "You completed the underwater distance with calm control.",
-          "Your steady arm and leg actions carried you through the water.",
-          "You managed your breath well during the underwater swim.",
-          "You stayed relaxed while fully submerged.",
-          "You pushed off and held your depth over the distance.",
-          "Your underwater swim looked smooth and confident.",
-          "You surfaced calmly after covering 5 m.",
-          "Swimming underwater with control was a clear strength."
+        term: "swimming underwater",
+        did: [
+          "keeping {their} whole body below the surface for 5 metres",
+          "staying down and moving smoothly for the full 5 metres"
         ],
-        critique: [
-          "You are working on swimming 5 m underwater, so take a relaxed breath before you go down.",
-          "You will keep improving by keeping your whole body under the surface the entire way.",
-          "You can stay submerged by angling your head slightly down.",
-          "You are building distance underwater, so start with shorter swims.",
-          "Your underwater swim will improve with long, strong arm pulls.",
-          "A helpful next step is to push off the wall below the surface.",
-          "To save air underwater, move smoothly and avoid rushing.",
-          "Practising short glides underwater will build your confidence.",
-          "Your depth will stay steadier if you look at the bottom ahead.",
-          "You can release a little air slowly to help you stay down."
+        tip: [
+          "push off below the surface and use long, smooth arm pulls to cover 5 metres",
+          "stay relaxed, keep {their} head angled slightly down and glide after each pull"
         ] },
       { label: "Swim to Survive: roll entry into deep water, tread 30 sec., and swim 25 m",
         group: "Fitness and sequences",
-        praise: [
-          "You moved through the roll entry, 30 seconds of treading, and the 25 m swim in the right order without stopping.",
-          "Your roll entry flowed straight into treading water and then into your swim, and you stayed calm through the sequence.",
-          "You looked confident linking the roll entry, the tread, and the 25 m swim without stopping between skills.",
-          "Moving smoothly through each part of the Swim to Survive sequence showed your growing stamina and water confidence.",
-          "You completed the roll entry, 30 seconds of treading and the 25 m swim in order.",
-          "You stayed calm from the roll to the treading and kept going into the swim.",
-          "You moved from one skill to the next without stopping or losing your rhythm.",
-          "You showed strong determination and finished the sequence with energy left.",
-          "You kept your head up while treading and settled into a steady stroke.",
-          "Linking each skill showed your growing stamina and confidence."
+        term: "the Swim to Survive skills",
+        did: [
+          "rolling into deep water, treading for 30 seconds and swimming 25 metres",
+          "completing the roll entry, tread and 25 metre swim without stopping"
         ],
-        critique: [
-          "You are working on moving through the roll entry, 30 seconds of treading, and the 25 m swim without stopping between skills.",
-          "Your Swim to Survive sequence is still developing, so keep your mouth and nose above the water while treading before you start your swim.",
-          "A helpful next step is to move straight from the roll entry into treading water, then into your 25 m swim, staying calm and relaxed.",
-          "You are still learning to link the skills, so practise each part on its own first.",
-          "Your sequence will improve if you keep your mouth and nose above the water while treading.",
-          "You can build stamina by repeating the sequence a few times each session.",
-          "Your transition will feel smoother if you move straight from treading into your stroke.",
-          "A helpful next step is to take a calm breath after the roll.",
-          "Choosing a comfortable pace for the swim will help you save energy.",
-          "Practising the order of the skills will help you move through them without hesitating."
+        tip: [
+          "stay relaxed while treading for 30 seconds so {he} {has} energy for the swim",
+          "pace the swim so {he} can finish all 25 metres without stopping"
         ] },
       { label: "Flutter kick on back (5 m), then reverse direction",
         group: "Kicks",
-        praise: [
-          "You kicked 5 m on your back, then changed direction with control.",
-          "Your back kick stayed continuous right up to the change of direction.",
-          "You turned smoothly from your back without losing balance.",
-          "You kicked from your hips on your back with relaxed feet.",
-          "Your body stayed long and flat on your back before the change.",
-          "You completed the required distance on your back with a steady rhythm.",
-          "You managed the change from back to front calmly.",
-          "Your back kick showed a slight, easy knee bend.",
-          "You held a streamlined position on your back through the first 5 m.",
-          "Your controlled back kick and direction change worked well together."
+        term: "the back flutter kick and change of direction",
+        did: [
+          "covering 5 metres on {their} back before turning around with control",
+          "keeping {their} legs moving all the way through the turn"
         ],
-        critique: [
-          "You are working on the back kick with a change of direction, so keep kicking as you start to turn.",
-          "You will keep improving by keeping your hips high while kicking on your back.",
-          "You can control the change from back to front by turning your head and shoulders first.",
-          "You are building a smooth sequence, so practise the back kick and the turn separately.",
-          "Your back kick will improve when it starts from your hips with a slight knee bend.",
-          "A helpful next step is to relax your ankles during the back kick.",
-          "To stay streamlined on your back, look straight up until you turn.",
-          "Practising the turn slowly will help you stay balanced.",
-          "Your rhythm on your back will be steadier if your knees stay under the surface.",
-          "You can add speed once the back kick and change of direction feel controlled."
+        tip: [
+          "keep kicking while {he} turn{s} so {he} do{es} not stop",
+          "keep {their} hips up and kick from the hips both before and after the turn"
         ] },
       { label: "Flutter kick on front (5 m), then reverse direction",
         group: "Kicks",
-        praise: [
-          "You kicked 5 m on your front, then changed direction with control.",
-          "Your front kick stayed continuous right up to the change of direction.",
-          "You turned smoothly from your front without losing balance.",
-          "You kicked from your hips on your front with relaxed feet.",
-          "Your body stayed long and flat on your front before the change.",
-          "You completed the required distance on your front with a steady rhythm.",
-          "You managed the change from front to back calmly.",
-          "Your front kick showed a slight, easy knee bend.",
-          "You held a streamlined position on your front through the first 5 m.",
-          "Your controlled front kick and direction change worked well together."
+        term: "the front flutter kick and change of direction",
+        did: [
+          "covering 5 metres on {their} front before turning around with control",
+          "keeping {their} legs moving all the way through the turn"
         ],
-        critique: [
-          "You are working on the front kick with a change of direction, so keep kicking as you start to turn.",
-          "You will keep improving by keeping your face down while kicking on your front.",
-          "You can control the change from front to back by rolling your head and shoulders first.",
-          "You are building a smooth sequence, so practise the front kick and the turn separately.",
-          "Your front kick will improve when it starts from your hips with a slight knee bend.",
-          "A helpful next step is to relax your ankles during the front kick.",
-          "To stay streamlined on your front, reach your arms ahead until you turn.",
-          "Practising the turn slowly will help you stay balanced.",
-          "Your rhythm on your front will be steadier with small, quick kicks.",
-          "You can add speed once the front kick and change of direction feel controlled."
+        tip: [
+          "keep kicking while {he} turn{s} so {he} do{es} not stop",
+          "kick from the hips with slightly bent knees both before and after the turn"
         ] },
       { label: "Front crawl (15-25 m)",
         group: "Strokes and swimming",
-        praise: [
-          "You swam front crawl with a steady kick from your hips and arms that moved one after the other.",
-          "Your breathing was controlled, with your head turned to the side when your arm came up and your face back in the water with your arm.",
-          "Looking down and blowing bubbles, you kept a relaxed body over the whole distance.",
-          "Your arms and kick worked well together to keep you moving forward in a smooth, steady front crawl.",
-          "You swam 15-25 m of front crawl with your arms taking turns and a steady kick from your hips.",
-          "You turned your head to breathe as your arm came up and returned your face to the water with your arm.",
-          "You blew bubbles underwater and kept your body flat and relaxed.",
-          "Your arms and legs worked together to keep you moving smoothly.",
-          "You showed strong coordination and a steady rhythm.",
-          "You finished the distance without stopping and with control."
+        term: "front crawl",
+        did: [
+          "covering 15-25 metres with a steady kick and {their} arms taking turns",
+          "keeping a smooth breathing rhythm for 15-25 metres"
         ],
-        critique: [
-          "You are working on turning your head to the side to breathe when your arm comes up, then putting your face back in the water with your arm.",
-          "Your front crawl is still developing, so kick from your hips with a slight bend in your knees, looking down and blowing bubbles.",
-          "A helpful next step is to keep your arms moving one after the other, bringing each arm over the water, so your swimming stays smooth.",
-          "You are still working on your breathing, so turn your head only as your arm comes up.",
-          "Your stroke will improve if you put your face back in the water with your arm.",
-          "You can build your kick by kicking from your hips with a slight bend in your knees.",
-          "Your front crawl will feel smoother if you keep your arms moving without pausing.",
-          "A helpful next step is to practise your breathing with a kickboard.",
-          "Looking down at the bottom will help you keep your head in line with your body.",
-          "Staying relaxed will help you keep a steady rhythm for the full distance."
+        tip: [
+          "turn {their} head to the side to breathe, then put {their} face back in with {their} arm",
+          "blow out underwater and kick steadily from the hips for the whole distance"
         ] },
       { label: "Back crawl (15-25 m)",
         group: "Strokes and swimming",
-        praise: [
-          "You swam back crawl with your arms moving one after the other, keeping a steady pace over the whole distance.",
-          "Your kick stayed strong with a slight bend in your knees and pointed toes, and your hips stayed up near the top of the water.",
-          "You looked relaxed on back crawl, with your ears in the water and your tummy pushed up to stay close to the top of the water.",
-          "A steady arm action and a steady flutter kick carried you smoothly down the pool on your back.",
-          "You swam 15-25 m of back crawl with your arms taking turns and your ears in the water.",
-          "You pushed your hips up and kicked with pointed toes.",
-          "Your head stayed still and your body stayed flat.",
-          "You kept a steady, relaxed rhythm from start to finish.",
-          "A strong kick supported your arms and kept you moving forward.",
-          "You showed solid control, keeping your body near the surface."
+        term: "back crawl",
+        did: [
+          "covering 15-25 metres with a steady kick and {their} arms taking turns",
+          "keeping {their} hips up and arms moving for 15-25 metres"
         ],
-        critique: [
-          "You are working on keeping your arms moving one after the other without stopping on back crawl.",
-          "Your back crawl kick is still developing, so push your hips up and kick with a slight bend in your knees, pointing your toes.",
-          "A helpful next step is to push your tummy up to the surface to stay as close to the top of the water as possible while you swim on your back.",
-          "You are still working on your arm rhythm, so keep your arms moving one after the other.",
-          "Your kick will improve if you push your hips up and point your toes.",
-          "You can build your technique by keeping your head still with your ears in the water.",
-          "Your stroke will feel smoother if you stay relaxed and avoid rushing.",
-          "A helpful next step is to push your tummy up toward the surface.",
-          "Looking up at the ceiling will help you keep your body flat.",
-          "Practising the arm movement slowly will help you find a steady rhythm."
+        tip: [
+          "keep {their} head still with {their} hips up near the surface",
+          "reach each arm straight back past {their} shoulder and keep {their} kick going"
         ] },
       { label: "Interval training: 2 x 25 m flutter kick with 15-20 sec. rests",
         group: "Fitness and sequences",
-        praise: [
-          "You completed both 25 m flutter kick repeats with 15 to 20 second rests.",
-          "Your flutter kick stayed continuous on each 25 m repeat.",
-          "You kicked from your hips with a slight knee bend through both repeats.",
-          "You used your short rest to recover and start again.",
-          "You kept your feet relaxed during the interval kicking.",
-          "Your second kick repeat stayed as steady as your first.",
-          "You showed leg stamina across both lengths.",
-          "A rhythmic kick carried you through the whole set.",
-          "You paced your effort over the two kick repeats.",
-          "Finishing the kick intervals showed improving fitness."
+        term: "the flutter kick interval set",
+        did: [
+          "finishing all 2 rounds of 25 metres with 15-20 second rests",
+          "staying just as steady on the last round as the first"
         ],
-        critique: [
-          "You are working on the kick intervals, so start the first repeat at a pace you can hold.",
-          "You will keep improving by keeping your flutter kick going for the full 25 m.",
-          "You can kick more efficiently from your hips with relaxed feet.",
-          "You are building leg stamina, so practise shorter repeats first.",
-          "Your kicking will improve if you keep only a slight knee bend.",
-          "A helpful next step is to use the rest to slow your breathing.",
-          "To avoid fading, keep your kick small and rhythmic.",
-          "Practising extra lengths of kick will make two repeats feel easier.",
-          "Your second repeat will be stronger if you do not sprint the first.",
-          "You can gradually shorten your rest toward 15 seconds."
+        tip: [
+          "start at a pace {he} can keep for all 2 rounds",
+          "use each 15-20 second rest to catch {their} breath, then kick steadily from the hips"
         ] },
       { label: "Interval training: 2 x 25 m front or back crawl with 15-20 sec. rests",
         group: "Fitness and sequences",
-        praise: [
-          "You completed both 25 m crawl repeats with 15 to 20 second rests.",
-          "Your front or back crawl stayed recognizable on both repeats.",
-          "You recovered during the short rest and started the next length ready.",
-          "You held your stroke technique across the interval set.",
-          "You paced the two crawl lengths well.",
-          "Your second crawl repeat stayed controlled.",
-          "You showed stamina over both 25 m swims.",
-          "A steady kick supported your stroke on each repeat.",
-          "You kept a regular breathing pattern through the set.",
-          "Finishing both crawl repeats showed improving fitness."
+        term: "the crawl interval set",
+        did: [
+          "finishing all 2 rounds of 25 metres with 15-20 second rests",
+          "staying just as steady on the last round as the first"
         ],
-        critique: [
-          "You are working on the crawl intervals, so choose front or back crawl and keep the technique clear.",
-          "You will keep improving by holding a steady pace on both 25 m repeats.",
-          "You can recover faster by breathing slowly during the rest.",
-          "You are building stamina, so practise one strong length before joining two.",
-          "Your set will improve if your arms keep moving without long pauses.",
-          "A helpful next step is to keep your kick starting from your hips.",
-          "To stay efficient, reach long with every stroke.",
-          "Practising more short repeats will help these feel comfortable.",
-          "Your technique will last longer if you do not rush the first length.",
-          "You can work toward the shorter 15 second rest over time."
+        tip: [
+          "pace the first round so the last one looks just as strong",
+          "use the 15-20 second rests to slow {their} breathing before the next round"
         ] },
       { label: "Active participation in Water Smart messages",
         group: "Safety, rescue and first aid",
-        praise: [
-          "You joined in the Water Smart talks with enthusiasm and shared practical ideas for staying safe near pools, lakes, and rivers.",
-          "Your answers in the Water Smart messages showed you understand how to make safe choices at the pool and in open water.",
-          "You showed strong awareness of water safety by answering questions and giving real-life examples in the Water Smart talks.",
-          "Taking part in the Water Smart messages with interest showed that you understand why safe habits around water matter.",
-          "In the Water Smart talks, you offered practical suggestions for staying safe around pools, lakes and rivers.",
-          "You answered questions with clear, real-life examples.",
-          "You showed a strong understanding of why safe habits matter around water.",
-          "You took part with interest and connected each message to everyday situations.",
-          "Your answers showed that you can make safe choices in open water.",
-          "You explained the safety messages in your own words."
+        term: "the Water Smart safety lessons",
+        did: [
+          "joining in the water safety activities and listening carefully",
+          "taking part in our talks about staying safe around water"
         ],
-        critique: [
-          "You are encouraged to join the Water Smart talks by answering questions and sharing one way you stay safe around water.",
-          "Your Water Smart participation is still developing, so try describing how you would stay safe near open water.",
-          "You are reminded to explain each Water Smart safety message in your own words, using an example from your own life.",
-          "You are still getting familiar with the Water Smart messages, so try to explain each one in your own words.",
-          "Your understanding will grow as you think of an example for each message.",
-          "You can build your knowledge by talking about these messages with friends and family.",
-          "Your answers will improve if you describe when you would use each safety habit.",
-          "A helpful next step is to answer at least one question in each safety talk.",
-          "Looking for water safety signs will help you connect the messages to real life.",
-          "Describing how you would stay safe near open water will help you remember each message."
+        tip: [
+          "share one water safety rule in class or at home",
+          "remember to only go near water with an adult watching"
         ] }
     ]
   },
@@ -1189,367 +514,157 @@ Object.assign(LEVEL_DATA, {
     skills: [
       { label: "Standing dive into deep water",
         group: "Entries and exits",
-        praise: [
-          "You did a standing dive into deep water with confidence, going in head first and coming back up to the surface calmly.",
-          "Your standing dive showed a stretched-out, straight body as you entered, and your return to the surface was calm and controlled.",
-          "You went in head first with control, showing a confident standing dive into deep water.",
-          "A steady, controlled dive and a relaxed return to the surface were clear strengths in your standing dives.",
-          "You stood at the edge, stretched your arms overhead and dove into deep water with a smooth, straight line.",
-          "You kept your head between your arms and entered cleanly.",
-          "Your dive was controlled, and you surfaced calmly.",
-          "You leaned forward slowly and pushed off with control.",
-          "Staying long and straight from take-off to entry showed strong body control.",
-          "You surfaced calmly and returned to the wall with a steady kick."
+        term: "the standing dive",
+        did: [
+          "going in head first, hands leading, and coming back up with control",
+          "showing a confident head-first entry from a standing position"
         ],
-        critique: [
-          "You are working on your standing dive, so enter the water head first, stretched out long and straight, and come back up to the surface calmly.",
-          "Your standing dive into deep water is still developing, so practise a slow, steady entry from the edge.",
-          "A helpful next step is to stay in control as you dive into deep water, then come back up calmly and move safely to the side.",
-          "You are still learning the standing dive, so squeeze your arms against your ears to keep your head tucked.",
-          "Your dive will improve if you lean forward slowly and let your hands lead.",
-          "You can build confidence by practising from a kneeling position first.",
-          "Your entry will feel smoother if you look at the water just ahead of your hands.",
-          "A helpful next step is to stretch your legs out long once you leave the edge.",
-          "Relaxing your body at the edge will help you enter in a straight line.",
-          "Pushing off gently with your legs will help you slide in rather than drop."
+        tip: [
+          "keep {their} arms straight past {their} ears with {their} head tucked between them",
+          "practise from one knee, then a crouch, before diving from standing"
         ] },
       { label: "Forward roll entry into deep water",
         group: "Entries and exits",
-        praise: [
-          "You did a forward roll into deep water with confidence and came back up to the surface calmly.",
-          "Your forward roll entry was smooth and well controlled, and you came back to the surface calmly.",
-          "A controlled roll into the water followed by a relaxed return to the surface showed your comfort with forward roll entries.",
-          "You stayed composed as you came back up after a safe forward roll into deep water.",
-          "You rolled forward into deep water, tucked and surfaced with control.",
-          "You kept your body compact and relaxed during the roll.",
-          "Your roll was smooth and unhurried, showing strong confidence.",
-          "You found the surface easily and looked around calmly.",
-          "You stayed relaxed and in control from the edge to the surface.",
-          "You moved safely to the side after surfacing."
+        term: "the forward roll entry",
+        did: [
+          "rolling forward into deep water and coming back up with control",
+          "staying tucked through the roll and surfacing calmly"
         ],
-        critique: [
-          "You are working on a controlled forward roll into the water, followed by a calm return to the surface.",
-          "Your forward roll entry is still developing, so practise a steady roll from the edge and come back up to the surface calmly.",
-          "You are reminded to stay in control as you roll into deep water, then come back up and move safely to the side.",
-          "You are still refining the forward roll entry, so tuck your chin and roll slowly from the edge.",
-          "Your roll will improve if you keep your knees close to your chest.",
-          "You can build confidence by practising the roll in shallower water first.",
-          "Your return to the surface will feel smoother if you stay relaxed after the roll.",
-          "A helpful next step is to look for the wall as soon as you surface.",
-          "Taking a calm breath at the edge will help you feel ready to roll.",
-          "Staying tucked through the roll will help you rotate smoothly."
+        tip: [
+          "tuck {their} chin to {their} chest and keep {their} knees close while rolling in",
+          "start in a low crouch at the edge and roll forward smoothly"
         ] },
       { label: "Tread water (1-2 min.)",
         group: "Treading water and movement",
-        praise: [
-          "You treaded water for a long time, staying upright with your mouth and nose above the water throughout.",
-          "Your hands moved in small circles and your steady kick kept you balanced and relaxed for the whole time.",
-          "Staying upright and calm, you built excellent stamina treading water for one to two minutes.",
-          "You treaded with confidence, using your hands and legs together to stay in place without effort.",
-          "You treaded water for one to two minutes with your head up and your body upright.",
-          "You kept a steady kick going and moved your hands in small, even circles.",
-          "You stayed relaxed and breathed evenly throughout.",
-          "Your mouth and nose stayed above the water the whole time.",
-          "You showed strong stamina, holding the same rhythm from start to finish.",
-          "A smooth, steady technique helped you save energy."
+        term: "treading water",
+        did: [
+          "keeping {their} head above the water for 1-2 minutes",
+          "staying upright with a steady kick and moving {their} hands for 1-2 minutes"
         ],
-        critique: [
-          "You are working on building toward two minutes of treading by staying upright with your mouth and nose above the water.",
-          "Your treading for one to two minutes is still developing, so try moving your hands in small circles and keeping a steady kick.",
-          "A helpful next step is to stay upright, move your hands in small circles, and keep your kick steady so your mouth and nose stay above the water as you tire.",
-          "You are still building your treading time, so keep your body upright and your head above the water.",
-          "Your hand circles will help you stay up if you keep them small and quick.",
-          "You can build stamina by kicking steadily and breathing slowly as you tread.",
-          "Your treading will improve as you relax your shoulders.",
-          "A helpful next step is to add a few seconds to each attempt.",
-          "Keeping your legs moving even when you feel tired will help you finish the time.",
-          "Practising near the wall will help you feel secure while you work on your rhythm."
+        tip: [
+          "keep a steady kick going and move {their} hands in small circles to stay up",
+          "stay upright and breathe slowly to save energy while building up to 1-2 minutes"
         ] },
       { label: "Front somersault in the water",
         group: "Breathing and underwater",
-        praise: [
-          "You did a front somersault in the water with a tucked, controlled roll and a calm return to the surface.",
-          "Your front somersault showed solid control, and you stayed relaxed underwater as you rolled forward.",
-          "Tucking your body and rolling forward with control, you showed a confident front somersault.",
-          "A smooth roll underwater and a calm return to the surface were clear strengths in your front somersault.",
-          "You tucked your chin and knees and rolled over in a smooth front somersault.",
-          "You stayed in a tight ball all the way around and finished balanced.",
-          "A calm, controlled somersault showed that you are comfortable upside down underwater.",
-          "You blew out gently underwater and rolled over without hurrying.",
-          "You surfaced relaxed and ready for the next skill.",
-          "You kept your body compact and found your balance quickly afterward."
+        term: "the front somersault",
+        did: [
+          "rolling forward all the way around in the water",
+          "completing a head-over-heels forward roll underwater"
         ],
-        critique: [
-          "You are working on tucking your body and rolling forward with control during your front somersault, staying calm underwater.",
-          "Your front somersault is still developing, so practise a smooth roll forward followed by a calm return to the surface.",
-          "You are reminded to stay relaxed as you roll forward in the water and to come back up to the surface calmly when the somersault is done.",
-          "You are still refining the front somersault, so pull your knees in close to your chest.",
-          "Your somersault will improve if you tuck your chin down before you roll.",
-          "You can build comfort by blowing out gently through your nose.",
-          "Your rotation will feel smoother if you start with a small push from the bottom.",
-          "A helpful next step is to practise a slow, tight tuck first.",
-          "Staying relaxed will help you complete a full rotation.",
-          "Keeping your body small and round will help you roll all the way around."
+        tip: [
+          "tuck {their} chin and knees in tight to spin all the way around",
+          "sweep {their} arms to help {him} turn, blowing out through {their} nose"
         ] },
       { label: "Swim underwater (10 m)",
         group: "Breathing and underwater",
-        praise: [
-          "You swam 10 m underwater with your body fully submerged.",
-          "You stayed below the surface for the whole 10 m.",
-          "You completed the longer underwater distance with control.",
-          "Your strong pulls and kicks moved you efficiently underwater.",
-          "You managed your breath well over the 10 m.",
-          "You stayed composed while fully submerged.",
-          "You held your depth steadily over the distance.",
-          "Your underwater swim looked efficient and calm.",
-          "You surfaced in control after covering 10 m.",
-          "Covering 10 m underwater showed strong breath control."
+        term: "swimming underwater",
+        did: [
+          "keeping {their} whole body below the surface for 10 metres",
+          "staying down and moving smoothly for the full 10 metres"
         ],
-        critique: [
-          "You are working on swimming 10 m underwater, so relax and breathe normally before you go down.",
-          "You will keep improving by keeping your whole body submerged to the end.",
-          "You can travel further underwater by gliding after each pull.",
-          "You are building distance, so add a metre or two at a time with supervision.",
-          "Your underwater swim will improve with a streamlined push from the wall.",
-          "A helpful next step is to use long, unhurried strokes below the surface.",
-          "To save air underwater, keep your movements smooth.",
-          "Practising 5 m swims until they feel easy will prepare you for 10 m.",
-          "Your depth will stay constant if your head stays angled slightly down.",
-          "You can surface and rest whenever you need to, then try again."
+        tip: [
+          "push off below the surface and use long, smooth arm pulls to cover 10 metres",
+          "stay relaxed, keep {their} head angled slightly down and glide after each pull"
         ] },
       { label: "Canadian Swim to Survive Standard: roll entry into deep water, tread 1 min., and swim 50 m",
         group: "Fitness and sequences",
-        praise: [
-          "You moved through the roll entry, one minute of treading, and the 50 m swim of the Canadian Swim to Survive Standard in the right order.",
-          "Your roll entry led straight into treading water and then into your swim, showing control and calm from start to finish.",
-          "You showed confidence and stamina linking the roll entry, the one minute tread, and the 50 m swim without stopping.",
-          "Moving smoothly through each part of the Swim to Survive Standard showed your growing stamina and water confidence.",
-          "You completed the roll entry, one minute of treading and the 50 m swim in order.",
-          "You stayed calm from the roll to the treading and kept going into the swim.",
-          "You moved from one skill to the next without stopping or losing your rhythm.",
-          "You showed strong determination and finished the sequence with energy left.",
-          "You kept your head up while treading and settled into a steady stroke.",
-          "Linking each skill showed your growing stamina and confidence."
+        term: "the Canadian Swim to Survive Standard",
+        did: [
+          "rolling into deep water, treading for 1 minute and swimming 50 metres",
+          "completing all three parts of the standard without stopping"
         ],
-        critique: [
-          "You are working on moving through the roll entry, one minute of treading, and the 50 m swim without stopping between skills.",
-          "Your Swim to Survive Standard is still developing, so keep your mouth and nose above the water while treading before you start the swim.",
-          "A helpful next step is to move straight from the roll entry into treading water, then into your 50 m swim, staying calm and relaxed.",
-          "You are still refining the Standard, so practise each part on its own first.",
-          "Your sequence will improve if you keep your mouth and nose above the water while treading.",
-          "You can build stamina by repeating the sequence a few times each session.",
-          "Your transition will feel smoother if you move straight from treading into your stroke.",
-          "A helpful next step is to take a calm breath after the roll.",
-          "Choosing a comfortable pace for the swim will help you save energy.",
-          "Practising the order of the skills will help you move through them without hesitating."
+        tip: [
+          "save energy while treading for the full minute, then pace the 50 metre swim",
+          "practise the roll, tread and swim in order until they flow together"
         ] },
       { label: "Whip kick on back (10-15 m)",
         group: "Kicks",
-        praise: [
-          "You did whip kick on your back with your feet flexed, kicking your ankles out and back in a stretched-out position.",
-          "Your whip kick on your back was steady and controlled, and you moved smoothly along without flutter kicking in between.",
-          "Keeping your feet flexed and your kick going, you travelled the full distance on your back using whip kick.",
-          "You kept your whip kick relaxed and controlled, with each kick finishing in a stretched-out position.",
-          "You swam 10-15 m of whip kick on your back with your feet flexed and your ankles moving out and back.",
-          "You kept your ears in the water and stayed relaxed.",
-          "A smooth whip kick showed that you are building coordination and control.",
-          "You paused briefly after each kick and avoided flutter kicking in between.",
-          "You held the same rhythm for the full distance.",
-          "You finished each kick with your legs together in a stretched-out position."
+        term: "the whip kick on {their} back",
+        did: [
+          "moving both legs together to travel 10-15 metres",
+          "moving both legs together for 10-15 metres on {their} back"
         ],
-        critique: [
-          "You are working on keeping your feet flexed and kicking your ankles out and back in a stretched-out position during whip kick on your back.",
-          "Your whip kick on your back is still developing, so try kicking without any flutter kicking in between.",
-          "A helpful next step is to flex your feet, kick your ankles out and back, and finish each kick stretched out as you travel on your back.",
-          "You are still refining the whip kick, so keep your feet flexed on every kick.",
-          "Your kick will improve if you bring your legs together and pause after each one.",
-          "You can build power by finishing each kick with your legs long and straight.",
-          "Your rhythm will feel steadier if you practise slowly while holding the wall.",
-          "A helpful next step is to avoid flutter kicking in between each whip kick.",
-          "Keeping your head still will help you stay balanced on your back.",
-          "Pushing your tummy up toward the surface will help you travel further with each kick."
+        tip: [
+          "bring {their} heels toward {their} bottom, kick around and finish with feet together",
+          "pause briefly with {their} legs together after each kick and glide"
         ] },
       { label: "Whip kick on front (10-15 m)",
         group: "Kicks",
-        praise: [
-          "You swam 10 to 15 m of whip kick on your front.",
-          "Your hips stayed level with very little tucking to start each kick.",
-          "Both legs moved together evenly in your front whip kick.",
-          "Your heels recovered toward your buttocks before each drive.",
-          "You drove with your knees apart and feet wider than your knees.",
-          "You finished with your feet together and a short pause.",
-          "Your front whip kick carried you steadily forward.",
-          "You kept a flat body position on your front throughout.",
-          "A well-timed whip kick moved you through the full distance.",
-          "Your controlled kicking on your front was a clear strength."
+        term: "the whip kick on {their} front",
+        did: [
+          "moving both legs together to travel 10-15 metres",
+          "moving both legs together while staying flat for 10-15 metres"
         ],
-        critique: [
-          "You are working on your front whip kick, so keep your hips level as you start each kick.",
-          "You will keep improving by moving both legs at the same time on your front whip kick.",
-          "You can gain power by bringing your heels up toward your buttocks.",
-          "You are building the shape, so drive with your feet wider than your knees.",
-          "Your front whip kick will improve if you pause with your feet together after each drive.",
-          "A helpful next step is to practise the whip kick holding the wall on your front.",
-          "To avoid tucking, recover your heels rather than pulling your knees under you.",
-          "Practising with a kickboard will help your front whip kick.",
-          "Your glide will be longer if you finish each kick fully.",
-          "You can count a short pause between whip kicks to improve your timing."
+        tip: [
+          "keep {their} hips level and bring {their} heels up toward {their} bottom",
+          "turn {their} feet out wider than {their} knees, kick around and pause with feet together"
         ] },
       { label: "Breaststroke arms drill (10-15 m)",
         group: "Strokes and swimming",
-        praise: [
-          "You swam 10 to 15 m of the breaststroke arms drill with a matching pull.",
-          "You pulled toward your chest with your elbows higher than your hands.",
-          "Your arms recovered together beyond your head.",
-          "You breathed in a regular pattern and exhaled underwater during the drill.",
-          "Your body stayed flat on your front throughout the arms drill.",
-          "You kept both arms moving evenly.",
-          "A smooth breaststroke pull moved you through the full distance.",
-          "Your breathing matched your arm pull well.",
-          "You reached forward fully after each pull.",
-          "Your controlled arm drill was a clear strength."
+        term: "the breaststroke arms drill",
+        did: [
+          "pulling both hands in together for 10-15 metres with high elbows",
+          "timing each breath with {their} pull for 10-15 metres"
         ],
-        critique: [
-          "You are working on the breaststroke arms drill, so move both arms together.",
-          "You will keep improving by keeping your elbows higher than your hands as you pull.",
-          "You can reach further on each stroke by recovering your arms beyond your head.",
-          "You are building timing, so lift your head to breathe as your hands pull toward your chest.",
-          "Your drill will improve if you breathe out underwater before each breath.",
-          "A helpful next step is to practise the arm pull standing in shallow water.",
-          "To stay flat, return your face to the water as your arms reach forward.",
-          "Practising with a floating aid at your legs will let you focus on your arms.",
-          "Your pull will feel stronger if you keep your hands in front of your shoulders.",
-          "You can slow the drill down until each arm movement matches."
+        tip: [
+          "pull both hands toward {their} chest with high elbows, then stretch them forward together",
+          "lift {their} head to breathe as {he} pull{s}, and blow out underwater as {their} arms reach forward"
         ] },
       { label: "Front crawl (25-50 m)",
         group: "Strokes and swimming",
-        praise: [
-          "You swam 25-50 m of front crawl with a steady, clear stroke.",
-          "You breathed to the side in front crawl and kept your rhythm for 25-50 m.",
-          "Your front crawl stayed long and smooth over the full distance.",
-          "You kicked steadily from your hips throughout your front crawl.",
-          "You kept your face down between breaths during your 25-50 m front crawl.",
-          "Your arm recovery and breathing in front crawl worked well together.",
-          "Swimming 25-50 m of front crawl without stopping showed your stamina.",
-          "You held a flat body position through your front crawl.",
-          "Your relaxed breathing kept your front crawl controlled to the end.",
-          "You paced your front crawl sensibly and finished the 25-50 m strongly."
+        term: "front crawl",
+        did: [
+          "covering 25-50 metres with a steady kick and {their} arms taking turns",
+          "keeping a smooth breathing rhythm for 25-50 metres"
         ],
-        critique: [
-          "You are working on your front crawl, so blow out underwater before you turn your head to breathe.",
-          "You will keep improving your front crawl by keeping one ear in the water as you breathe to the side.",
-          "You can make your front crawl smoother by reaching forward fully before each pull.",
-          "You are building toward 25-50 m of front crawl, so pace yourself from the first stroke.",
-          "Your front crawl will improve with a steady kick from your hips and relaxed ankles.",
-          "A helpful next step in front crawl is to pull right down past your hips.",
-          "To stay flat in front crawl, look at the bottom of the pool between breaths.",
-          "Practising side breathing with a kickboard will help your front crawl.",
-          "Your front crawl rhythm will settle if you breathe in a regular pattern.",
-          "You can add a little distance to your front crawl each session until 25-50 m feels steady."
+        tip: [
+          "turn {their} head to the side to breathe, then put {their} face back in with {their} arm",
+          "blow out underwater and kick steadily from the hips for the whole distance"
         ] },
       { label: "Back crawl (25-50 m)",
         group: "Strokes and swimming",
-        praise: [
-          "You swam 25-50 m of back crawl with your arms taking turns smoothly.",
-          "You kept your ears in the water and your hips high in back crawl for 25-50 m.",
-          "Your back crawl stayed long and smooth over the full distance.",
-          "You kicked steadily with pointed toes throughout your back crawl.",
-          "You held your head still during your 25-50 m back crawl.",
-          "Your shoulder roll and arm action in back crawl worked well together.",
-          "Swimming 25-50 m of back crawl without stopping showed your stamina.",
-          "You held a flat body position through your back crawl.",
-          "Your relaxed breathing kept your back crawl controlled to the end.",
-          "You swam a straight line on your back crawl and finished the 25-50 m strongly."
+        term: "back crawl",
+        did: [
+          "covering 25-50 metres with a steady kick and {their} arms taking turns",
+          "keeping {their} hips up and arms moving for 25-50 metres"
         ],
-        critique: [
-          "You are working on your back crawl, so keep your arms moving one after the other without pausing.",
-          "You will keep improving your back crawl by pushing your hips up toward the surface.",
-          "You can make your back crawl smoother by entering the water little finger first.",
-          "You are building toward 25-50 m of back crawl, so pace yourself from the first stroke.",
-          "Your back crawl will improve with a steady kick from your hips and knees that stay under the surface.",
-          "A helpful next step in back crawl is to let your shoulders roll with each arm.",
-          "To swim a straighter back crawl, keep your head still and look straight up.",
-          "Practising back crawl kick with your arms at your sides will help your body position.",
-          "Your back crawl arms should reach straight back beside your ears.",
-          "You can add a little distance to your back crawl each session until 25-50 m feels steady."
+        tip: [
+          "keep {their} head still with {their} hips up near the surface",
+          "reach each arm straight back past {their} shoulder and keep {their} kick going"
         ] },
       { label: "Interval training: 4 x 25 m front or back crawl with 15-20 sec. rests",
         group: "Fitness and sequences",
-        praise: [
-          "You completed all four 25 m crawl repeats with 15 to 20 second rests.",
-          "Your front or back crawl stayed recognizable through all four lengths.",
-          "You recovered quickly during each short rest.",
-          "You held your technique from the first repeat to the fourth.",
-          "You paced the interval set well.",
-          "Your final crawl repeat stayed controlled.",
-          "You showed stamina across the four 25 m swims.",
-          "A steady kick supported your stroke on every repeat.",
-          "You kept your breathing regular through the set.",
-          "Finishing four crawl repeats showed strong fitness."
+        term: "the crawl interval set",
+        did: [
+          "finishing all 4 rounds of 25 metres with 15-20 second rests",
+          "staying just as steady on the last round as the first"
         ],
-        critique: [
-          "You are working on four crawl repeats, so begin at a pace you can hold to the end.",
-          "You will keep improving by keeping your front or back crawl clear on every length.",
-          "You can recover better by taking slow breaths during each rest.",
-          "You are building stamina, so practise two or three repeats before adding the fourth.",
-          "Your set will improve if your arm action stays continuous.",
-          "A helpful next step is to keep a steady kick from your hips.",
-          "To keep your stroke long when tired, reach fully on each arm.",
-          "Practising regular interval sets will make the rests feel long enough.",
-          "Your last repeat will be stronger if you hold back a little on the first.",
-          "You can move toward 15 second rests as your fitness grows."
+        tip: [
+          "pace the first round so the last one looks just as strong",
+          "use the 15-20 second rests to slow {their} breathing before the next round"
         ] },
       { label: "Sprint front crawl (25 m)",
         group: "Strokes and swimming",
-        praise: [
-          "You sprinted 25 m of front crawl as fast as you could.",
-          "You kept your front crawl turnover quick from start to finish.",
-          "Your strong kick drove your front crawl sprint.",
-          "You pushed off powerfully into your front crawl sprint.",
-          "You limited your breaths and kept your front crawl speed up.",
-          "Your front crawl sprint stayed controlled at full effort.",
-          "You finished your front crawl sprint strongly into the wall.",
-          "A streamlined start helped your front crawl sprint.",
-          "You showed real energy in the 25 m front crawl sprint.",
-          "Your speed in the front crawl sprint was a clear strength."
+        term: "the front crawl sprint",
+        did: [
+          "swimming 25 metres at full speed",
+          "keeping fast arms and a strong kick all the way to the wall"
         ],
-        critique: [
-          "You are working on your front crawl sprint, so increase your arm speed while keeping a full pull.",
-          "You will keep improving by keeping your front crawl kick fast and continuous.",
-          "You can hold speed in front crawl by turning your head only slightly to breathe.",
-          "You are building sprint fitness, so practise short fast front crawl efforts with rest.",
-          "Your front crawl sprint will improve with a tighter streamline off the wall.",
-          "A helpful next step is to take fewer breaths over the front crawl sprint.",
-          "To finish strongly, keep your front crawl stroke going right into the wall.",
-          "Practising 12.5 m front crawl bursts will build your speed.",
-          "Your catch in front crawl should feel firm before you pull hard.",
-          "You can time your front crawl sprint and aim to improve gradually."
+        tip: [
+          "push off tight and streamlined, then kick hard right to the wall",
+          "turn {their} head only a little to breathe so {he} keep{s} {their} speed"
         ] },
       { label: "Active participation in Water Smart messages",
         group: "Safety, rescue and first aid",
-        praise: [
-          "You took an active role in the Water Smart talks and offered thoughtful ideas about safe choices in, on, and around the water.",
-          "Your comments in the Water Smart messages showed you understand how to stay safe in pools, lakes, and rivers.",
-          "You showed mature awareness of water safety by explaining the Water Smart messages and sharing examples from your own experience.",
-          "Engaging with each Water Smart message and sharing examples showed that you understand how safe habits protect you and others.",
-          "In the Water Smart talks, you put forward thoughtful ideas for making safe choices near, on and in the water.",
-          "You answered questions with clear examples from your own experience.",
-          "You showed a mature understanding of why safe habits protect you and others.",
-          "You took part with interest and connected each message to everyday situations.",
-          "Your answers showed that you can make safe choices in pools, lakes and rivers.",
-          "You explained the safety messages in your own words."
+        term: "the Water Smart safety lessons",
+        did: [
+          "joining in the water safety activities and listening carefully",
+          "taking part in our talks about staying safe around water"
         ],
-        critique: [
-          "You are encouraged to take an active part in the Water Smart talks by answering questions and explaining how you would use each message.",
-          "Your Water Smart participation is still developing, so try describing how you would help others stay safe.",
-          "You are reminded to join in the Water Smart talks and put each safety message into your own words.",
-          "You are still getting familiar with the Water Smart messages, so try to explain each one in your own words.",
-          "Your understanding will grow as you think of an example for each message.",
-          "You can build your knowledge by talking about these messages with friends and family.",
-          "Your answers will improve if you describe how you would help others stay safe.",
-          "A helpful next step is to answer at least one question in each safety talk.",
-          "Looking for water safety signs will help you connect the messages to real life.",
-          "Describing how you would stay safe near open water will help you remember each message."
+        tip: [
+          "share one water safety rule in class or at home",
+          "remember to only go near water with an adult watching"
         ] }
     ]
   },
@@ -1558,471 +673,201 @@ Object.assign(LEVEL_DATA, {
     skills: [
       { label: "Shallow dive into deep water",
         group: "Entries and exits",
-        praise: [
-          "You performed a shallow dive that stayed close to the surface and came up quickly.",
-          "You entered head first on a flat path into deep water.",
-          "Your shallow dive was controlled and streamlined.",
-          "You surfaced quickly after your shallow entry.",
-          "You led with your hands and kept your head protected between your arms.",
-          "Your forward push gave your shallow dive a smooth angle.",
-          "You kept your body long as you entered.",
-          "You moved straight from your dive toward the surface.",
-          "Your shallow dive showed confident technique.",
-          "You judged the entry angle of your shallow dive well."
+        term: "the shallow dive",
+        did: [
+          "diving at a flat angle, staying near the surface and coming up quickly",
+          "entering head first on a shallow path with control"
         ],
-        critique: [
-          "You are working on your shallow dive, so aim forward and keep your path close to the surface.",
-          "You will keep improving by squeezing your arms against your ears as you enter.",
-          "You can surface sooner from your shallow dive by angling your hands upward after entry.",
-          "You are building the angle, so practise your shallow dive only in deep water.",
-          "Your shallow dive will improve with a strong push forward from your legs.",
-          "A helpful next step is to focus on a spot ahead before you dive.",
-          "To avoid going deep, keep your entry flat and your body firm.",
-          "Practising from a lower position first will build confidence in your shallow dive.",
-          "Your entry will be cleaner if your hands lead and your body follows the same line.",
-          "You can ask your instructor to watch the angle of each shallow dive."
+        tip: [
+          "aim {their} hands forward rather than down, then tilt them up after entry to surface quickly",
+          "push forward off the edge with {their} arms squeezed against {their} ears"
         ] },
       { label: "Stride entry into deep water",
         group: "Entries and exits",
-        praise: [
-          "You made a stride entry into deep water and kept your head above the surface.",
-          "You entered feet first with your head staying clear of the water.",
-          "Your stride entry was balanced and controlled.",
-          "You stepped out strongly and settled at the surface.",
-          "You kept your eyes forward during the stride entry.",
-          "Your timing in the stride entry kept your face dry.",
-          "You moved smoothly from the entry into surface support.",
-          "Your stride shape in the air was clear.",
-          "You showed confident control with your stride entry.",
-          "You stayed ready to swim as soon as you landed."
+        term: "the stride entry",
+        did: [
+          "stepping in and keeping {their} head above the water",
+          "landing with control and keeping {their} face dry"
         ],
-        critique: [
-          "You are working on your stride entry, so step out with one leg forward and one back.",
-          "You will keep improving by squeezing your legs together as you enter so your head stays up.",
-          "You can keep your head above water by pressing down with your arms on entry.",
-          "You are building control, so keep your eyes on a point straight ahead.",
-          "Your stride entry will improve if you lean slightly forward as you step out.",
-          "A helpful next step is to practise the leg action before trying the full entry.",
-          "To land feet first, step out rather than jumping upward.",
-          "Practising from a low deck will build your confidence.",
-          "Your recovery will be quicker if your hands start sculling as you land.",
-          "You can repeat the stride entry until your head stays dry each time."
+        tip: [
+          "step out with one leg forward and one back, then squeeze them together as {he} land{s}",
+          "keep {their} eyes forward and press down with {their} arms to keep {their} head up"
         ] },
       { label: "Compact jump into deep water",
         group: "Entries and exits",
-        praise: [
-          "You made a compact jump into deep water, feet first and upright.",
-          "You crossed your legs and held your arms tight to your body.",
-          "You protected your airway throughout the compact jump.",
-          "Your body stayed vertical as you entered.",
-          "Your compact shape was tight and controlled.",
-          "You surfaced calmly after your compact jump.",
-          "You held your position from take-off to entry.",
-          "You covered your airway confidently during the jump.",
-          "Your feet-first compact entry showed safe technique.",
-          "You kept your compact shape all the way into the water."
+        term: "the compact jump",
+        did: [
+          "jumping in upright and feet first with legs crossed and arms tight",
+          "covering {their} nose and mouth on the way in"
         ],
-        critique: [
-          "You are working on the compact jump, so cross your legs before you enter.",
-          "You will keep improving by keeping your arms tight against your body.",
-          "You can protect your airway better by covering your nose and mouth early.",
-          "You are building a vertical entry, so look straight ahead rather than down.",
-          "Your compact jump will improve if you step off and keep your body upright.",
-          "A helpful next step is to practise the arm and leg position on the deck first.",
-          "To enter feet first, avoid leaning forward as you leave the edge.",
-          "Practising from a low edge will help your compact shape stay tight.",
-          "Your entry will be safer if you hold your position until you slow down underwater.",
-          "You can check that the water is deep and clear before every jump."
+        tip: [
+          "cross {their} legs, hold {their} arms tight to {their} body and cover {their} nose and mouth",
+          "step off the edge and stay straight up and down so {he} enter{s} feet first"
         ] },
       { label: "Legs-only surface support (30-60 sec.)",
         group: "Treading water and movement",
-        praise: [
-          "You held yourself at the surface with only your legs for 30 to 60 seconds.",
-          "You stayed upright with your mouth and nose above the water.",
-          "Your supportive lifesaving kick was easy to recognize.",
-          "You kept your legs working steadily for the required time.",
-          "You supported yourself calmly without using your arms.",
-          "A strong, even kick held your position.",
-          "Your upright posture stayed stable throughout.",
-          "You managed your breathing while your legs did the work.",
-          "You showed solid leg endurance in the surface support.",
-          "You met the time while staying controlled."
+        term: "staying afloat using only {their} legs",
+        did: [
+          "keeping {their} head up for 30-60 seconds using only {their} legs",
+          "holding {their} mouth and nose above water with a strong kick for 30-60 seconds"
         ],
-        critique: [
-          "You are working on legs-only support, so keep your body upright with your mouth and nose clear.",
-          "You will keep improving by using a clear lifesaving kick such as the eggbeater.",
-          "You can stay higher by keeping your knees apart and feet wider than your knees.",
-          "You are building toward 60 seconds, so start with 30 and add time gradually.",
-          "Your support will improve if your kick stays continuous.",
-          "A helpful next step is to practise the kick while holding the pool edge.",
-          "To save energy, keep your shoulders relaxed and your breathing slow.",
-          "Practising short holds several times will build leg strength.",
-          "Your position will be steadier if your hips stay under your shoulders.",
-          "You can fold your arms across your chest once your kick feels reliable."
+        tip: [
+          "use a strong eggbeater or whip kick with {their} knees apart",
+          "start with shorter times and build up to 30-60 seconds without using {their} arms"
         ] },
       { label: "Back somersault in the water",
         group: "Breathing and underwater",
-        praise: [
-          "You performed a back somersault in the water with a full backward rotation.",
-          "You rolled head over heels backward with control.",
-          "Your tight shape helped you rotate smoothly.",
-          "You stayed oriented and surfaced calmly after the somersault.",
-          "You blew out gently to stay comfortable while upside down.",
-          "Your backward roll looked confident and complete.",
-          "You started and finished the somersault in a balanced position.",
-          "You kept your chin and knees tucked through the roll.",
-          "You used your hands to help you rotate evenly.",
-          "Your controlled back somersault was a clear strength."
+        term: "the back somersault",
+        did: [
+          "rolling backward all the way around in the water",
+          "completing a head-over-heels backward roll underwater"
         ],
-        critique: [
-          "You are working on your back somersault, so tuck your knees to your chest before you rotate.",
-          "You will keep improving by sweeping your hands to help you roll backward.",
-          "You can stay comfortable by blowing out gently through your nose.",
-          "You are building a full rotation, so keep your body small and round.",
-          "Your somersault will improve if you drive your knees over your head.",
-          "A helpful next step is to practise a slow tuck float before adding the rotation.",
-          "To roll straight back, move both hands evenly.",
-          "Practising in water that is deep enough will give you space to rotate.",
-          "Your orientation will improve if you look at your knees as you turn.",
-          "You can take a relaxed breath before each attempt."
+        tip: [
+          "pull {their} knees to {their} chest and sweep {their} hands to roll backward",
+          "blow out through {their} nose and stay tucked until {he} come{s} all the way around"
         ] },
       { label: "Swim underwater (5-10 m) to recover an object",
         group: "Breathing and underwater",
-        praise: [
-          "You swam 5 to 10 m underwater, recovered the object and brought it up.",
-          "You kept your body fully submerged on the way to the object.",
-          "You covered the underwater distance before picking up the object.",
-          "You returned to the surface with the object in hand.",
-          "You stayed calm while searching below the surface.",
-          "Your efficient underwater strokes saved your breath.",
-          "You located the object and secured it with control.",
-          "You held your depth over the full underwater swim.",
-          "You surfaced smoothly after the recovery.",
-          "Your underwater swim and recovery showed strong breath control."
+        term: "the underwater swim to pick up an object",
+        did: [
+          "swimming 5-10 metres fully underwater and bringing up the object",
+          "staying under for 5-10 metres and returning to the surface with the object"
         ],
-        critique: [
-          "You are working on the recovery swim, so keep your whole body under the surface all the way to the object.",
-          "You will keep improving by building toward 10 m underwater a little at a time.",
-          "You can find the object sooner by keeping your eyes open and looking ahead.",
-          "You are building efficiency underwater, so glide after each strong pull.",
-          "Your recovery will improve if you reach for the object as you arrive rather than stopping first.",
-          "A helpful next step is to practise the underwater swim without the object.",
-          "To come up safely, bring the object with you and look up as you rise.",
-          "Practising shorter distances with supervision will build your confidence.",
-          "Your breath will last longer underwater if you stay relaxed.",
-          "You can plan your path to the object before you leave the surface."
+        tip: [
+          "keep {their} whole body under the water and glide after each pull to save breath",
+          "keep {their} eyes open, swim right to the object and bring it up with {him}"
         ] },
       { label: "Eggbeater kick on back (10-15 m)",
         group: "Kicks",
-        praise: [
-          "You travelled 10 to 15 m on your back with the eggbeater kick.",
-          "Your eggbeater legs drove in turn toward the middle of your body.",
-          "You kept your knees apart and feet wider than your knees on the eggbeater.",
-          "Your alternating eggbeater action was smooth.",
-          "You stayed on your back and moved steadily with the eggbeater.",
-          "You completed the full eggbeater distance with control.",
-          "Your semi-circular eggbeater drive gave you consistent power.",
-          "You relaxed your upper body while your eggbeater did the work.",
-          "A rhythmic eggbeater kick carried you on your back.",
-          "Your eggbeater technique was a clear strength."
+        term: "the eggbeater kick on {their} back",
+        did: [
+          "circling {their} legs in turn to travel 10-15 metres",
+          "keeping {their} legs taking turns over 10-15 metres on {their} back"
         ],
-        critique: [
-          "You are working on the eggbeater on your back, so let one leg drive while the other recovers.",
-          "You will keep improving your eggbeater with half circles toward the middle of your body.",
-          "You can add power to the eggbeater by keeping your feet wider than your knees.",
-          "You are building toward 15 m of eggbeater on your back, so practise shorter lengths first.",
-          "Your eggbeater will improve with your knees held apart.",
-          "A helpful next step is to practise the eggbeater sitting on the pool edge.",
-          "To keep the eggbeater smooth, avoid snapping both legs together.",
-          "Practising a slow eggbeater will help your timing.",
-          "Your body will stay higher on your back if your hips are lifted during the eggbeater.",
-          "You can speed up once the eggbeater pattern feels even."
+        tip: [
+          "let one leg drive while the other recovers, circling toward the middle",
+          "keep {their} knees apart and feet wider than {their} knees"
         ] },
       { label: "Scissor kick on side (10-15 m)",
         group: "Kicks",
-        praise: [
-          "You travelled 10 to 15 m on your side with the scissor kick.",
-          "Your legs moved at the same time in the scissor kick.",
-          "You extended one leg forward and one back to start each scissor drive.",
-          "You squeezed your legs together powerfully in each scissor kick.",
-          "You stayed on your side throughout the scissor kick.",
-          "Your scissor kick gave you a clear push and glide.",
-          "You completed the full distance with the scissor kick.",
-          "Your side position stayed balanced during the scissor kick.",
-          "You recovered both legs together before each scissor drive.",
-          "Your scissor kick technique was a clear strength."
+        term: "the scissor kick",
+        did: [
+          "staying on {their} side and travelling 10-15 metres",
+          "opening and squeezing {their} legs together strongly for 10-15 metres"
         ],
-        critique: [
-          "You are working on the scissor kick, so stay on your side for the whole distance.",
-          "You will keep improving by sending one leg forward and one back before you squeeze them in the scissor kick.",
-          "You can get more drive from the scissor kick by snapping your legs together firmly.",
-          "You are building toward 15 m of scissor kick on your side, so practise shorter lengths first.",
-          "Your scissor kick will improve if both legs move and recover at the same time.",
-          "A helpful next step is to practise the scissor action holding the wall on your side.",
-          "To travel further, glide briefly after each scissor kick.",
-          "Practising on both sides will help you find your stronger scissor kick.",
-          "Your balance on your side will improve with your bottom arm reaching ahead.",
-          "You can slow the scissor kick down until the shape is clear."
+        tip: [
+          "reach one leg forward and one back, then squeeze them together",
+          "stay on {their} side and glide briefly after each kick"
         ] },
       { label: "Breaststroke (25-50 m)",
         group: "Strokes and swimming",
-        praise: [
-          "You swam 25 to 50 m of breaststroke with a pull, breathe, kick and stretch sequence.",
-          "Your breaststroke arms pulled together with elbows higher than your hands.",
-          "You kept your hips level and tucked very little to start each breaststroke kick.",
-          "Your breaststroke kick was even, with feet wider than your knees on the drive.",
-          "You stretched into a full streamline after each breaststroke kick.",
-          "You breathed regularly and exhaled underwater during breaststroke.",
-          "Your breaststroke body position stayed flat on your front.",
-          "You covered the breaststroke distance with smooth timing.",
-          "Your arms recovered together beyond your head in breaststroke.",
-          "Your well-coordinated breaststroke was a clear strength."
+        term: "breaststroke",
+        did: [
+          "moving both arms together and both legs together for 25-50 metres",
+          "timing the pull, breath, kick and glide for 25-50 metres"
         ],
-        critique: [
-          "You are working on breaststroke timing, so follow pull, breathe, kick and stretch.",
-          "You will keep improving your breaststroke by stretching fully after each kick.",
-          "You can pull more effectively in breaststroke with elbows higher than your hands.",
-          "You are building your breaststroke kick, so bring your heels toward your buttocks.",
-          "Your breaststroke will improve if your hips stay level when the kick begins.",
-          "A helpful next step is to drive your breaststroke kick with knees apart and feet wider.",
-          "To stay flat in breaststroke, return your face to the water as your arms reach forward.",
-          "Practising breaststroke arms and legs separately will sharpen your technique.",
-          "Your breaststroke will feel smoother if you exhale underwater before each breath.",
-          "You can build up from 25 m to 50 m of breaststroke as your timing holds."
+        tip: [
+          "follow the order pull, breathe, kick and glide on every stroke",
+          "bring {their} heels up toward {their} bottom and finish each kick with {their} feet together"
         ] },
       { label: "Front crawl (50-100 m), with body roll and a pull slightly wider than the body",
         group: "Strokes and swimming",
-        praise: [
-          "You swam 50-100 m of front crawl with a smooth body roll.",
-          "You kept your front crawl pull slightly wider than your body and held your rhythm.",
-          "Your body roll made your front crawl strokes long and relaxed.",
-          "You rotated your shoulders and hips together in front crawl.",
-          "You breathed with your body roll during front crawl and stayed in line.",
-          "Your wider pull in front crawl gave you steady forward drive.",
-          "Over the full distance, your front crawl stayed controlled and efficient.",
-          "You paired a steady kick with a well-timed body roll in front crawl.",
-          "Your front crawl technique held together right to the end.",
-          "You showed strong stamina and a polished front crawl stroke."
+        term: "front crawl with body roll",
+        did: [
+          "turning {their} body smoothly with each stroke for 50-100 metres",
+          "using a pull slightly wider than {their} body for 50-100 metres"
         ],
-        critique: [
-          "You are refining your front crawl body roll, so let your hips and shoulders turn together.",
-          "You will keep improving your front crawl by pulling slightly wider than your body without crossing the midline.",
-          "You can breathe more easily in front crawl by letting your body roll bring your mouth clear.",
-          "You are building a longer front crawl stroke, so reach forward as you rotate onto that side.",
-          "Your front crawl will improve if you roll evenly to both sides.",
-          "A helpful next step in front crawl is to practise a side kick drill with a slow change of sides.",
-          "To hold your front crawl line, keep your head still while your body rotates beneath it.",
-          "Practising single-arm front crawl will help you feel the wider pull.",
-          "Your front crawl pull should finish past your hip before your arm leaves the water.",
-          "You can count strokes per length in front crawl to check that your roll is helping you glide."
+        tip: [
+          "roll {their} shoulders and hips together with each stroke",
+          "pull slightly wider than {their} body and finish past {their} hip"
         ] },
       { label: "Back crawl (50-100 m), with body roll and a pull slightly wider than the body",
         group: "Strokes and swimming",
-        praise: [
-          "You swam 50-100 m of back crawl with a smooth body roll.",
-          "You kept your back crawl pull slightly wider than your body and held your rhythm.",
-          "Your body roll made your back crawl strokes long and relaxed.",
-          "You rotated your shoulders and hips together in back crawl.",
-          "You kept your head still while your body rolled in back crawl.",
-          "Your wider pull in back crawl gave you steady forward drive.",
-          "Over the full distance, your back crawl stayed controlled and efficient.",
-          "You paired a steady kick with a well-timed body roll in back crawl.",
-          "Your back crawl technique held together right to the end.",
-          "You showed strong stamina and a polished back crawl stroke."
+        term: "back crawl with body roll",
+        did: [
+          "turning {their} body smoothly with each stroke for 50-100 metres",
+          "keeping {their} head still from start to finish over 50-100 metres"
         ],
-        critique: [
-          "You are refining your back crawl body roll, so let each shoulder lift clear as the other arm pulls.",
-          "You will keep improving your back crawl by sweeping your pull slightly wider than your body.",
-          "You can reach a deeper catch in back crawl by rolling toward your pulling arm.",
-          "You are building a longer back crawl stroke, so enter with a straight arm beyond your shoulder.",
-          "Your back crawl will improve if you roll evenly to both sides.",
-          "A helpful next step in back crawl is to practise a six-kick roll from side to side.",
-          "To swim a straight back crawl, keep your eyes up while your body rotates.",
-          "Practising single-arm back crawl will help you feel the wider pull.",
-          "Your back crawl pull should finish with a push down past your hip.",
-          "You can keep your hips high in back crawl by kicking steadily through each roll."
+        tip: [
+          "roll toward the pulling arm so the other shoulder lifts clear",
+          "sweep the pull slightly wider than {their} body while {their} head stays still"
         ] },
       { label: "Head-up front crawl (10-15 m)",
         group: "Strokes and swimming",
-        praise: [
-          "You swam 10 to 15 m of head-up front crawl with your eyes above the surface.",
-          "You kept watching ahead during your head-up front crawl.",
-          "Your head-up front crawl covered the full distance.",
-          "A strong kick held you up in head-up front crawl.",
-          "Your arms kept a steady rhythm in head-up front crawl.",
-          "You stayed controlled with your head up in front crawl.",
-          "Your eyes stayed clear of the water throughout the front crawl.",
-          "You completed head-up front crawl without losing pace.",
-          "Your head-up front crawl looked confident.",
-          "You held your head steady during front crawl."
+        term: "head-up front crawl",
+        did: [
+          "keeping {their} eyes above the water as {he} swam",
+          "watching ahead the whole way without stopping"
         ],
-        critique: [
-          "You are working on head-up front crawl, so keep your eyes above the surface the whole way.",
-          "You will keep improving your head-up front crawl with a strong, continuous kick.",
-          "You can steady your head in front crawl by looking at one point ahead.",
-          "You are building toward 15 m of head-up front crawl, so start with 10 m.",
-          "Your head-up front crawl will improve with quick, firm arm strokes.",
-          "A helpful next step is to keep your elbows high in head-up front crawl.",
-          "To keep your hips from sinking in front crawl, kick from your hips without pausing.",
-          "Practising a few head-up front crawl strokes within a normal length will build strength.",
-          "Your front crawl will feel easier with your chin resting at the surface.",
-          "You can add distance once your head-up front crawl stays level."
+        tip: [
+          "keep a strong kick going to hold {their} hips up while {their} head stays above water",
+          "keep {their} chin at the surface and eyes forward, using quick, steady arm strokes"
         ] },
       { label: "Interval training: 4 x 50 m front crawl, back crawl, or breaststroke with 30 sec. rests",
         group: "Fitness and sequences",
-        praise: [
-          "You finished all four 50 m repeats with a steady, even stroke and recovered well during each 30 second rest.",
-          "Your pace stayed controlled across the whole interval set, and your stroke stayed smooth from the first repeat to the last.",
-          "You showed strong stamina through the interval training, keeping your technique clear and your kick steady each time.",
-          "Using the rests to recover and then starting each repeat with a relaxed, steady stroke showed your improved stamina.",
-          "You swam four 50 m repeats and used each 30-second rest to recover.",
-          "You kept your stroke steady and even from the first repeat to the last.",
-          "Your kick supported your arms and kept your body flat on every repeat.",
-          "Your pacing was sensible, and you finished the set with energy left.",
-          "You showed strong stamina across the whole interval set.",
-          "Your breathing settled quickly during each rest."
+        term: "the 50 metre interval set",
+        did: [
+          "finishing four 50 metre rounds with 30 second rests",
+          "keeping {their} chosen stroke strong across four 50 metre rounds"
         ],
-        critique: [
-          "You are working on finishing all four 50 m repeats with a smooth, steady stroke and a steady kick from your hips.",
-          "Your interval swimming is still developing, so keep your stroke technique clear for the whole distance of each repeat.",
-          "A helpful next step is to use each 30 second rest to recover, then begin the next repeat with a relaxed, steady stroke.",
-          "You are still building stamina for the set, so start at a pace you can hold across all four repeats.",
-          "Your stroke will stay smoother if you keep your arms moving one after the other.",
-          "You can use each rest to breathe slowly and prepare for the next repeat.",
-          "Your kicking will improve as you relax your ankles and kick from your hips.",
-          "A helpful next step is to count your strokes so you stay consistent.",
-          "Pacing yourself will help you finish the last repeat as strongly as the first.",
-          "Focusing on a smooth stroke will help you hold your technique when you feel tired."
+        tip: [
+          "choose an even pace so all four rounds look similar",
+          "use the 30 second rests to recover before pushing off again"
         ] },
       { label: "Sprint front crawl (25-50 m)",
         group: "Strokes and swimming",
-        praise: [
-          "You sprinted front crawl with quick arms and a strong kick.",
-          "You held your front crawl technique while swimming at full effort.",
-          "Your front crawl sprint showed real power from start to finish.",
-          "You limited your breaths and kept your front crawl sprint moving fast.",
-          "You drove through your front crawl sprint right into the wall.",
-          "Your fast, steady kick supported a confident front crawl sprint.",
-          "In your front crawl sprint, you stayed flat and streamlined.",
-          "You built your speed well in front crawl and kept it up.",
-          "Your strong push off the wall gave your front crawl sprint a quick start.",
-          "You showed energy and control in your front crawl sprint."
+        term: "the front crawl sprint",
+        did: [
+          "swimming 25-50 metres at full speed",
+          "keeping fast arms and a strong kick all the way to the wall"
         ],
-        critique: [
-          "You are working on your front crawl sprint, so keep your arm turnover quick without shortening your pull.",
-          "You will keep improving your front crawl sprint by turning your head only a little to breathe.",
-          "You can hold more speed in front crawl with a fast kick from your hips.",
-          "You are building toward a full-effort front crawl sprint, so practise short bursts with rest.",
-          "Your front crawl sprint will improve with a tighter streamline off the wall.",
-          "A helpful next step in front crawl sprinting is to take fewer breaths per length.",
-          "To avoid slowing down in front crawl, keep kicking right to the wall.",
-          "Practising fast 12.5 m front crawl efforts will help you build speed.",
-          "Your front crawl hand should catch the water firmly before you pull hard.",
-          "You can aim to keep your front crawl stroke long even as you speed up."
+        tip: [
+          "push off tight and streamlined, then kick hard right to the wall",
+          "turn {their} head only a little to breathe so {he} keep{s} {their} speed"
         ] },
       { label: "Sprint back crawl (25-50 m)",
         group: "Strokes and swimming",
-        praise: [
-          "You sprinted back crawl with quick arms and a strong kick.",
-          "You held your back crawl technique while swimming at full effort.",
-          "Your back crawl sprint showed real power from start to finish.",
-          "You kept your head still and your back crawl sprint straight.",
-          "You drove through your back crawl sprint all the way to the end.",
-          "Your fast, steady kick supported a confident back crawl sprint.",
-          "In your back crawl sprint, your hips stayed high and your body flat.",
-          "You built your speed well in back crawl and kept it up.",
-          "Your strong push off the wall gave your back crawl sprint a quick start.",
-          "You showed energy and control in your back crawl sprint."
+        term: "the back crawl sprint",
+        did: [
+          "swimming 25-50 metres at full speed",
+          "keeping quick arms and a strong kick to the very end"
         ],
-        critique: [
-          "You are working on your back crawl sprint, so keep your arms turning over without a pause at your hips.",
-          "You will keep improving your back crawl sprint with a fast kick that makes the water boil at your toes.",
-          "You can hold more speed in back crawl by keeping your hips near the surface.",
-          "You are building toward a full-effort back crawl sprint, so practise short bursts with rest.",
-          "Your back crawl sprint will improve with a tight streamline off the wall.",
-          "A helpful next step in back crawl sprinting is to breathe in a steady rhythm with your arms.",
-          "To avoid drifting in back crawl, look straight up and enter your hands in line with your shoulders.",
-          "Practising fast 12.5 m back crawl efforts will help you build speed.",
-          "Your back crawl shoulders should roll quickly to match your arm speed.",
-          "You can aim to keep your back crawl stroke full even as you speed up."
+        tip: [
+          "keep {their} arms moving quickly without pausing at {their} sides",
+          "keep {their} hips high and kick hard right to the end"
         ] },
       { label: "Sprint breaststroke (25-50 m)",
         group: "Strokes and swimming",
-        praise: [
-          "You sprinted breaststroke with a powerful kick and a quick pull.",
-          "You held your breaststroke timing while swimming at full effort.",
-          "Your breaststroke sprint showed real power from start to finish.",
-          "You kept your glide short and your breaststroke sprint moving fast.",
-          "You drove through your breaststroke sprint right into the wall.",
-          "Your strong, even kick supported a confident breaststroke sprint.",
-          "In your breaststroke sprint, you stayed streamlined between strokes.",
-          "You built your speed well in breaststroke and kept it up.",
-          "Your strong push off the wall gave your breaststroke sprint a quick start.",
-          "You showed energy and control in your breaststroke sprint."
+        term: "the breaststroke sprint",
+        did: [
+          "swimming 25-50 metres at full speed",
+          "keeping {their} timing even while going fast"
         ],
-        critique: [
-          "You are working on your breaststroke sprint, so shorten your glide while keeping your timing clear.",
-          "You will keep improving your breaststroke sprint with a faster recovery of your hands.",
-          "You can hold more speed in breaststroke by snapping your legs together at the end of each kick.",
-          "You are building toward a full-effort breaststroke sprint, so practise short bursts with rest.",
-          "Your breaststroke sprint will improve with a tight streamline off the wall.",
-          "A helpful next step in breaststroke sprinting is to keep your pull compact and quick.",
-          "To avoid drag in breaststroke, keep your knees close as you bring your heels up.",
-          "Practising fast 12.5 m breaststroke efforts will help you build speed.",
-          "Your breaststroke head should rise only as much as you need to breathe.",
-          "You can aim to finish every breaststroke kick fully even as you speed up."
+        tip: [
+          "make the glide shorter while keeping the pull, breathe, kick order",
+          "squeeze {their} legs together firmly at the end of each kick"
         ] },
       { label: "Workout 300 m: warm-up, 4 x 25 m front crawl, 4 x 25 m back crawl, and cool-down",
         group: "Fitness and sequences",
-        praise: [
-          "You finished the 300 m workout with a relaxed warm-up, steady front crawl and back crawl sets, and a calm cool-down.",
-          "Your workout showed steady pacing and stamina, and your technique stayed smooth from the warm-up to the cool-down.",
-          "You showed strong stamina by moving through each part of the 300 m workout in order.",
-          "Keeping a steady pace through your front crawl and back crawl sets, you finished the whole workout calmly.",
-          "You completed the 300 m workout, moving through the warm-up, the sets and the cool-down in order.",
-          "You paced your effort across the whole workout and finished strongly.",
-          "Your technique stayed smooth from the first length to the last.",
-          "A steady rhythm and regular breathing carried you through each set.",
-          "You showed strong stamina and discipline.",
-          "You finished with a calm, relaxed cool-down."
+        term: "the 300 metre workout",
+        did: [
+          "completing the warm-up, the front and back crawl sets and the cool-down",
+          "keeping up a steady effort from start to finish"
         ],
-        critique: [
-          "You are working on moving through the 300 m workout in order, with a warm-up, front crawl and back crawl sets, and a cool-down.",
-          "Your 300 m workout is still developing, so pace your effort so your stroke stays steady through each set.",
-          "A helpful next step is to keep your arms moving one after the other and your kick steady as you move from the warm-up into the sets and the cool-down.",
-          "You are still building stamina for the workout, so choose a pace you can hold for each set.",
-          "Your technique will stay smoother if you keep your arms moving one after the other.",
-          "You can build endurance by keeping your kick steady throughout.",
-          "Your pacing will improve if you check your effort at the end of each set.",
-          "A helpful next step is to use the warm-up to find a comfortable rhythm.",
-          "Using the cool-down to relax your stroke will help you recover.",
-          "Focusing on a smooth stroke will help you hold your technique when you feel tired."
+        tip: [
+          "keep to the 15 second rests during the crawl sets",
+          "use the warm-up to settle into a pace {he} can hold for all 300 metres"
         ] },
       { label: "Water Smart messages: Swim with a Buddy, Wear a Lifejacket, Check the Ice, Swim to Survive, Within Arms' Reach",
         group: "Safety, rescue and first aid",
-        praise: [
-          "You took an active part in the Water Smart talks and explained each of the five safety messages with understanding.",
-          "Your thoughtful answers about each Water Smart message showed you understand how to stay safe around pools, lakes, and ice.",
-          "You showed strong awareness of water safety by explaining how a buddy, a lifejacket, checking the ice, and staying within arms' reach protect people.",
-          "Taking part in the Water Smart messages with interest and real examples showed that you understand why these safety habits matter.",
-          "In the Water Smart talks, you talked through all five safety messages and showed that you understood each one.",
-          "You gave clear, practical examples for each message.",
-          "You showed a strong awareness of how a buddy, a lifejacket and checking the ice protect people.",
-          "You joined the discussion with interest and connected each message to real situations.",
-          "Your answers showed that you can make safe choices in pools, lakes and on ice.",
-          "You explained the safety messages in your own words."
+        term: "the Water Smart safety messages",
+        did: [
+          "discussing lifejackets, swimming with a buddy and ice safety",
+          "showing understanding of how to stay safe around pools, lakes and ice"
         ],
-        critique: [
-          "You are encouraged to join the Water Smart talks and explain all five safety messages in your own words.",
-          "Your Water Smart knowledge is still developing, so try describing when you would wear a lifejacket and how you would check the ice.",
-          "You are reminded to share an example of each Water Smart message, including swimming with a buddy and staying within arms' reach.",
-          "You are still getting familiar with all five Water Smart messages, so try to explain each one in your own words.",
-          "Your understanding will grow as you think of an example for each message.",
-          "You can build your knowledge by talking about these messages with friends and family.",
-          "Your answers will improve if you describe how you would check the ice.",
-          "A helpful next step is to answer at least one question in each safety talk.",
-          "Looking for water safety signs will help you connect the messages to real life.",
-          "Describing when you would wear a lifejacket will help you remember each message."
+        tip: [
+          "explain each message in {their} own words with a real example",
+          "pick one message to share with family, such as always wearing a lifejacket in a boat"
         ] }
     ]
   }

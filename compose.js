@@ -17,19 +17,28 @@ function findSkill(level, label) {
   return data ? data.skills.find(s => s.label === label) : undefined;
 }
 
-// Possessive wording: "their" unless the student's gender is given ('female' -> her, 'male' -> his).
-function possessive(gender) {
-  return gender === 'female' ? 'her' : gender === 'male' ? 'his' : 'their';
-}
+// How the swimmer is referred to after their name. "plural" picks the verb form ("they are", "you are").
+const PRONOUNS = {
+  female: { he: 'she', him: 'her', their: 'her', themself: 'herself', plural: false },
+  male: { he: 'he', him: 'him', their: 'his', themself: 'himself', plural: false },
+  neutral: { he: 'they', him: 'them', their: 'their', themself: 'themselves', plural: true },
+  you: { he: 'you', him: 'you', their: 'your', themself: 'yourself', plural: true }
+};
+
+// Verb tokens: "{he} {is}" gives "she is" or "they are"; "get{s}" gives "gets" or "get".
+const VERB_FORMS = {
+  is: ['is', 'are'], was: ['was', 'were'], has: ['has', 'have'],
+  s: ['s', ''], es: ['es', ''], ies: ['ies', 'y']
+};
 
 function fillTokens(template, voice, name, gender) {
-  const you = voice === 'you';
-  return template
-    .replace(/\{S\}/g, you ? 'you' : name)
-    .replace(/\{their\}/g, you ? 'your' : possessive(gender))
-    .replace(/\{is\}/g, you ? 'are' : 'is')
-    .replace(/\{has\}/g, you ? 'have' : 'has')
-    .replace(/\{name\}/g, name);
+  const p = voice === 'you' ? PRONOUNS.you : PRONOUNS[gender] || PRONOUNS.neutral;
+  return template.replace(/\{(\w+)\}/g, (token, key) => {
+    if (key === 'name') return name;
+    if (key === 'He') return capitalizeFirst(p.he);
+    if (VERB_FORMS[key]) return VERB_FORMS[key][p.plural ? 1 : 0];
+    return typeof p[key] === 'string' ? p[key] : token;
+  });
 }
 
 function capitalizeFirst(text) {
@@ -49,59 +58,25 @@ function cleanNote(text) {
   return note;
 }
 
-function lowercaseFirst(text) {
-  return text.charAt(0).toLowerCase() + text.slice(1);
-}
-
-// A sentence can follow a linking phrase ("In addition, ...") only if it opens with the subject.
-function canTakeLead(template, voice) {
-  return template.startsWith('{S}') || (voice === 'you' && /^Your?\b/.test(template));
-}
-
-const LEAD_PROBABILITY = 0.7;
-
-// Wording that makes a linking phrase repeat itself, e.g. "To keep improving, Sam will keep improving by...".
-// A phrase is skipped for any sentence that already contains one of its words.
-const LEAD_ECHOES = {
-  'To keep improving,': ['improv'],
-  'As a next step,': ['next step'],
-  'Looking ahead,': ['ahead', 'looking'],
-  'To build on this,': ['build'],
-  'Going forward,': ['forward', 'going'],
-  'In addition,': ['in addition', 'also'],
-  'On top of that,': ['on top of that'],
-  'As well,': ['as well'],
-  'Also,': ['also']
-};
-
-function echoesLead(lead, template) {
-  const text = template.toLowerCase();
-  return (LEAD_ECHOES[lead] || []).some(word => text.includes(word));
-}
-
 function pickVariant(pool, avoid) {
   const fresh = pool.filter(p => !avoid.has(p));
   const source = fresh.length ? fresh : pool;
   return source[Math.floor(Math.random() * source.length)];
 }
 
-// Sandwich order: intro, praise (s1), critique (w1), praise (s2), closing.
-// `avoid` is a Set of previously used templates so regenerating / batching varies the wording.
+// Sandwich order: intro, strength, area for growth, second strength, closing.
+// One sentence style is used for the whole comment so the sentences read as one paragraph.
+// `avoid` is a Set of previously used wording so regenerating / batching varies it.
 function buildComment({ level, name: rawName, gender, s1, s2, w1, notes = {}, avoid = new Set() }) {
   const name = formatName(rawName).split(' ')[0];
   const voice = getVoice(level);
-  const phrases = PHRASES[voice];
-  // The sentences to choose from for one part: an empty list means "None", null means unknown.
-  const poolFor = (label, kind) => {
-    if (label === NONE_CHOICE) return [];
-    if (label === KEEP_CHOICE) return kind === 'critique' ? KEEP_PRACTISING[voice] : null;
-    const skill = findSkill(level, label);
-    return skill ? skill[kind] : null;
-  };
-  const praisePool1 = poolFor(s1, 'praise');
-  const praisePool2 = poolFor(s2, 'praise');
-  const critiquePool = poolFor(w1, 'critique');
-  if (!praisePool1 || !praisePool2 || !critiquePool) return null;
+
+  // A skill, null for "None", or undefined for a choice this level does not have.
+  const choice = label => (label === NONE_CHOICE ? null : findSkill(level, label));
+  const first = choice(s1);
+  const second = choice(s2);
+  const growth = w1 === KEEP_CHOICE ? 'keep' : choice(w1);
+  if (first === undefined || second === undefined || growth === undefined) return null;
 
   const picks = [];
   const take = pool => {
@@ -109,29 +84,30 @@ function buildComment({ level, name: rawName, gender, s1, s2, w1, notes = {}, av
     picks.push(template);
     return template;
   };
-  const render = (template, note, leadPool) => {
-    let sentence = capitalizeFirst(fillTokens(template, voice, name, gender));
-    const leads = leadPool ? leadPool.filter(lead => !echoesLead(lead, template)) : [];
-    if (leads.length && canTakeLead(template, voice) && Math.random() < LEAD_PROBABILITY) {
-      const lead = take(leads);
-      sentence = `${lead} ${voice === 'you' ? lowercaseFirst(sentence) : sentence}`;
-    }
-    const extra = cleanNote(note);
-    return extra ? `${sentence} ${extra}` : sentence;
-  };
+  const render = template => capitalizeFirst(fillTokens(template, voice, name, gender));
+  const withNote = (sentence, note) => [sentence, cleanNote(note)].filter(Boolean).join(' ');
 
-  // A part set to "None" adds no sentence, but a note typed for it is still included.
-  const part = (pool, note, leadPool) => (pool.length ? render(take(pool), note, leadPool) : cleanNote(note));
+  const styles = STYLES[voice];
+  const styleKey = take(Object.keys(styles).map(key => `${voice}:${key}`));
+  const style = styles[styleKey.split(':')[1]];
 
-  // "To build on this," and the praise linking phrases only make sense after earlier praise.
-  const hasFirstPraise = praisePool1.length > 0;
-  const critiqueLeads = hasFirstPraise ? LEADS.critique : LEADS.critique.filter(lead => lead !== 'To build on this,');
+  const praise = (frame, skill) => render(frame.replace('{term}', skill.term).replace('{did}', take(skill.did)));
+  const nextStep = (frame, skill) => render(frame.replace('{term}', skill.term).replace('{tip}', take(skill.tip)));
 
-  const intro = render(take(phrases.intros));
-  const praise1 = part(praisePool1, notes.s1);
-  const critique = part(critiquePool, notes.w1, critiqueLeads);
-  const praise2 = part(praisePool2, notes.s2, hasFirstPraise ? LEADS.praise : null);
-  const closing = render(take(phrases.closings));
+  const intro = render(take(PHRASES[voice].intros));
 
-  return { text: [intro, praise1, critique, praise2, closing].filter(Boolean).join(' '), picks };
+  // The first skill praised gets the opening wording; "also" only appears on a second one.
+  const firstText = withNote(first ? praise(style.first, first) : '', notes.s1);
+  const secondText = withNote(second ? praise(first ? style.second : style.first, second) : '', notes.s2);
+
+  let growthText = '';
+  if (growth === 'keep') growthText = render(take(KEEP_PRACTISING[voice]));
+  else if (growth) growthText = nextStep(first || second ? style.growth : style.growthOnly, growth);
+  growthText = withNote(growthText, notes.w1);
+
+  const closing = render(take(PHRASES[voice].closings));
+
+  // With no first strength, the second one moves up so the comment still opens with praise.
+  const middle = first ? [firstText, growthText, secondText] : [firstText, secondText, growthText];
+  return { text: [intro, ...middle, closing].filter(Boolean).join(' '), picks };
 }

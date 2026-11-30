@@ -2,22 +2,21 @@
 
 A report-card helper for swim instructors. Pick a class level, choose two
 strengths and one area for growth (the "sandwich method"), and the app assembles a
-comment by mixing and matching pre-written praise and critique sentences for each
-skill. Everything runs in the browser: no accounts, no server, no API keys, and no data leaves the device.
+comment from pre-written wording for each skill. Everything runs in the browser: no accounts, no server, no API keys, and no data leaves the device.
 
 Live site: https://d4niel-devs.github.io/swimnotes/
 
 ## How comments are built
 
-`intro, praise (Strength 1), critique (Area for growth), praise (Strength 2), closing`
+`intro, strength 1, area for growth, strength 2, closing`
 
-- Every skill has 10 praise and 10 critique variants; intros and closings have 8 variants per voice.
-- Variants are picked at random; **Regenerate** and **Generate all comments** avoid repeating wording.
-- Sentences that open with the swimmer's first name (or "you") are sometimes given a short linking phrase ("In addition,", "To keep improving,") so the comment flows like a paragraph.
-- Optional note fields under Strength 1, Strength 2, and Area for growth are appended to the end of that part of the comment.
-- Voice follows the level: Parent & Tot (parent and child), Preschool / Swim For Life 1-8 (child by name), Swim For Life 9-11 and Youth & Adult (addressed as "you").
+- For each skill, the phrase bank holds its proper name (such as "the back glide"), 2 or 3 descriptions of what it looks like done well, and 2 things to try next.
+- These are placed into one of 3 sentence styles per voice. Each style's sentences are written to follow one another, so a comment reads as one paragraph and every skill is named.
+- Wording is picked at random; **Regenerate** and **Generate all comments** avoid repeating it between classmates. In a large class where many swimmers share a skill, some sentences will repeat.
+- Optional note fields under Strength 1, Strength 2, and Area for growth are added right after that part of the comment.
+- Voice follows the level: Parent & Tot (about the child, with next steps for the parent), Preschool / Swim For Life 1-8 (about the swimmer by name), Swim For Life 9-11 and Youth & Adult (addressed as "you").
 - Student names are always capitalized, and comments use the first name only.
-- Each student has an optional **Gender** toggle (shown for levels whose comments name the swimmer). Leave it off for neutral wording ("their"), or press **Male** or **Female** to use "his" or "her". Press the same button again to clear it.
+- Each student has an optional **Gender** toggle (shown for levels whose comments name the swimmer). Leave it off for "they" and "their", or press **Male** or **Female** to use "he/his" or "she/her". Press the same button again to clear it.
 
 ## Generated comments and PDF
 
@@ -45,8 +44,8 @@ script.js             interface logic (classes, students, results, copy, PDF)
 generate.js           connects the UI to the comment engine
 compose.js            comment-assembly engine (no DOM)
 pdf.js                PDF export (no libraries), laid out like the Word report-card template
-data/phrases.js       intro, closing and linking-phrase pools
-data/*.js             per-level skills with praise/critique variants
+data/phrases.js       sentence styles, intros, closings and "Keep practising" wording
+data/*.js             per-level skills: name, descriptions and next steps
 fonts/                self-hosted DM Sans and DM Serif Display (OFL licence)
 ```
 
@@ -55,17 +54,28 @@ fonts/                self-hosted DM Sans and DM Serif Display (OFL licence)
 Each skill looks like:
 
 ```js
-{ label: "Tread water (15 sec.)",
-  praise:   ["...", "...", "..."],   // 10 variants
-  critique: ["...", "...", "..."] }  // 10 variants
+{ label: "Float on back (5 sec.)",
+  group: "Floats, glides and rolls",
+  term: "the back float",                    // the skill's proper name, used inside sentences
+  did: [                                     // 2 or 3: what it looked like, starting with an "-ing" word
+    "lying calmly on {their} back with {their} ears in the water for 5 seconds", "..."
+  ],
+  tip: [                                     // 2: one thing to try, starting with a plain verb
+    "rest {their} head back until {their} ears are in the water", "..."
+  ] }
 ```
 
-Tokens available in name-voice sentences: `{S}` (subject), `{their}`, `{is}`, `{has}`, `{name}`.
-Youth & Adult and Patrol files are written directly in second person.
-Writing rules: no pass/fail, good/bad or "worked hard"; critiques must say how to improve using test-sheet technique.
-Plain language for parents: say "lifejacket" (not PFD), "blowing bubbles" (not exhalation), "upright in the water" (not vertical body position), and so on.
-In each skill, at least 3 praise and 4 critique variants should start with `{S}` (or "You"/"Your" in second-person files) so linking phrases can be placed in front of them.
-The skill `label`s follow the curriculum test-sheet wording (they still say "PFD") because they drive the dropdowns; only the comment sentences are plain-language. Where a test sheet combines positions or strokes in one line (front and back floats, for example), each one is listed separately so it can be commented on by itself, and every sentence for it names that position or stroke. Rolls in both directions, moving forwards, backwards and sideways, and fitness sequences such as Swim to Survive and interval training stay as one skill.
+Tokens follow the Gender toggle (and become "you" for older swimmers): `{he}`, `{He}`, `{him}`, `{their}`, `{themself}`, `{name}`.
+Verbs that change with "they" or "you" use `{is}`, `{was}`, `{has}`, `{s}`, `{es}` and `{ies}`, as in `{he} get{s}` or `{he} reach{es}`.
+In Parent & Tot, `{he}` means the child, and "you" in a next step means the parent.
+
+Writing rules:
+- Use the real swimming term (treading water, back glide, whip kick) and add a few plain words where a parent may need them, such as "small hand circles (sculling)".
+- Each description and next step must be concrete and match the test sheet's "must see" points.
+- Do not repeat the skill's name inside its descriptions.
+- Say "lifejacket" rather than PFD.
+
+The skill `label`s follow the curriculum test-sheet wording (they still say "PFD") because they drive the dropdowns; `term` is the name that appears in the comment. Where a test sheet combines positions or strokes in one line (front and back floats, for example), each one is listed separately so it can be commented on by itself, and its `term` names that position or stroke. Rolls in both directions, moving forwards, backwards and sideways, and fitness sequences such as Swim to Survive and interval training stay as one skill.
 
 ## Design notes
 

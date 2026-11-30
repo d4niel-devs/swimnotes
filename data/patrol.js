@@ -4,549 +4,234 @@ Object.assign(LEVEL_DATA, {
     skills: [
       { label: "Swim 25 m head-up front crawl",
         group: "Strokes and swimming",
-        praise: [
-          "You swam 25 m of head-up front crawl with your eyes forward.",
-          "You kept your chin at the surface and your front crawl arms moving steadily.",
-          "Your head-up front crawl stayed controlled over the full 25 m.",
-          "You kicked strongly to hold your body up during head-up front crawl.",
-          "You watched where you were going the whole way while swimming head-up front crawl.",
-          "Your arms and legs worked well together in head-up front crawl.",
-          "Keeping your head up, you swam a steady front crawl for 25 m.",
-          "You showed solid stamina during 25 m of head-up front crawl.",
-          "Your strong kick supported a confident head-up front crawl.",
-          "You held your head steady and your front crawl rhythm even."
+        term: "head-up front crawl",
+        did: [
+          "keeping {their} eyes above the water as {he} swam",
+          "watching ahead the whole way without stopping"
         ],
-        critique: [
-          "You are working on head-up front crawl, so keep your chin at the surface and your eyes forward.",
-          "You will keep improving your head-up front crawl with a stronger kick to hold your hips up.",
-          "You can make head-up front crawl feel easier by using quick, short arm strokes.",
-          "You are building toward 25 m of head-up front crawl, so practise short lengths first.",
-          "Your head-up front crawl will improve as you keep your head still instead of swinging it side to side.",
-          "A helpful next step in head-up front crawl is to keep your elbows high as your arms come forward.",
-          "To stay high in head-up front crawl, keep kicking from your hips without pausing.",
-          "Practising front crawl with your head up for a few strokes at a time will help you build strength.",
-          "Your arms in head-up front crawl should enter just ahead of your head and pull straight back.",
-          "You can alternate normal and head-up front crawl to build up to the full 25 m."
+        tip: [
+          "keep a strong kick going to hold {their} hips up while {their} head stays above water",
+          "keep {their} chin at the surface and eyes forward, using quick, steady arm strokes"
         ] },
       { label: "Swim 25 m head-up breaststroke",
         group: "Strokes and swimming",
-        praise: [
-          "You swam 25 m of head-up breaststroke with your eyes forward.",
-          "You kept your chin at the surface and your breaststroke timing smooth.",
-          "Your head-up breaststroke stayed controlled over the full 25 m.",
-          "You used a strong whip kick to move forward in head-up breaststroke.",
-          "You watched where you were going the whole way while swimming head-up breaststroke.",
-          "Your pull and kick worked well together in head-up breaststroke.",
-          "Keeping your head up, you swam a steady breaststroke for 25 m.",
-          "You showed solid stamina during 25 m of head-up breaststroke.",
-          "Your even kick supported a confident head-up breaststroke.",
-          "You held your head steady and your breaststroke rhythm even."
+        term: "head-up breaststroke",
+        did: [
+          "keeping {their} eyes above the water for 25 metres",
+          "watching ahead the whole way across 25 metres"
         ],
-        critique: [
-          "You are working on head-up breaststroke, so keep your chin at the surface and your eyes forward.",
-          "You will keep improving your head-up breaststroke by finishing each kick with your feet together.",
-          "You can stay higher in head-up breaststroke with small, steady arm pulls in front of your chest.",
-          "You are building toward 25 m of head-up breaststroke, so practise short lengths first.",
-          "Your head-up breaststroke will improve as you pull first, then kick, with your head held steady.",
-          "A helpful next step in head-up breaststroke is to flex your feet before each kick.",
-          "To avoid sinking in head-up breaststroke, keep your glide short and your hips high.",
-          "Practising breaststroke kick with your head up on a kickboard will help you build strength.",
-          "Your arms in head-up breaststroke should stay in front of your shoulders as you pull.",
-          "You can alternate normal and head-up breaststroke to build up to the full 25 m."
+        tip: [
+          "keep {their} chin at the surface and use a short glide so {he} stay{s} up",
+          "finish each kick with {their} feet together to keep moving with {their} head up"
         ] },
       { label: "Ready position with a stationary scull (30 sec.)",
         group: "Treading water and movement",
-        praise: [
-          "You held the ready position with a stationary scull for 30 seconds.",
-          "You kept your toes at or near the surface while sculling in the ready position.",
-          "Your support scull kept you steady in one place for the full time.",
-          "You showed clear stationary control throughout the 30 seconds.",
-          "Your hands worked smoothly to hold your ready position.",
-          "Staying in place in the ready position came with confidence.",
-          "You met the time requirement while keeping your position.",
-          "Your calm, effective scull made the ready position look controlled.",
-          "You stayed balanced and did not drift while sculling.",
-          "You maintained a steady ready position from start to finish."
+        term: "the ready position with a stationary scull",
+        did: [
+          "staying in one spot for 30 seconds with {their} toes near the surface",
+          "using a steady scull to hold the ready position for 30 seconds"
         ],
-        critique: [
-          "You are working on your ready position, so keep your toes at or near the surface.",
-          "You will keep improving your scull with smooth, continuous hand movements.",
-          "You can stay in one place by pushing evenly with both hands.",
-          "You are building toward 30 seconds, so practise shorter holds first.",
-          "Your control will improve as you keep your hands angled to press against the water.",
-          "A helpful next step is to relax your shoulders while your hands keep sculling.",
-          "To stop drifting, keep both sculling hands moving at the same speed.",
-          "Practising the scull in shallow water will help you feel the support it gives.",
-          "Your ready position will feel steadier if your eyes stay forward.",
-          "You can add a few seconds at a time until 30 seconds feels controlled."
+        tip: [
+          "sit back with {their} toes near the surface and scull with flat, steady hands",
+          "push evenly with both hands so {he} do{es} not drift while sculling"
         ] },
       { label: "Carry a 2.3 kg object 15 m using a lifesaving kick of your choice",
         group: "Treading water and movement",
-        praise: [
-          "You carried the 2.3 kg object 15 m using your chosen lifesaving kick.",
-          "You kept your head above the surface while carrying the object.",
-          "Your lifesaving kick gave you steady drive over the full 15 m.",
-          "You controlled your direction well during the carry.",
-          "You completed the 15 m without stopping.",
-          "Your kick mechanics stayed clear while you held the weight.",
-          "Carrying the object with control showed real leg strength.",
-          "You held the object securely and travelled in a straight line.",
-          "You chose a kick that suited you and kept it consistent.",
-          "You managed the added weight calmly from start to finish."
+        term: "carrying a 2.3 kg object",
+        did: [
+          "moving it 15 metres while keeping {their} head above water",
+          "keeping control of {their} direction over 15 metres"
         ],
-        critique: [
-          "You are working on the carry, so keep your head above the surface the whole way.",
-          "You will keep improving by keeping your lifesaving kick even and continuous.",
-          "You can control your direction by checking where you are heading.",
-          "You are building toward 15 m without stopping, so start with shorter distances.",
-          "Your carry will improve as you hold the object close to your body.",
-          "A helpful next step is to practise your chosen kick without the object first.",
-          "To stay high in the water, keep your knees apart and drive strongly.",
-          "Practising with a lighter object will help you build leg strength.",
-          "Your kick will feel more powerful if you finish each drive fully.",
-          "You can try both whip and eggbeater kicks to find the one that supports you best."
+        tip: [
+          "keep a strong, steady lifesaving kick going and hold the object close",
+          "practise the kick without the object first, then carry it a little farther each time up to 15 metres"
         ] },
       { label: "Foot-first surface dive (maximum depth 2 m)",
         group: "Breathing and underwater",
-        praise: [
-          "You performed a foot-first surface dive with a vertical descent.",
-          "You reached depth in your foot-first dive with ease.",
-          "Your body stayed upright as you went down feet first.",
-          "You raised your arm above your head on the way back up.",
-          "Your foot-first surface dive was controlled from start to finish.",
-          "You dropped straight down without drifting during the foot-first dive.",
-          "You stayed calm below the surface and came up safely.",
-          "A strong kick set up your foot-first surface dive nicely.",
-          "You showed clear technique in going down feet first.",
-          "You returned from your foot-first dive with an arm extended overhead."
+        term: "the foot-first surface dive",
+        did: [
+          "going straight down feet first and coming up with one arm raised",
+          "showing a controlled feet-first descent"
         ],
-        critique: [
-          "You are working on your foot-first surface dive, so kick up first to help drive you straight down.",
-          "You will keep improving by keeping your body vertical as you descend feet first.",
-          "You can reach depth more easily in the foot-first dive by streamlining your legs.",
-          "You are building toward the full depth in your foot-first dive, no deeper than 2 m.",
-          "Your foot-first dive will improve as you sweep your arms upward to help you sink.",
-          "A helpful next step is to extend one arm above your head as you come up from your foot-first dive.",
-          "To go straight down feet first, keep your legs together and toes pointed.",
-          "Practising the foot-first dive in water you are comfortable in will build confidence.",
-          "Your feet-first descent will feel smoother if you stay relaxed.",
-          "You can check your position after each foot-first dive and adjust your body line."
+        tip: [
+          "kick up first, then point {their} toes and sweep {their} arms upward to sink straight down",
+          "keep {their} body straight and come up with one arm stretched above {their} head, going no deeper than 2 metres"
         ] },
       { label: "Head-first surface dive (maximum depth 2 m)",
         group: "Breathing and underwater",
-        praise: [
-          "You performed a head-first surface dive with a vertical descent.",
-          "You reached depth in your head-first dive with ease.",
-          "You bent at the hips and lifted your legs to go down head first.",
-          "You raised your arm above your head on the way back up.",
-          "Your head-first surface dive was smooth and controlled.",
-          "You went straight down in your head-first dive without drifting.",
-          "You stayed calm below the surface and came up safely.",
-          "Your arms helped you drive down cleanly head first.",
-          "You showed clear technique in your head-first surface dive.",
-          "You returned from your head-first dive with an arm extended overhead."
+        term: "the head-first surface dive",
+        did: [
+          "going straight down head first and coming up with one arm raised",
+          "folding at the hips and diving down with control"
         ],
-        critique: [
-          "You are working on your head-first surface dive, so fold sharply at the hips before lifting your legs.",
-          "You will keep improving by raising your legs straight up so their weight pushes you down head first.",
-          "You can go deeper with less effort in the head-first dive, but stay no deeper than 2 m.",
-          "You are building a vertical head-first descent, so look down toward the bottom as you start.",
-          "Your head-first dive will improve with one strong arm pull once your legs are up.",
-          "A helpful next step is to extend one arm above your head as you come up from your head-first dive.",
-          "To avoid angling away, keep your body straight as you travel down head first.",
-          "Practising the hip bend at the surface will help your head-first dive.",
-          "Your head-first entry underwater will feel smoother if you take a calm breath first.",
-          "You can equalize the pressure in your ears early during the head-first dive."
+        tip: [
+          "bend sharply at the hips, then lift {their} legs straight up to drive {him} down",
+          "come up with one arm stretched above {their} head, going no deeper than 2 metres"
         ] },
       { label: "Legs only (25 m) using a lifesaving kick of your choice",
         group: "Kicks",
-        praise: [
-          "You travelled 25 m using only your legs with your chosen lifesaving kick.",
-          "You controlled your direction well while using legs only.",
-          "You completed the full 25 m without stopping.",
-          "Your lifesaving kick mechanics stayed clear the whole way.",
-          "Your legs did all the work and kept you moving steadily.",
-          "You held a consistent legs-only rhythm from start to finish.",
-          "You stayed relaxed while kicking without any help from your arms.",
-          "A strong kick carried you smoothly over the distance.",
-          "You showed leg strength and stamina in the legs-only swim.",
-          "You kept a straight path while using only your legs."
+        term: "the 25 metre legs-only swim",
+        did: [
+          "travelling 25 metres using only {their} legs",
+          "keeping control of direction with a lifesaving kick for 25 metres"
         ],
-        critique: [
-          "You are working on your legs-only swim, so keep your kick continuous for the full 25 m.",
-          "You will keep improving by finishing each drive of your lifesaving kick.",
-          "You can control your direction by keeping both legs working evenly.",
-          "You are building toward 25 m without stopping, so practise shorter lengths first.",
-          "Your legs-only swim will improve as you keep your arms still and relaxed.",
-          "A helpful next step is to keep your knees apart and feet wider than your knees.",
-          "To travel further, allow your kick to push strongly against the water.",
-          "Practising your kick while holding a floating aid will help your technique.",
-          "Your pace will feel steadier if you breathe in a regular rhythm.",
-          "You can try different lifesaving kicks to find your strongest one."
+        tip: [
+          "choose the strongest lifesaving kick and keep it going without stopping",
+          "keep {their} arms still and drive hard with each kick"
         ] },
       { label: "Inflate 2 items of clothing and use them as a buoyant assist",
         group: "Safety, rescue and first aid",
-        praise: [
-          "You inflated two items of clothing and used them to help you float.",
-          "You trapped air in your clothing calmly and used it as a buoyant assist.",
-          "Your inflated clothing gave you steady support in the water.",
-          "You stayed relaxed in the water while you inflated each item of clothing.",
-          "Your two inflated items of clothing helped you float with control.",
-          "You showed that everyday clothing can help keep you afloat.",
-          "You kept your head above the water while you filled your clothing with air.",
-          "You worked through both items of clothing in an organized way.",
-          "Floating with support from your inflated clothing showed strong survival skills.",
-          "You held the air in your clothing well enough to rest on it."
+        term: "floating with inflated clothing",
+        did: [
+          "filling two pieces of clothing with air and using them to float",
+          "using inflated clothing to help {him} stay afloat"
         ],
-        critique: [
-          "You are encouraged to practise inflating two items of clothing until you can float supported by them.",
-          "You will keep improving by closing each opening tightly so the air stays trapped in your clothing.",
-          "A helpful next step is to practise with one item of clothing before moving on to the second.",
-          "You are reminded to stay calm and keep your head above the water while you inflate your clothing.",
-          "You can build confidence by learning which items of clothing hold air most easily.",
-          "Your technique will improve by keeping your inflated clothing just under the surface so less air escapes.",
-          "You will keep improving by adding more air to your clothing as it slowly leaks out.",
-          "You are encouraged to keep a gentle, steady kick going while your hands work on the clothing.",
-          "A helpful next step is to rest on the inflated item and breathe calmly before starting the second one.",
-          "Practising the steps in shallower water first will help you use your clothing as a buoyant assist."
+        tip: [
+          "seal the openings tightly so the air stays inside",
+          "practise with one piece of clothing before adding the second"
         ] },
       { label: "Swim 25 m using any stroke, going under an obstacle at halfway",
         group: "Strokes and swimming",
-        praise: [
-          "You swam 25 m with any stroke and went under the obstacle at the halfway point.",
-          "You timed your move under the obstacle smoothly.",
-          "You completed the full distance, including the swim beneath the obstacle.",
-          "You stayed calm as you went under the obstacle and surfaced.",
-          "Your chosen stroke stayed steady before and after the obstacle.",
-          "You returned to your stroke quickly after clearing the obstacle.",
-          "You judged the distance to the obstacle well.",
-          "Swimming under the obstacle showed confidence and breath control.",
-          "You kept moving forward while passing below the obstacle line.",
-          "You finished the 25 m strongly after going under at halfway."
+        term: "swimming under an obstacle",
+        did: [
+          "swimming 25 metres and going under the obstacle at halfway",
+          "ducking under the obstacle and carrying on without stopping"
         ],
-        critique: [
-          "You are working on the obstacle swim, so take a breath a few strokes before you reach it.",
-          "You will keep improving by going under the obstacle without stopping first.",
-          "You can clear the obstacle more easily by diving down before you are right beside it.",
-          "You are building toward the full 25 m, so keep your stroke steady after you surface.",
-          "Your move under the obstacle will improve as you stay streamlined beneath it.",
-          "A helpful next step is to practise swimming underwater for a short distance first.",
-          "To avoid touching the obstacle, check how far down you need to go.",
-          "Practising with an obstacle near the surface will build confidence.",
-          "Your swim will flow better if you start stroking again as soon as you come up.",
-          "You can blow out slowly while you are under the obstacle."
+        tip: [
+          "take a breath a few strokes early, then dive under before reaching the obstacle",
+          "start swimming again as soon as {he} come{s} up on the other side"
         ] },
       { label: "Swim 50 m front crawl",
         group: "Strokes and swimming",
-        praise: [
-          "You swam 50 m of front crawl with a steady, clear stroke.",
-          "You breathed to the side in front crawl and kept your rhythm for 50 m.",
-          "Your front crawl stayed long and smooth over the full distance.",
-          "You kicked steadily from your hips throughout your front crawl.",
-          "You kept your face down between breaths during your 50 m front crawl.",
-          "Your arm recovery and breathing in front crawl worked well together.",
-          "Swimming 50 m of front crawl without stopping showed your stamina.",
-          "You held a flat body position through your front crawl.",
-          "Your relaxed breathing kept your front crawl controlled to the end.",
-          "You paced your front crawl sensibly and finished the 50 m strongly."
+        term: "front crawl",
+        did: [
+          "covering 50 metres with a steady kick and {their} arms taking turns",
+          "keeping a smooth breathing rhythm for 50 metres"
         ],
-        critique: [
-          "You are working on your front crawl, so blow out underwater before you turn your head to breathe.",
-          "You will keep improving your front crawl by keeping one ear in the water as you breathe to the side.",
-          "You can make your front crawl smoother by reaching forward fully before each pull.",
-          "You are building toward 50 m of front crawl, so pace yourself from the first stroke.",
-          "Your front crawl will improve with a steady kick from your hips and relaxed ankles.",
-          "A helpful next step in front crawl is to pull right down past your hips.",
-          "To stay flat in front crawl, look at the bottom of the pool between breaths.",
-          "Practising side breathing with a kickboard will help your front crawl.",
-          "Your front crawl rhythm will settle if you breathe in a regular pattern.",
-          "You can add a little distance to your front crawl each session until 50 m feels steady."
+        tip: [
+          "turn {their} head to the side to breathe, then put {their} face back in with {their} arm",
+          "blow out underwater and kick steadily from the hips for the whole distance"
         ] },
       { label: "Swim 50 m back crawl",
         group: "Strokes and swimming",
-        praise: [
-          "You swam 50 m of back crawl with your arms taking turns smoothly.",
-          "You kept your ears in the water and your hips high in back crawl for 50 m.",
-          "Your back crawl stayed long and smooth over the full distance.",
-          "You kicked steadily with pointed toes throughout your back crawl.",
-          "You held your head still during your 50 m back crawl.",
-          "Your shoulder roll and arm action in back crawl worked well together.",
-          "Swimming 50 m of back crawl without stopping showed your stamina.",
-          "You held a flat body position through your back crawl.",
-          "Your relaxed breathing kept your back crawl controlled to the end.",
-          "You swam a straight line on your back crawl and finished the 50 m strongly."
+        term: "back crawl",
+        did: [
+          "covering 50 metres with a steady kick and {their} arms taking turns",
+          "keeping {their} hips up and arms moving for 50 metres"
         ],
-        critique: [
-          "You are working on your back crawl, so keep your arms moving one after the other without pausing.",
-          "You will keep improving your back crawl by pushing your hips up toward the surface.",
-          "You can make your back crawl smoother by entering the water little finger first.",
-          "You are building toward 50 m of back crawl, so pace yourself from the first stroke.",
-          "Your back crawl will improve with a steady kick from your hips and knees that stay under the surface.",
-          "A helpful next step in back crawl is to let your shoulders roll with each arm.",
-          "To swim a straighter back crawl, keep your head still and look straight up.",
-          "Practising back crawl kick with your arms at your sides will help your body position.",
-          "Your back crawl arms should reach straight back beside your ears.",
-          "You can add a little distance to your back crawl each session until 50 m feels steady."
+        tip: [
+          "keep {their} head still with {their} hips up near the surface",
+          "reach each arm straight back past {their} shoulder and keep {their} kick going"
         ] },
       { label: "Swim 50 m breaststroke",
         group: "Strokes and swimming",
-        praise: [
-          "You swam 50 m of breaststroke with a clear pull, breathe, kick and glide.",
-          "You kicked both legs together in breaststroke and kept your timing for 50 m.",
-          "Your breaststroke stayed smooth and controlled over the full distance.",
-          "You moved both arms together throughout your breaststroke.",
-          "You used your glide well during your 50 m breaststroke.",
-          "Your pull and breathing in breaststroke worked well together.",
-          "Swimming 50 m of breaststroke without stopping showed your stamina.",
-          "You brought your heels up and whipped your breaststroke kick together neatly.",
-          "Your regular breathing kept your breaststroke controlled to the end.",
-          "You paced your breaststroke sensibly and finished the 50 m strongly."
+        term: "breaststroke",
+        did: [
+          "moving both arms together and both legs together for 50 metres",
+          "timing the pull, breath, kick and glide for 50 metres"
         ],
-        critique: [
-          "You are working on your breaststroke timing, so pull and breathe first, then kick and glide.",
-          "You will keep improving your breaststroke by turning your feet out before each kick.",
-          "You can travel further in breaststroke by holding a short glide with your arms stretched ahead.",
-          "You are building toward 50 m of breaststroke, so pace yourself from the first stroke.",
-          "Your breaststroke will improve as you finish every kick with your legs together.",
-          "A helpful next step in breaststroke is to keep your arm pull in front of your shoulders.",
-          "To keep your breaststroke kick even, move both legs at the same time and at the same height.",
-          "Practising breaststroke kick on a kickboard will help your power.",
-          "Your breaststroke will feel smoother if you put your face back in the water as your arms reach forward.",
-          "You can add a little distance to your breaststroke each session until 50 m feels steady."
+        tip: [
+          "follow the order pull, breathe, kick and glide on every stroke",
+          "bring {their} heels up toward {their} bottom and finish each kick with {their} feet together"
         ] },
       { label: "Complete a 350 m fitness workout",
         group: "Fitness and sequences",
-        praise: [
-          "You finished the 350 m fitness workout and kept a steady pace through the whole session.",
-          "Your stamina showed as you swam the full 350 m of the workout with clear strokes.",
-          "You kept moving from start to finish and swam the full 350 m fitness workout.",
-          "Staying focused and finishing the 350 m workout showed your fitness is growing.",
-          "You swam the full 350 m workout, keeping your stroke steady throughout.",
-          "You paced your effort across the workout and finished with strength.",
-          "Your stamina showed in the way you held your technique across the whole distance.",
-          "You kept moving from start to finish and showed real commitment.",
-          "A steady rhythm and regular breathing carried you through the full 350 m.",
-          "You chose strokes and speeds that you could sustain."
+        term: "the 350 metre fitness workout",
+        did: [
+          "completing every part from start to finish",
+          "pacing {themself} well and keeping a steady effort"
         ],
-        critique: [
-          "You are encouraged to work toward swimming the full 350 m workout without stopping at a steady pace.",
-          "You will keep improving by practising longer swims with a clear stroke, so you can build up to the full 350 m.",
-          "A helpful next step is to find a steady pace right from the start of the session and keep it going.",
-          "You are encouraged to settle into a steady pace from the start of the workout.",
-          "You will keep improving by breathing regularly and keeping your stroke smooth.",
-          "You are reminded to keep your technique steady when you feel tired.",
-          "Your endurance will grow with regular, longer swims each week.",
-          "A helpful next step is to take short rests when needed and then carry on.",
-          "You can work toward the full distance by adding a little more each session.",
-          "Using a relaxed kick will help you save energy over the whole workout."
+        tip: [
+          "pace each part so {he} {has} energy for the end",
+          "practise finding {their} pulse and counting beats per minute after each hard set"
         ] },
       { label: "Swim 100 m in 3 minutes or better using any stroke or mix of strokes",
         group: "Fitness and sequences",
-        praise: [
-          "You swam 100 m within 3 minutes using a stroke you chose.",
-          "You met the 100 m time requirement without stopping.",
-          "Your strokes stayed clear and recognizable throughout the timed swim.",
-          "You paced the 100 m so you could finish strongly.",
-          "You matched or bettered the 3 minute target.",
-          "You kept a steady rhythm across the whole distance.",
-          "Your choice of strokes helped you keep moving without a break.",
-          "You showed solid stamina in the timed 100 m.",
-          "You controlled your breathing and held your pace.",
-          "You completed the distance with time to spare or right on target."
+        term: "the timed 100 metre swim",
+        did: [
+          "swimming 100 metres within 3 minutes without stopping",
+          "meeting the 3 minute target for 100 metres"
         ],
-        critique: [
-          "You are working on the timed 100 m, so choose the stroke or mix of strokes that suits you.",
-          "You will keep improving by swimming the full distance without stopping.",
-          "You can save time by pushing off each wall in a streamlined shape.",
-          "You are building toward 3 minutes, so check your time at the halfway mark.",
-          "Your 100 m will improve as you keep a pace you can hold from the start.",
-          "A helpful next step is to practise short repeats a little faster than your target pace.",
-          "To avoid fading, breathe regularly from your first stroke.",
-          "Practising longer swims will help the 100 m feel easier.",
-          "Your stroke will stay recognizable if you focus on technique when tired.",
-          "You can reduce your time gradually until you reach 3 minutes or better."
+        tip: [
+          "check the clock at 50 metres to stay on pace for 3 minutes",
+          "practise shorter swims a little faster than the target pace"
         ] },
       { label: "First aid: primary assessment of a conscious, cooperative victim",
         group: "Safety, rescue and first aid",
-        praise: [
-          "You assessed a conscious, cooperative person and found out the main complaint and how the injury happened.",
-          "You checked the area for hazards before approaching.",
-          "You established responsiveness and checked for obvious signs of bleeding.",
-          "You gathered clear information from the person about what was wrong.",
-          "You asked calm questions about how the injury occurred.",
-          "Your primary assessment followed a clear, sensible order.",
-          "You listened carefully to the person describe the main complaint.",
-          "You knew when to have EMS activated and an AED obtained.",
-          "You stayed organized and reassuring during the assessment.",
-          "You checked the surroundings first and then focused on the person."
+        term: "checking a conscious person",
+        did: [
+          "checking for dangers and asking what hurts and how it happened",
+          "looking for bleeding and getting clear information from the injured person"
         ],
-        critique: [
-          "You are working on your primary assessment, so check the area for hazards before anything else.",
-          "You will keep improving by establishing responsiveness before asking detailed questions.",
-          "You can look carefully for obvious signs of bleeding during every assessment.",
-          "You are building a complete assessment, so ask what hurts most and how it happened.",
-          "Your assessment will improve if you listen to the full answer before moving on.",
-          "A helpful next step is to practise the steps aloud in the same order each time.",
-          "To be ready for serious cases, review when EMS must be activated and an AED obtained.",
-          "Practising with a partner who describes different injuries will build confidence.",
-          "Your questions will be clearer if you speak slowly and calmly.",
-          "You can repeat the information back to the person to check you understood it."
+        tip: [
+          "check for hazards first, then see if the person responds before asking questions",
+          "practise asking about the main problem and how the injury happened, and know when to call EMS and get an AED"
         ] },
       { label: "First aid: recognize when and how to call EMS",
         group: "Safety, rescue and first aid",
-        praise: [
-          "You showed that you recognize when to call EMS and how to do it.",
-          "You gave examples of situations that need an EMS call.",
-          "You gave the 4 Ws clearly: who, why, what and where.",
-          "Your practice EMS call was calm and easy to follow.",
-          "You explained your choice to call EMS with sound reasons.",
-          "You spoke clearly and gave the key details on your call.",
-          "You demonstrated a solid basic understanding of when help is needed.",
-          "You organized your information before giving it on the call.",
-          "You included the location clearly in your EMS call.",
-          "You stayed composed while demonstrating how to call for help."
+        term: "calling emergency services",
+        did: [
+          "explaining when to call EMS and giving the key details clearly",
+          "giving who, why, what and where during a practice emergency call"
         ],
-        critique: [
-          "You are working on EMS calls, so practise giving the 4 Ws: who, why, what and where.",
-          "You will keep improving by naming more examples of times when EMS is needed.",
-          "You can make your call clearer by stating the location early and precisely.",
-          "You are building confidence with EMS calls, so role-play a few different emergencies.",
-          "Your call will improve if you speak slowly and wait for questions.",
-          "A helpful next step is to review which situations require an EMS call.",
-          "To stay organized, picture the 4 Ws before you start the call.",
-          "Practising with a partner as the dispatcher will help you answer calmly.",
-          "Your explanation will be stronger if you say why each example is an emergency.",
-          "You can rehearse the call until every key detail comes naturally."
+        tip: [
+          "practise the 4 Ws on a call: who, why, what and where",
+          "think of more examples of emergencies that need an EMS call"
         ] },
       { label: "First aid: primary assessment and care for external bleeding",
         group: "Safety, rescue and first aid",
-        praise: [
-          "You carried out a primary assessment and cared for external bleeding.",
-          "You checked for hazards and established responsiveness first.",
-          "You assessed the ABCs and looked for obvious signs of bleeding.",
-          "You applied direct pressure to control the bleeding.",
-          "You kept the person resting and offered reassurance.",
-          "You recruited bystanders to help as the rescuer.",
-          "You knew when EMS needed to be activated and an AED obtained.",
-          "Your care for the bleeding was calm and well ordered.",
-          "You applied pressure while continuing to reassure the person.",
-          "You followed the assessment steps before treating the wound."
+        term: "first aid for bleeding",
+        did: [
+          "checking for dangers and applying direct pressure to the wound",
+          "keeping the person calm and resting while controlling the bleeding"
         ],
-        critique: [
-          "You are working on bleeding care, so apply direct pressure as soon as you find the wound.",
-          "You will keep improving by checking hazards and responsiveness before giving care.",
-          "You can make your assessment complete by always checking the ABCs.",
-          "You are building confidence, so practise asking a bystander to help in a clear way.",
-          "Your care will improve if you keep the person resting while you hold pressure.",
-          "A helpful next step is to reassure the person throughout your care.",
-          "To respond well to serious bleeding, review when to activate EMS and obtain an AED.",
-          "Practising the whole sequence with a partner will help it flow.",
-          "Your pressure will be more effective if you keep it firm and steady.",
-          "You can talk through each step aloud so none is missed."
+        tip: [
+          "check hazards, response and the ABCs, then apply firm, direct pressure",
+          "ask a bystander for help and call EMS and get an AED if needed"
         ] },
       { label: "Observe the aquatic facility (10-15 sec.) and describe what you saw",
         group: "Safety, rescue and first aid",
-        praise: [
-          "You looked over the aquatic facility and then described what you had seen.",
-          "You recalled several features of the aquatic environment from a short look.",
-          "You identified a possible hot spot where trouble could happen.",
-          "You observed carefully in the short time given.",
-          "Your description of the facility was clear and organized.",
-          "You noticed details that matter for safety around the pool.",
-          "You explained why a hot spot you chose needed attention.",
-          "You turned away and described the scene with confidence.",
-          "You scanned the whole area rather than just one part.",
-          "Your observation skills showed strong awareness of the environment."
+        term: "observing the pool area",
+        did: [
+          "describing what {he} saw after a short look around the pool",
+          "pointing out a spot where trouble could happen"
         ],
-        critique: [
-          "You are working on observation, so aim to name at least seven things in the aquatic environment.",
-          "You will keep improving by scanning the facility from one side to the other.",
-          "You can pick out hot spots by asking where someone could get into trouble.",
-          "You are building memory for details, so group what you see into areas.",
-          "Your description will improve if you follow the same scanning order each time.",
-          "A helpful next step is to identify at least one hot spot and say why it is risky.",
-          "To use your short look well, start with the deep water and busy areas.",
-          "Practising at different pools will sharpen what you notice.",
-          "Your recall will get stronger if you say each item to yourself as you look.",
-          "You can compare notes with a partner to find anything you missed."
+        tip: [
+          "scan from one side to the other so nothing is missed",
+          "aim to name seven things and one spot where someone could get into trouble"
         ] },
       { label: "Simulate a weak swimmer and a non-swimmer in the water",
         group: "Safety, rescue and first aid",
-        praise: [
-          "You showed in the water how a weak swimmer and a non-swimmer can look.",
-          "You made a clear difference between the two behaviours.",
-          "Your weak swimmer demonstration looked distinct from your non-swimmer one.",
-          "You acted out both types so others could tell them apart.",
-          "You stayed in control while simulating each type of swimmer.",
-          "Your body position helped show which swimmer you were portraying.",
-          "You used arm and leg movements to make each behaviour recognizable.",
-          "You showed useful understanding of how swimmers in difficulty may appear.",
-          "Your two simulations were convincing and clearly different.",
-          "You performed both behaviours safely and with purpose."
+        term: "acting out a weak swimmer and a non-swimmer",
+        did: [
+          "showing clear differences between a weak swimmer and a non-swimmer",
+          "acting out both swimmers safely in the water"
         ],
-        critique: [
-          "You are working on your simulations, so make the weak swimmer and non-swimmer look clearly different.",
-          "You will keep improving by reviewing how each type of swimmer usually moves.",
-          "You can make a weak swimmer clearer by showing some support and forward movement.",
-          "You are building accuracy, so think about body position before each simulation.",
-          "Your non-swimmer demonstration will improve as you show little or no forward movement.",
-          "A helpful next step is to watch a demonstration and copy the key differences.",
-          "To stay safe, practise each simulation with a supervisor nearby.",
-          "Practising one behaviour at a time will make each one clearer.",
-          "Your simulation will be easier to read if you hold it for longer.",
-          "You can ask a partner to name which swimmer you are showing."
+        tip: [
+          "make the weak swimmer move forward a little, while the non-swimmer does not move forward",
+          "think about body position and arm movements before acting each one"
         ] },
       { label: "Recognizing the difference between a weak swimmer and a non-swimmer",
         group: "Safety, rescue and first aid",
-        praise: [
-          "You told the difference between a weak swimmer and a non-swimmer and named each one clearly.",
-          "Your ability to tell a weak swimmer from a non-swimmer was clear, which is a useful rescue skill.",
-          "You correctly spotted whether a person was a weak swimmer or a non-swimmer, which is an important first step in any rescue.",
-          "Noticing the signs that tell a weak swimmer from a non-swimmer is something you did well.",
-          "You told a weak swimmer from a non-swimmer by watching how the person moved in the water.",
-          "You noticed the signs quickly and named each one correctly.",
-          "Spotting the differences early showed that you understand how to start a rescue safely.",
-          "You watched the person carefully and chose the right way to help.",
-          "You described the signs of each type of swimmer clearly and confidently.",
-          "Your observations showed a strong grasp of how to tell who needs help."
+        term: "telling a weak swimmer from a non-swimmer",
+        did: [
+          "identifying a weak swimmer and a non-swimmer correctly",
+          "explaining how each swimmer looks and the risk to a rescuer"
         ],
-        critique: [
-          "You are encouraged to review the difference between a weak swimmer and a non-swimmer so you can spot each one quickly in the water.",
-          "You will keep improving by practising how to tell whether a person is a weak swimmer or a non-swimmer before you decide how to help.",
-          "A helpful next step is to practise telling a weak swimmer from a non-swimmer while keeping your eyes on the person.",
-          "You are encouraged to review the signs that tell a weak swimmer from a non-swimmer.",
-          "You will keep improving by watching how a person's arms, legs and head move in the water.",
-          "You are reminded to keep your eyes on the person while you decide how to help.",
-          "Your recognition will improve by practising with different examples.",
-          "A helpful next step is to describe aloud what you see before deciding how to act.",
-          "You can work toward quicker decisions by practising these observations often.",
-          "Talking through each sign with a partner will help you remember each one."
+        tip: [
+          "watch body position, arms and legs before deciding which swimmer it is",
+          "explain why each type of swimmer can be a risk to a rescuer"
         ] },
       { label: "From land, throw a buoyant aid with line to a target as often as possible in 30 sec.",
         group: "Safety, rescue and first aid",
-        praise: [
-          "You threw the buoyant aid with its line from land and hit the target within 30 seconds.",
-          "You landed at least three hits inside the time limit.",
-          "You gathered the line and threw again quickly.",
-          "Your throws from a standing position were accurate.",
-          "You made several throws and kept your aim steady.",
-          "You controlled the line so it stayed ready for each throw.",
-          "Your repeated hits showed a strong, reliable technique.",
-          "You stayed calm while working against the clock.",
-          "You judged the distance to the target well.",
-          "You made the most of the 30 seconds with quick, accurate throws."
+        term: "the throwing rescue",
+        did: [
+          "hitting the target with the aid on its line within 30 seconds",
+          "making quick, accurate throws from the pool deck"
         ],
-        critique: [
-          "You are working toward at least three hits in 30 seconds, so practise pulling in the line quickly.",
-          "You will keep improving your aim by stepping toward the target as you throw.",
-          "You can save time by coiling the line neatly as you bring it back.",
-          "You are building accuracy, so watch the target the whole way through each throw.",
-          "Your throw will improve with a smooth underhand swing and a late release.",
-          "A helpful next step is to practise from a stable standing position on land.",
-          "To reach the target more often, adjust your strength after each throw.",
-          "Practising without the clock first will help you build a reliable throw.",
-          "Your line will tangle less if you hold the coils loosely.",
-          "You can time yourself and try to add one more hit each round."
+        tip: [
+          "pull the line back in quickly and neatly to get more throws, aiming for at least 3 hits",
+          "use a smooth underhand throw and keep {their} eyes on the target"
         ] }
     ]
   },
@@ -555,497 +240,212 @@ Object.assign(LEVEL_DATA, {
     skills: [
       { label: "Forward and backward somersaults in the water as a continuous sequence",
         group: "Breathing and underwater",
-        praise: [
-          "You did forward and backward somersaults in the water as one smooth sequence, moving from one into the next.",
-          "Your forward and backward somersaults linked up without stopping, which showed strong control in the water.",
-          "You linked a forward somersault and a backward somersault into one flowing sequence with confidence.",
-          "Doing both somersaults one after the other without a break showed your water skills are growing.",
-          "You linked a forward and backward somersault into one smooth sequence without stopping.",
-          "You kept your body in a tight tuck through both rotations.",
-          "You stayed calm underwater and flowed from one somersault into the next.",
-          "You found your balance quickly between rotations and kept your movements controlled.",
-          "Your somersaults were fluid and showed strong body awareness.",
-          "You surfaced smoothly after the second somersault and looked relaxed."
+        term: "the forward and backward somersaults",
+        did: [
+          "going forward and then backward without stopping in between",
+          "linking the two smoothly and with control"
         ],
-        critique: [
-          "You are encouraged to link your forward and backward somersaults into one sequence without stopping in the middle.",
-          "You will keep improving by practising each somersault on its own first, so you can move straight from the forward one into the backward one.",
-          "A helpful next step is to do the forward and backward somersaults one after the other in a smooth, controlled way.",
-          "You are encouraged to link both somersaults without a pause in the middle.",
-          "You will keep improving by keeping your chin tucked and your knees close to your chest.",
-          "You are reminded to blow out gently through your nose while you roll.",
-          "Your sequence will improve by practising each somersault on its own first.",
-          "A helpful next step is to start the second somersault right as the first one finishes.",
-          "You can work toward a smoother sequence by staying relaxed and moving slowly.",
-          "Keeping your body tight and small will help you rotate more quickly."
+        tip: [
+          "practise each somersault on its own, then start the second as soon as the first ends",
+          "stay tightly tucked and use {their} hands to keep control of {their} direction"
         ] },
       { label: "Stride entry, swim 25 m head-up front crawl, and assume ready position",
         group: "Entries and exits",
-        praise: [
-          "You made a stride entry and swam 25 m of head-up front crawl.",
-          "You kept your eyes above the surface during your head-up front crawl after the stride entry.",
-          "You finished the head-up front crawl without stopping and assumed the ready position.",
-          "Your head-up front crawl showed clear arm and leg mechanics.",
-          "You moved smoothly from the stride entry into head-up front crawl.",
-          "You settled into a controlled ready position after your front crawl.",
-          "Your eyes stayed forward as you swam head-up front crawl for the full distance.",
-          "A strong kick supported your head-up front crawl.",
-          "You linked the entry, front crawl and ready position in order.",
-          "You covered 25 m of head-up front crawl with steady control."
+        term: "the stride entry and head-up front crawl",
+        did: [
+          "stepping in, swimming 25 metres with {their} head up and settling into the ready position",
+          "keeping {their} eyes above water from the moment {he} stepped in"
         ],
-        critique: [
-          "You are working on head-up front crawl after your stride entry, so keep your eyes above the surface.",
-          "You will keep improving by starting your head-up front crawl as soon as you surface from the stride entry.",
-          "You can support your head-up front crawl with a stronger, continuous kick.",
-          "You are building toward 25 m of head-up front crawl without stopping.",
-          "Your sequence will improve if you move into the ready position right after the front crawl.",
-          "A helpful next step is to practise head-up front crawl in short lengths.",
-          "To keep your hips high in head-up front crawl, kick steadily from your hips.",
-          "Practising the stride entry on its own will help before you add the front crawl.",
-          "Your ready position after front crawl will be steadier with a sculling action.",
-          "You can build the full front crawl sequence one part at a time."
+        tip: [
+          "start the head-up front crawl as soon as {he} land{s}, keeping {their} eyes up",
+          "finish the 25 metres by sitting back into a steady ready position"
         ] },
       { label: "Stride entry, swim 25 m head-up breaststroke, and assume ready position",
         group: "Entries and exits",
-        praise: [
-          "You made a stride entry and swam 25 m of head-up breaststroke.",
-          "You kept your eyes above the surface during your head-up breaststroke after the stride entry.",
-          "You finished the head-up breaststroke without stopping and assumed the ready position.",
-          "Your head-up breaststroke showed clear arm and leg mechanics.",
-          "You moved smoothly from the stride entry into head-up breaststroke.",
-          "You settled into a controlled ready position after your breaststroke.",
-          "Your eyes stayed forward as you swam head-up breaststroke for the full distance.",
-          "A strong whip kick supported your head-up breaststroke.",
-          "You linked the entry, breaststroke and ready position in order.",
-          "You covered 25 m of head-up breaststroke with steady control."
+        term: "the stride entry and head-up breaststroke",
+        did: [
+          "stepping in, swimming 25 metres with {their} head up and settling into the ready position",
+          "keeping {their} eyes above water from the moment {he} stepped in"
         ],
-        critique: [
-          "You are working on head-up breaststroke after your stride entry, so keep your eyes above the surface.",
-          "You will keep improving by starting your head-up breaststroke as soon as you surface from the stride entry.",
-          "You can support your head-up breaststroke with an even kick from both legs.",
-          "You are building toward 25 m of head-up breaststroke without stopping.",
-          "Your sequence will improve if you move into the ready position right after the breaststroke.",
-          "A helpful next step is to practise head-up breaststroke in short lengths.",
-          "To stay high in head-up breaststroke, keep your glide short.",
-          "Practising the stride entry on its own will help before you add the breaststroke.",
-          "Your ready position after breaststroke will be steadier with a sculling action.",
-          "You can build the full breaststroke sequence one part at a time."
+        tip: [
+          "start the head-up breaststroke as soon as {he} land{s}, keeping {their} eyes up",
+          "finish the 25 metres by sitting back into a steady ready position"
         ] },
       { label: "Eggbeater kick on back (25 m)",
         group: "Kicks",
-        praise: [
-          "You travelled 25 m on your back using an eggbeater kick.",
-          "Your eggbeater kick showed a whip-like pattern with your legs taking turns.",
-          "You drove with your knees apart and your feet wider than your knees on the eggbeater.",
-          "You completed the full eggbeater distance on your back.",
-          "Your alternating eggbeater action kept you moving smoothly.",
-          "You stayed relaxed on your back while your eggbeater kick drove you along.",
-          "A steady eggbeater rhythm carried you over 25 m.",
-          "You showed leg strength and coordination in your eggbeater kick.",
-          "Your eggbeater technique stayed consistent to the end.",
-          "You controlled your path while travelling with the eggbeater."
+        term: "the eggbeater kick on {their} back",
+        did: [
+          "circling {their} legs in turn to travel 25 metres",
+          "keeping {their} legs taking turns over 25 metres on {their} back"
         ],
-        critique: [
-          "You are working on the eggbeater kick on your back, so let one leg drive while the other recovers.",
-          "You will keep improving your eggbeater by keeping your knees apart.",
-          "You can get more power from the eggbeater with your feet wider than your knees.",
-          "You are building toward 25 m of eggbeater on your back, so practise shorter distances first.",
-          "Your eggbeater will improve as each leg makes a whip kick shape in turn.",
-          "A helpful next step is to practise the eggbeater while holding the pool edge.",
-          "To move steadily with the eggbeater, avoid kicking both legs together.",
-          "Practising a stationary eggbeater will help you before travelling on your back.",
-          "Your eggbeater rhythm will feel smoother if you keep it slow at first.",
-          "You can add distance gradually until the eggbeater lasts the full 25 m."
+        tip: [
+          "let one leg drive while the other recovers, circling toward the middle",
+          "keep {their} knees apart and feet wider than {their} knees"
         ] },
       { label: "Support a 2.3 kg object for at least 1 minute in deep water",
         group: "Treading water and movement",
-        praise: [
-          "You held the 2.3 kg object in deep water for at least 1 minute while keeping your head above the water.",
-          "Your hold on the 2.3 kg object lasted a full minute or more, which showed steady leg action and stamina.",
-          "You held the 2.3 kg object at the surface in deep water for the whole minute with confident control.",
-          "Keeping the weighted object up in deep water for at least 1 minute was something you did well.",
-          "You held the weighted object in deep water for the full minute with your head above the water.",
-          "Your legs worked steadily and kept you up the entire time.",
-          "You stayed calm and kept your breathing even while holding the object.",
-          "Your grip on the object stayed firm from start to finish.",
-          "You showed strong leg strength and stamina in deep water.",
-          "You stayed in one place without drifting."
+        term: "supporting a 2.3 kg object in deep water",
+        did: [
+          "holding the object for at least 1 minute while keeping {their} head above water",
+          "using a strong kick to support the object for a full minute"
         ],
-        critique: [
-          "You are encouraged to keep your head above the water while holding the 2.3 kg object in deep water for at least 1 minute.",
-          "You will keep improving by practising steady leg action while you hold the object, building up to the full minute in deep water.",
-          "A helpful next step is to stay in one place in deep water for the whole minute while you hold the object.",
-          "You are encouraged to keep a strong, steady kick going for the whole minute.",
-          "You will keep improving by keeping your head above the water and your body upright.",
-          "You are reminded to hold the object close to your body to save energy.",
-          "Your stamina will improve by practising longer holds each session.",
-          "A helpful next step is to use a wider, stronger kick, such as the eggbeater, to stay higher.",
-          "You can work toward the full minute by building up the time a little at a time.",
-          "Breathing slowly and calmly will help you stay up with less effort."
+        tip: [
+          "use a strong eggbeater kick to stay high while holding the object",
+          "practise treading with {their} hands out of the water, then add the object"
         ] },
       { label: "Head-up approach into surface dive (max. 2 m), swim underwater, and recover a small object",
         group: "Breathing and underwater",
-        praise: [
-          "You made a head-up approach into a surface dive and recovered a small object.",
-          "You kept your eyes up and forward as you approached the dive spot.",
-          "You went down vertically, no deeper than 2 m, and swam underwater in the set direction.",
-          "You kept your eyes open while swimming underwater.",
-          "You recovered the object and carried it back to your starting point.",
-          "You surfaced with an arm extended above your head.",
-          "You linked the approach, dive, underwater swim and carry smoothly.",
-          "Your underwater swim of 2 to 3 m or more was calm and controlled.",
-          "You found the object and returned it with confidence.",
-          "You completed the whole retrieval sequence in order."
+        term: "the surface dive and object recovery",
+        did: [
+          "swimming up head-up, diving down and bringing the small object back",
+          "recovering the object underwater and carrying it back to the start"
         ],
-        critique: [
-          "You are working on the retrieval sequence, so keep your eyes up and forward during the approach.",
-          "You will keep improving by making your surface dive a vertical descent.",
-          "You can stay on course underwater by keeping your eyes open and looking ahead.",
-          "You are building toward swimming 2 to 3 m underwater before reaching the object.",
-          "Your ascent will be safer if you come up with one arm extended above your head.",
-          "A helpful next step is to practise carrying the object back to the starting point.",
-          "To keep your dive within limits, stay no deeper than 2 m.",
-          "Practising each part on its own will help you join the full sequence.",
-          "Your underwater swim will improve if you take a calm breath before diving.",
-          "You can rehearse the route so you know which direction to swim."
+        tip: [
+          "keep {their} eyes forward on the approach, then dive straight down no deeper than 2 metres",
+          "keep {their} eyes open underwater and come up with one arm raised"
         ] },
       { label: "Assisted removal of a conscious victim",
         group: "Safety, rescue and first aid",
-        praise: [
-          "You carried out an assisted removal of a conscious person safely.",
-          "You chose a removal method that suited the situation.",
-          "You showed concern for the person's comfort during the removal.",
-          "You prevented injury to yourself and the person.",
-          "Your assisted removal was calm and well controlled.",
-          "You communicated clearly as you helped the person out.",
-          "You took care at every stage of getting the person out of the water.",
-          "You made the removal safe and comfortable for the person.",
-          "Your choice of removal showed sound judgement.",
-          "You protected both the person and yourself during the removal."
+        term: "helping a conscious person out of the water",
+        did: [
+          "choosing a safe way to remove the person from the water",
+          "helping the person out while protecting both of them"
         ],
-        critique: [
-          "You are working on assisted removals, so choose the method that fits the person and the pool edge.",
-          "You will keep improving by checking on the person's comfort throughout the removal.",
-          "You can prevent injury by moving slowly and keeping your own body in a strong position.",
-          "You are building confidence with removals, so practise each method with a partner.",
-          "Your removal will improve if you explain each step to the person before you do it.",
-          "A helpful next step is to review when each type of removal is the right choice.",
-          "To protect the person, support them carefully as they move over the edge.",
-          "Practising in shallow water first will help your technique.",
-          "Your lifting will be safer if you bend your knees and keep your back straight.",
-          "You can ask the person how they feel during and after the removal."
+        tip: [
+          "explain each step to the person before moving them",
+          "bend {their} knees and keep {their} back straight while helping the person out"
         ] },
       { label: "Swim 75 m front crawl",
         group: "Strokes and swimming",
-        praise: [
-          "You swam 75 m of front crawl with a steady, clear stroke.",
-          "You breathed to the side in front crawl and kept your rhythm for 75 m.",
-          "Your front crawl stayed long and smooth over the full distance.",
-          "You kicked steadily from your hips throughout your front crawl.",
-          "You kept your face down between breaths during your 75 m front crawl.",
-          "Your arm recovery and breathing in front crawl worked well together.",
-          "Swimming 75 m of front crawl without stopping showed your stamina.",
-          "You held a flat body position through your front crawl.",
-          "Your relaxed breathing kept your front crawl controlled to the end.",
-          "You paced your front crawl sensibly and finished the 75 m strongly."
+        term: "front crawl",
+        did: [
+          "covering 75 metres with a steady kick and {their} arms taking turns",
+          "keeping a smooth breathing rhythm for 75 metres"
         ],
-        critique: [
-          "You are working on your front crawl, so blow out underwater before you turn your head to breathe.",
-          "You will keep improving your front crawl by keeping one ear in the water as you breathe to the side.",
-          "You can make your front crawl smoother by reaching forward fully before each pull.",
-          "You are building toward 75 m of front crawl, so pace yourself from the first stroke.",
-          "Your front crawl will improve with a steady kick from your hips and relaxed ankles.",
-          "A helpful next step in front crawl is to pull right down past your hips.",
-          "To stay flat in front crawl, look at the bottom of the pool between breaths.",
-          "Practising side breathing with a kickboard will help your front crawl.",
-          "Your front crawl rhythm will settle if you breathe in a regular pattern.",
-          "You can add a little distance to your front crawl each session until 75 m feels steady."
+        tip: [
+          "turn {their} head to the side to breathe, then put {their} face back in with {their} arm",
+          "blow out underwater and kick steadily from the hips for the whole distance"
         ] },
       { label: "Swim 75 m back crawl",
         group: "Strokes and swimming",
-        praise: [
-          "You swam 75 m of back crawl with your arms taking turns smoothly.",
-          "You kept your ears in the water and your hips high in back crawl for 75 m.",
-          "Your back crawl stayed long and smooth over the full distance.",
-          "You kicked steadily with pointed toes throughout your back crawl.",
-          "You held your head still during your 75 m back crawl.",
-          "Your shoulder roll and arm action in back crawl worked well together.",
-          "Swimming 75 m of back crawl without stopping showed your stamina.",
-          "You held a flat body position through your back crawl.",
-          "Your relaxed breathing kept your back crawl controlled to the end.",
-          "You swam a straight line on your back crawl and finished the 75 m strongly."
+        term: "back crawl",
+        did: [
+          "covering 75 metres with a steady kick and {their} arms taking turns",
+          "keeping {their} hips up and arms moving for 75 metres"
         ],
-        critique: [
-          "You are working on your back crawl, so keep your arms moving one after the other without pausing.",
-          "You will keep improving your back crawl by pushing your hips up toward the surface.",
-          "You can make your back crawl smoother by entering the water little finger first.",
-          "You are building toward 75 m of back crawl, so pace yourself from the first stroke.",
-          "Your back crawl will improve with a steady kick from your hips and knees that stay under the surface.",
-          "A helpful next step in back crawl is to let your shoulders roll with each arm.",
-          "To swim a straighter back crawl, keep your head still and look straight up.",
-          "Practising back crawl kick with your arms at your sides will help your body position.",
-          "Your back crawl arms should reach straight back beside your ears.",
-          "You can add a little distance to your back crawl each session until 75 m feels steady."
+        tip: [
+          "keep {their} head still with {their} hips up near the surface",
+          "reach each arm straight back past {their} shoulder and keep {their} kick going"
         ] },
       { label: "Swim 75 m breaststroke",
         group: "Strokes and swimming",
-        praise: [
-          "You swam 75 m of breaststroke with a clear pull, breathe, kick and glide.",
-          "You kicked both legs together in breaststroke and kept your timing for 75 m.",
-          "Your breaststroke stayed smooth and controlled over the full distance.",
-          "You moved both arms together throughout your breaststroke.",
-          "You used your glide well during your 75 m breaststroke.",
-          "Your pull and breathing in breaststroke worked well together.",
-          "Swimming 75 m of breaststroke without stopping showed your stamina.",
-          "You brought your heels up and whipped your breaststroke kick together neatly.",
-          "Your regular breathing kept your breaststroke controlled to the end.",
-          "You paced your breaststroke sensibly and finished the 75 m strongly."
+        term: "breaststroke",
+        did: [
+          "moving both arms together and both legs together for 75 metres",
+          "timing the pull, breath, kick and glide for 75 metres"
         ],
-        critique: [
-          "You are working on your breaststroke timing, so pull and breathe first, then kick and glide.",
-          "You will keep improving your breaststroke by turning your feet out before each kick.",
-          "You can travel further in breaststroke by holding a short glide with your arms stretched ahead.",
-          "You are building toward 75 m of breaststroke, so pace yourself from the first stroke.",
-          "Your breaststroke will improve as you finish every kick with your legs together.",
-          "A helpful next step in breaststroke is to keep your arm pull in front of your shoulders.",
-          "To keep your breaststroke kick even, move both legs at the same time and at the same height.",
-          "Practising breaststroke kick on a kickboard will help your power.",
-          "Your breaststroke will feel smoother if you put your face back in the water as your arms reach forward.",
-          "You can add a little distance to your breaststroke each session until 75 m feels steady."
+        tip: [
+          "follow the order pull, breathe, kick and glide on every stroke",
+          "bring {their} heels up toward {their} bottom and finish each kick with {their} feet together"
         ] },
       { label: "Swim a 100 m individual medley: lifesaving kick, back crawl, breaststroke, front crawl",
         group: "Fitness and sequences",
-        praise: [
-          "You swam the 100 m individual medley without stopping.",
-          "You swam 25 m each of lifesaving kick, back crawl, breaststroke and front crawl in order.",
-          "You changed between the four parts of the medley smoothly.",
-          "You kept each 25 m of the medley recognizable.",
-          "You paced the medley so your front crawl finish stayed strong.",
-          "Your lifesaving kick set up a steady start to the medley.",
-          "You showed stamina and versatility across the whole 100 m medley.",
-          "You found your pulse and counted your beats per minute after the medley.",
-          "Your back crawl and breaststroke legs of the medley stayed controlled.",
-          "You completed the medley in the correct order with confidence."
+        term: "the 100 metre medley",
+        did: [
+          "swimming all four parts in order without stopping",
+          "changing smoothly from one 25 metre part to the next"
         ],
-        critique: [
-          "You are working on the medley, so remember the order: lifesaving kick, back crawl, breaststroke, front crawl.",
-          "You will keep improving by swimming the full 100 m medley without stopping.",
-          "You can pace the medley by saving energy for the final front crawl.",
-          "You are building toward a smooth medley, so practise each change at the wall.",
-          "Your medley will improve as your lifesaving kick stays strong for the full 25 m.",
-          "A helpful next step is to practise finding your pulse right after the medley.",
-          "To keep your breaststroke clear in the medley, pull, breathe, kick and glide in order.",
-          "Practising two parts of the medley at a time will build your stamina.",
-          "Your back crawl in the medley will stay straight if your head is still.",
-          "You can complete the medley at least three times during the course to build consistency."
+        tip: [
+          "remember the order: lifesaving kick, back crawl, breaststroke, then front crawl",
+          "practise two parts at a time, then join all four without stopping"
         ] },
       { label: "Swim 200 m in 6 minutes or better using any stroke or mix of strokes",
         group: "Fitness and sequences",
-        praise: [
-          "You swam 200 m within 6 minutes using strokes you chose.",
-          "You met the 200 m time requirement without stopping.",
-          "Your strokes stayed recognizable throughout the timed swim.",
-          "You paced the 200 m so you could finish strongly.",
-          "You matched or bettered the 6 minute target.",
-          "You kept a steady rhythm over all 200 m.",
-          "Your choice of strokes helped you keep moving without a break.",
-          "You showed solid endurance in the timed 200 m.",
-          "You controlled your breathing and held an even pace.",
-          "You completed the distance on target."
+        term: "the timed 200 metre swim",
+        did: [
+          "swimming 200 metres within 6 minutes without stopping",
+          "meeting the 6 minute target for 200 metres"
         ],
-        critique: [
-          "You are working on the timed 200 m, so choose the stroke or mix of strokes you can hold longest.",
-          "You will keep improving by swimming the whole distance without stopping.",
-          "You can save time by streamlining off every wall.",
-          "You are building toward 6 minutes, so check your time every 50 m.",
-          "Your 200 m will improve as you begin at a pace you can maintain.",
-          "A helpful next step is to practise 50 m repeats at your target pace.",
-          "To avoid slowing late, breathe regularly from the start.",
-          "Practising longer swims will make 200 m feel more manageable.",
-          "Your technique will hold if you focus on long strokes when tired.",
-          "You can lower your time gradually until you reach 6 minutes or better."
+        tip: [
+          "start at a pace {he} can hold and check the time every 50 metres",
+          "build stamina with longer swims so 200 metres feels steady"
         ] },
       { label: "First aid: primary assessment of an unconscious, breathing victim",
         group: "Safety, rescue and first aid",
-        praise: [
-          "You performed a primary assessment on an unconscious, breathing person.",
-          "You checked for hazards and established unresponsiveness.",
-          "You activated EMS and tried to obtain an AED.",
-          "You positioned the person and turned them if it was needed.",
-          "You opened the airway with a head-tilt chin-lift.",
-          "You did a quick visual check for breathing of about 5 seconds.",
-          "You placed the person in the recovery position.",
-          "Your assessment followed a clear and calm order.",
-          "You covered the ABCs carefully during your assessment.",
-          "You moved efficiently from checking hazards to the recovery position."
+        term: "checking an unconscious, breathing person",
+        did: [
+          "calling EMS, opening the airway and using the recovery position",
+          "checking for dangers and breathing in the right order"
         ],
-        critique: [
-          "You are working on this assessment, so check the area for hazards first.",
-          "You will keep improving by activating EMS and sending for an AED as soon as the person is unresponsive.",
-          "You can open the airway more reliably by practising the head-tilt chin-lift.",
-          "You are building accuracy, so keep your breathing check quick and visual, about 5 seconds.",
-          "Your assessment will improve if you turn the person only when it is necessary.",
-          "A helpful next step is to practise placing a partner in the recovery position.",
-          "To keep the order clear, say each step aloud as you practise.",
-          "Practising the full assessment often will help it feel automatic.",
-          "Your airway check will be stronger if you position the person carefully first.",
-          "You can review the ABCs before each practice attempt."
+        tip: [
+          "open the airway with a head-tilt chin-lift and check breathing for about 5 seconds",
+          "remember to call EMS and try to get an AED as soon as the person does not respond"
         ] },
       { label: "First aid: care for a victim in shock",
         group: "Safety, rescue and first aid",
-        praise: [
-          "You gave emergency care to a person in shock in a calm, organized way.",
-          "You checked for hazards and established responsiveness first.",
-          "You assessed the ABCs before continuing your care.",
-          "You had EMS activated and an AED obtained when one was available.",
-          "You helped the person keep their natural warmth.",
-          "You encouraged rest and offered steady reassurance.",
-          "You used the recovery position, taking any injury into account.",
-          "You recruited bystanders to assist you.",
-          "Your care for shock followed a clear order.",
-          "You stayed attentive to the person throughout your care."
+        term: "first aid for shock",
+        did: [
+          "keeping the person warm, resting and reassured",
+          "checking the ABCs, getting EMS and placing the person in the recovery position"
         ],
-        critique: [
-          "You are working on shock care, so check for hazards and responsiveness before anything else.",
-          "You will keep improving by assessing the ABCs every time.",
-          "You can complete your response by activating EMS and sending for an AED if one is available.",
-          "You are building your care, so help the person keep their natural warmth without overheating them.",
-          "Your care will improve if you place the person in the recovery position unless an injury prevents it.",
-          "A helpful next step is to practise asking bystanders for specific help.",
-          "To support the person, keep them resting and speak to them reassuringly.",
-          "Practising the full sequence with a partner will help it flow.",
-          "Your decisions will be clearer if you review when the recovery position is not suitable.",
-          "You can say each step aloud so that none is missed."
+        tip: [
+          "use the recovery position unless an injury means the person should not be moved",
+          "keep the person warm and calm, and ask a bystander to help"
         ] },
       { label: "First aid: simulate a conscious victim with an obstructed airway and treatment",
         group: "Safety, rescue and first aid",
-        praise: [
-          "You acted out the signs and care for a conscious person with a blocked airway.",
-          "You asked 'Are you choking?' to judge how serious the blockage was.",
-          "You chose the right response for a mild or a severe obstruction.",
-          "You encouraged coughing and gave reassurance for a mild obstruction.",
-          "You shouted for help when the obstruction was severe.",
-          "You landmarked carefully before using the obstructed airway technique.",
-          "You used the airway techniques appropriate to a severe obstruction.",
-          "You directed the person to see a physician after a successful response.",
-          "Your simulation was clear and showed both calm thinking and quick action.",
-          "You stayed supportive with the person throughout the simulation."
+        term: "first aid for choking",
+        did: [
+          "asking \"Are you choking?\" and choosing the right response",
+          "telling the difference between a mild and a severe blocked airway"
         ],
-        critique: [
-          "You are working on choking care, so start by asking the person whether they are choking.",
-          "You will keep improving by practising how to tell a mild obstruction from a severe one.",
-          "You can help with a mild obstruction by encouraging coughing and reassuring the person.",
-          "You are building confidence, so practise shouting for help early for a severe obstruction.",
-          "Your technique will improve with careful landmarking before each movement.",
-          "A helpful next step is to review the obstructed airway techniques with your instructor.",
-          "To finish care well, remember to direct the person to a physician afterward.",
-          "Practising the simulation slowly will help each step stay accurate.",
-          "Your response will be clearer if you say what you are checking for.",
-          "You can rehearse both mild and severe cases until choosing between them is easy."
+        tip: [
+          "encourage coughing for a mild blockage, but shout for help if it is severe",
+          "practise careful hand placement for the severe-choking technique with the instructor"
         ] },
       { label: "Simulate a weak swimmer, a non-swimmer, and an unconscious victim",
         group: "Safety, rescue and first aid",
-        praise: [
-          "You showed in the water how a weak swimmer, a non-swimmer and an unconscious victim can look.",
-          "You made all three behaviours clearly different from one another.",
-          "Your unconscious victim simulation matched what a rescuer would expect to see.",
-          "You showed a weak swimmer and a non-swimmer in distinct ways.",
-          "You stayed in control while simulating each of the three.",
-          "Your body position helped show which victim you were portraying.",
-          "Your three simulations were easy to tell apart.",
-          "You showed useful understanding of how different victims may appear.",
-          "You moved from one simulation to the next with purpose.",
-          "You performed all three behaviours safely and convincingly."
+        term: "acting out three types of victim",
+        did: [
+          "showing a weak swimmer, a non-swimmer and an unconscious victim clearly",
+          "making each of the three victims look different"
         ],
-        critique: [
-          "You are working on three simulations, so make the weak swimmer, non-swimmer and unconscious victim clearly different.",
-          "You will keep improving by reviewing how an unconscious victim appears in the water.",
-          "You can make each victim clearer by planning the body position first.",
-          "You are building accuracy, so practise the weak swimmer and non-swimmer side by side.",
-          "Your unconscious victim simulation will improve as you stay still and relaxed under supervision.",
-          "A helpful next step is to ask a partner to name each victim you show.",
-          "To stay safe, practise these simulations only with a supervisor nearby.",
-          "Practising one victim at a time will make each one stronger.",
-          "Your simulations will be easier to read if you hold each one longer.",
-          "You can watch demonstrations and note one key sign for each victim."
+        tip: [
+          "plan the body position for each victim before starting",
+          "practise the unconscious victim only with a supervisor close by"
         ] },
       { label: "Recognize a weak swimmer, a non-swimmer, and an unconscious victim",
         group: "Safety, rescue and first aid",
-        praise: [
-          "You told apart a weak swimmer, a non-swimmer and an unconscious victim.",
-          "You identified how a weak swimmer looks compared with a non-swimmer.",
-          "You recognized the unconscious victim correctly.",
-          "You named each victim type with confidence.",
-          "You explained what helped you tell the three apart.",
-          "Your recognition was quick and accurate.",
-          "You watched body position and movement closely before deciding.",
-          "You showed a clear understanding of the differences between victims.",
-          "You stayed focused on the signs that matter.",
-          "You correctly identified all three kinds of victim."
+        term: "recognizing different types of victim",
+        did: [
+          "identifying a weak swimmer, a non-swimmer and an unconscious victim correctly",
+          "explaining what helped {him} tell the three victims apart"
         ],
-        critique: [
-          "You are working on recognition, so review the signs of a weak swimmer, a non-swimmer and an unconscious victim.",
-          "You will keep improving by watching the movement of arms and legs before you decide.",
-          "You can spot an unconscious victim sooner by checking for any purposeful movement.",
-          "You are building speed, so practise naming each victim as soon as the signs appear.",
-          "Your recognition will improve if you compare two victim types at a time.",
-          "A helpful next step is to explain aloud the sign that led to your answer.",
-          "To avoid guessing, look at body position, movement and face before deciding.",
-          "Practising with different simulations will sharpen your judgement.",
-          "Your answers will be stronger if you describe how each victim differs.",
-          "You can keep a short list of signs for each victim to review."
+        tip: [
+          "check for body position and purposeful movement before deciding",
+          "say out loud which sign led to each answer"
         ] },
       { label: "Recognize and avoid victims who present a danger to the rescuer",
         group: "Safety, rescue and first aid",
-        praise: [
-          "You recognized when a person in the water presented a danger to you.",
-          "You reacted quickly to avoid a threat to your own safety.",
-          "You moved into the ready position to stay clear of danger.",
-          "You backed or swam away promptly when the person became a risk.",
-          "You gave calm, clear directions to the person.",
-          "You noticed the risk early and kept out of reach.",
-          "Your speed of response kept you safe.",
-          "You chose a suitable way to avoid the danger, such as moving away or going under quickly.",
-          "You stayed composed while protecting yourself.",
-          "You showed strong awareness of threats to a rescuer."
+        term: "staying safe from dangerous victims",
+        did: [
+          "spotting the risk quickly and moving out of reach",
+          "keeping safe distance while giving the victim calm directions"
         ],
-        critique: [
-          "You are working on avoiding danger, so watch for early signs that a person may grab you.",
-          "You will keep improving by responding faster when someone becomes a threat.",
-          "You can stay safer by taking the ready position as soon as you sense a risk.",
-          "You are building your options, so practise backing away and swimming away.",
-          "Your avoidance will improve if you also practise going under quickly with supervision.",
-          "A helpful next step is to give the person calm, clear directions once you are out of reach.",
-          "To spot danger sooner, keep your eyes on the person as you get closer.",
-          "Practising with a partner who acts out different threats will sharpen your reactions.",
-          "Your safety will be stronger if you keep distance until you know the person is calm.",
-          "You can explain what made each situation risky after you practise it."
+        tip: [
+          "react early by getting into the ready position, backing away or swimming away",
+          "keep watching the victim and give clear, calm instructions from a safe distance"
         ] },
       { label: "Non-contact rescue using a buoyant aid (20 m approach)",
         group: "Safety, rescue and first aid",
-        praise: [
-          "You performed a non-contact rescue with a buoyant aid and brought the person to safety.",
-          "You assessed the situation, kept yourself safe and called for help.",
-          "You chose a suitable aid and used it well.",
-          "You made a safe entry and an efficient head-up approach over about 20 m.",
-          "You took the ready position at a safe distance from the person.",
-          "You offered the aid as early as possible and encouraged the person to safety.",
-          "You kept eye contact and spoke in a calm, helpful way.",
-          "You secured the person at the nearest point of safety.",
-          "You carried out follow-up care, including treatment for shock.",
-          "You reassured the person until your responsibility was over."
+        term: "the rescue with a buoyant aid",
+        did: [
+          "approaching safely, offering the aid and talking the person to safety",
+          "keeping a safe distance while guiding the person in with the buoyant aid"
         ],
-        critique: [
-          "You are working on non-contact rescues, so keep your own safety first at every stage.",
-          "You will keep improving by offering the buoyant aid at the earliest opportunity.",
-          "You can stay safe by taking the ready position at a safe distance before offering the aid.",
-          "You are building the full rescue, so remember to call for help early.",
-          "Your approach will improve with a safe entry and a head-up stroke over the full 20 m.",
-          "A helpful next step is to practise choosing the right aid for different situations.",
-          "To support the person well, keep talking to them calmly while you encourage them to safety.",
-          "Practising the follow-up care, including treatment for shock, will complete your rescue.",
-          "Your communication will be stronger if you keep your eyes on the person throughout.",
-          "You can rehearse the rescue step by step until it flows without pauses."
+        tip: [
+          "offer the aid as early as possible from the ready position at a safe distance",
+          "keep eye contact and encourage the person all the way to safety, then treat for shock"
         ] }
     ]
   },
@@ -1054,523 +454,223 @@ Object.assign(LEVEL_DATA, {
     skills: [
       { label: "At least 2 different entries with different aids",
         group: "Entries and exits",
-        praise: [
-          "You did two different deep-water entries using rescue aids, and each one suited the situation.",
-          "Your deep-water entries with a rescue aid were controlled, and you showed more than one type of entry.",
-          "You confidently did at least two different entries into deep water while holding a rescue aid.",
-          "Showing a variety of entries and staying in control of the rescue aid as you entered deep water was something you did well.",
-          "You demonstrated two different entries into deep water while carrying a rescue aid, each suited to the conditions.",
-          "You stayed in control of the aid during every entry.",
-          "You chose entries that kept you safe and kept the person in sight.",
-          "Your entries were controlled, and you came up ready to swim.",
-          "You held the aid securely as you entered and surfaced smoothly.",
-          "A variety of entries showed that you can adapt to different situations."
+        term: "entries with rescue aids",
+        did: [
+          "showing two different entries with two different aids",
+          "keeping control of each rescue aid on entry with eyes forward"
         ],
-        critique: [
-          "You are encouraged to practise at least two different deep-water entries using a rescue aid.",
-          "You will keep improving by practising each entry so it suits the situation and you stay in control of the rescue aid.",
-          "A helpful next step is to learn a second, different entry into deep water with a rescue aid.",
-          "You are encouraged to build a second entry into your skills so you have a choice with a rescue aid.",
-          "You will keep improving by keeping a firm grip on the aid during each entry.",
-          "You are reminded to keep your head up and your eyes on the target.",
-          "Your entries will improve by choosing the right one for the depth and conditions.",
-          "A helpful next step is to learn a second entry, such as a stride or a slide entry.",
-          "You can work toward smoother entries by practising each one several times.",
-          "Practising with the aid in different positions will help you stay in control."
+        tip: [
+          "keep a firm grip on the aid and {their} eyes on the target as {he} enter{s}",
+          "practise a second entry so {he} can choose the safest one"
         ] },
       { label: "Entry with aid, swim 25 m head-up front crawl, and scull forward, backward, and turning",
         group: "Entries and exits",
-        praise: [
-          "You entered with an aid and swam 25 m of head-up front crawl with your eyes above the surface.",
-          "You controlled the aid on entry and set off with head-up front crawl right away.",
-          "You completed the head-up front crawl without stopping.",
-          "You assumed the ready position after your front crawl.",
-          "Your scull let you move forward, backward and turn after the front crawl.",
-          "Your head-up front crawl showed clear arm and leg mechanics.",
-          "You linked the entry, front crawl and sculling skills smoothly.",
-          "Your support scull was effective once your front crawl ended.",
-          "You kept your eyes forward throughout your head-up front crawl.",
-          "You controlled every part of the aid entry and front crawl sequence."
+        term: "the entry with an aid and head-up front crawl",
+        did: [
+          "keeping control of the aid on the way in and swimming 25 metres with {their} head up",
+          "sculling forward, backward and turning after swimming 25 metres"
         ],
-        critique: [
-          "You are working on your entry and head-up front crawl, so keep control of the aid as you enter.",
-          "You will keep improving by holding your eyes above the surface during the front crawl.",
-          "You can finish the sequence well by taking the ready position straight after your front crawl.",
-          "You are building your scull, so practise moving forward, backward and turning after the front crawl.",
-          "Your front crawl will improve if you swim the full 25 m without stopping.",
-          "A helpful next step is to practise sculling on its own before adding it after front crawl.",
-          "To keep your head-up front crawl steady, kick continuously from your hips.",
-          "Practising the aid entry separately will help you start your front crawl sooner.",
-          "Your turn in the ready position after front crawl will be smoother with small hand movements.",
-          "You can build the whole front crawl sequence one part at a time."
+        tip: [
+          "practise sculling forward, backward and turning from the ready position",
+          "hold the aid securely on entry, then start the head-up front crawl right away"
         ] },
       { label: "Entry with aid, swim 25 m head-up breaststroke, and scull forward, backward, and turning",
         group: "Entries and exits",
-        praise: [
-          "You entered with an aid and swam 25 m of head-up breaststroke with your eyes above the surface.",
-          "You controlled the aid on entry and set off with head-up breaststroke right away.",
-          "You completed the head-up breaststroke without stopping.",
-          "You assumed the ready position after your breaststroke.",
-          "Your scull let you move forward, backward and turn after the breaststroke.",
-          "Your head-up breaststroke showed clear arm and leg mechanics.",
-          "You linked the entry, breaststroke and sculling skills smoothly.",
-          "Your support scull was effective once your breaststroke ended.",
-          "You kept your eyes forward throughout your head-up breaststroke.",
-          "You controlled every part of the aid entry and breaststroke sequence."
+        term: "the entry with an aid and head-up breaststroke",
+        did: [
+          "keeping control of the aid on the way in and swimming 25 metres with {their} head up",
+          "sculling forward, backward and turning after swimming 25 metres"
         ],
-        critique: [
-          "You are working on your entry and head-up breaststroke, so keep control of the aid as you enter.",
-          "You will keep improving by holding your eyes above the surface during the breaststroke.",
-          "You can finish the sequence well by taking the ready position straight after your breaststroke.",
-          "You are building your scull, so practise moving forward, backward and turning after the breaststroke.",
-          "Your breaststroke will improve if you swim the full 25 m without stopping.",
-          "A helpful next step is to practise sculling on its own before adding it after breaststroke.",
-          "To keep your head-up breaststroke steady, kick evenly with both legs.",
-          "Practising the aid entry separately will help you start your breaststroke sooner.",
-          "Your turn in the ready position after breaststroke will be smoother with small hand movements.",
-          "You can build the whole breaststroke sequence one part at a time."
+        tip: [
+          "practise sculling forward, backward and turning from the ready position",
+          "hold the aid securely on entry, then start the head-up breaststroke right away"
         ] },
       { label: "Defence method against a grasp from the front",
         group: "Safety, rescue and first aid",
-        praise: [
-          "You avoided a grasp from the front with a quick, controlled response.",
-          "You finished your front defence in the ready position at a safe distance.",
-          "You spoke to the person calmly and constructively after avoiding a front grasp.",
-          "You kept treading water throughout your defence against a front grasp.",
-          "Your reaction to the approach from the front kept you out of reach.",
-          "You read the front approach early and moved before the person could take hold.",
-          "You stayed composed while defending against a grasp from the front.",
-          "Your front grasp defence kept your own safety first.",
-          "You gave clear directions to the person from in front, at a safe distance.",
-          "Your timing in avoiding the front grasp was confident."
+        term: "avoiding a grasp from the front",
+        did: [
+          "moving out of reach quickly and settling into the ready position",
+          "staying calm, treading water and talking to the victim from a safe distance"
         ],
-        critique: [
-          "You are working on your front grasp defence, so react early enough to avoid being held.",
-          "You will keep improving by returning to the ready position at a safe distance after a front approach.",
-          "You can strengthen your front defence by talking to the person clearly once you are out of reach.",
-          "You are building control, so keep treading water all the way through the front defence.",
-          "Your front grasp defence will improve as you watch the person's arms as they approach.",
-          "A helpful next step is to practise moving away from a front approach with a partner.",
-          "To stay out of reach from the front, keep enough space between you and the person.",
-          "Practising the front defence slowly with an instructor will help your timing.",
-          "Your front response will feel quicker if your legs stay ready beneath you.",
-          "You can rehearse what to say to the person after avoiding a front grasp."
+        tip: [
+          "react early and move back before the victim can grab {him}",
+          "finish in the ready position at a safe distance, still treading water"
         ] },
       { label: "Defence method against a grasp from the side",
         group: "Safety, rescue and first aid",
-        praise: [
-          "You avoided a grasp from the side with a quick, controlled response.",
-          "You finished your side defence in the ready position at a safe distance.",
-          "You spoke to the person calmly and constructively after avoiding a side grasp.",
-          "You kept treading water throughout your defence against a side grasp.",
-          "Your reaction to the approach from the side kept you out of reach.",
-          "You noticed the side approach early and moved before the person could take hold.",
-          "You stayed composed while defending against a grasp from the side.",
-          "Your side grasp defence kept your own safety first.",
-          "You turned to face the person once you were clear of the side approach.",
-          "Your timing in avoiding the side grasp was confident."
+        term: "avoiding a grasp from the side",
+        did: [
+          "moving clear quickly and settling into the ready position",
+          "turning to face the victim while staying safely out of reach"
         ],
-        critique: [
-          "You are working on your side grasp defence, so react early enough to avoid being held.",
-          "You will keep improving by returning to the ready position at a safe distance after a side approach.",
-          "You can strengthen your side defence by talking to the person clearly once you are out of reach.",
-          "You are building control, so keep treading water all the way through the side defence.",
-          "Your side grasp defence will improve as you stay aware of anyone coming from beside you.",
-          "A helpful next step is to practise the side defence from both your left and your right.",
-          "To stay out of reach from the side, turn and create space as soon as you see the approach.",
-          "Practising the side defence slowly with an instructor will help your timing.",
-          "Your side response will feel quicker if your legs stay ready beneath you.",
-          "You can rehearse what to say to the person after avoiding a side grasp."
+        tip: [
+          "watch for anyone approaching from the side and move away early",
+          "finish in the ready position, facing the victim and speaking calmly"
         ] },
       { label: "Defence method against a grasp from the rear",
         group: "Safety, rescue and first aid",
-        praise: [
-          "You avoided a grasp from the rear with a quick, controlled response.",
-          "You finished your rear defence in the ready position at a safe distance.",
-          "You spoke to the person calmly and constructively after avoiding a rear grasp.",
-          "You kept treading water throughout your defence against a rear grasp.",
-          "Your reaction to the approach from the rear kept you out of reach.",
-          "You stayed aware behind you and moved before a rear grasp could take hold.",
-          "You stayed composed while defending against a grasp from the rear.",
-          "Your rear grasp defence kept your own safety first.",
-          "You turned to face the person once you were clear of the rear approach.",
-          "Your timing in avoiding the rear grasp was confident."
+        term: "avoiding a grasp from the rear",
+        did: [
+          "staying aware of what was behind and moving clear in time",
+          "turning around to face the victim while staying safely out of reach"
         ],
-        critique: [
-          "You are working on your rear grasp defence, so react early enough to avoid being held.",
-          "You will keep improving by returning to the ready position at a safe distance after a rear approach.",
-          "You can strengthen your rear defence by talking to the person clearly once you are out of reach.",
-          "You are building control, so keep treading water all the way through the rear defence.",
-          "Your rear grasp defence will improve as you check behind you more often.",
-          "A helpful next step is to practise the rear defence with a partner who gives you a clear signal at first.",
-          "To stay out of reach from the rear, create space first and then turn to face the person.",
-          "Practising the rear defence slowly with an instructor will help your timing.",
-          "Your rear response will feel quicker if your legs stay ready beneath you.",
-          "You can rehearse what to say to the person after avoiding a rear grasp."
+        tip: [
+          "check behind regularly so {he} can move away before being grabbed",
+          "create space first, then turn into the ready position facing the victim"
         ] },
       { label: "Eggbeater kick: travel, change direction and change height",
         group: "Kicks",
-        praise: [
-          "You used the eggbeater kick to travel, change direction and change height.",
-          "You held your eggbeater upright with your head above the surface.",
-          "You changed height on command while keeping the eggbeater going.",
-          "You travelled 1 to 2 m in different directions with the eggbeater.",
-          "Your eggbeater legs took turns in a whip-like pattern.",
-          "You drove with knees apart and feet wider than your knees in the eggbeater.",
-          "Your eggbeater stayed smooth as you changed direction.",
-          "You rose higher with a stronger eggbeater when asked.",
-          "You showed strong control moving with the eggbeater kick.",
-          "Your balance during the eggbeater changes was confident."
+        term: "moving with the eggbeater kick",
+        did: [
+          "travelling, changing direction and rising higher when asked",
+          "keeping {their} head above water through each change of direction"
         ],
-        critique: [
-          "You are working on the eggbeater, so keep your body upright and your head above the surface.",
-          "You will keep improving by making your eggbeater legs take turns rather than kick together.",
-          "You can lift higher with the eggbeater by kicking faster on command.",
-          "You are building travel skills, so practise moving 1 to 2 m in one direction first.",
-          "Your eggbeater will improve with your knees apart and feet wider than your knees.",
-          "A helpful next step is to practise a stationary eggbeater before changing direction.",
-          "To change direction with the eggbeater, lean gently the way you want to go.",
-          "Practising height changes in short bursts will build leg strength.",
-          "Your eggbeater will feel steadier if your hips stay under your shoulders.",
-          "You can add one new direction at a time until the eggbeater stays smooth."
+        tip: [
+          "kick faster to lift higher when asked, then settle back down",
+          "lean gently the way {he} want{s} to go while {their} legs keep taking turns"
         ] },
       { label: "Carry a 4.5 kg object 25 m using a lifesaving kick of your choice",
         group: "Treading water and movement",
-        praise: [
-          "You carried the 4.5 kg object 25 m using your chosen lifesaving kick.",
-          "You kept your head above the surface with the 4.5 kg object.",
-          "Your lifesaving kick gave steady drive over the full 25 m carry.",
-          "You controlled your direction well while carrying the heavier object.",
-          "You completed the 25 m carry without stopping.",
-          "Your kick mechanics stayed clear under the heavier load.",
-          "Carrying 4.5 kg with control showed impressive leg strength.",
-          "You held the object securely on a straight path.",
-          "You managed the weight calmly from start to finish.",
-          "You kept a consistent rhythm through the whole carry."
+        term: "carrying a 4.5 kg object",
+        did: [
+          "moving it 25 metres while keeping {their} head above water",
+          "keeping control of {their} direction over 25 metres"
         ],
-        critique: [
-          "You are working on the 4.5 kg carry, so keep your head above the surface the whole way.",
-          "You will keep improving by keeping your lifesaving kick strong and continuous.",
-          "You can control your direction by checking ahead as you carry the object.",
-          "You are building toward 25 m without stopping, so start with shorter carries.",
-          "Your carry will improve as you hold the object close to your body.",
-          "A helpful next step is to build strength with a lighter object before using 4.5 kg.",
-          "To stay high with the weight, keep your knees apart and drive firmly.",
-          "Practising your chosen kick without the object will sharpen your technique.",
-          "Your kick will deliver more power if you finish each drive fully.",
-          "You can add distance gradually until the 4.5 kg carry reaches 25 m."
+        tip: [
+          "keep a strong, steady lifesaving kick going and hold the object close",
+          "practise the kick without the object first, then carry it a little farther each time up to 25 metres"
         ] },
       { label: "Removal of an unconscious victim with an untrained bystander",
         group: "Safety, rescue and first aid",
-        praise: [
-          "You removed an unconscious person with the help of an untrained bystander.",
-          "You gave the bystander clear and suitable directions.",
-          "You chose a removal method that suited the situation.",
-          "You removed the person safely without injury to anyone involved.",
-          "You protected the person, the bystander and yourself during the removal.",
-          "Your instructions to your helper were easy to follow.",
-          "You stayed calm and in charge throughout the removal.",
-          "You coordinated the lift with your bystander in a controlled way.",
-          "Your teamwork made the removal safe and organized.",
-          "You checked your helper was ready before each step."
+        term: "removing an unconscious victim with a bystander",
+        did: [
+          "giving the bystander clear directions to remove the person safely",
+          "working with a helper to get the unconscious person out without injury"
         ],
-        critique: [
-          "You are working on this removal, so give your bystander short, clear directions.",
-          "You will keep improving by choosing the removal method before you ask for help.",
-          "You can protect everyone by making sure your helper knows where to hold before lifting.",
-          "You are building confidence, so practise directing a partner who pretends to be untrained.",
-          "Your removal will improve if you move together on a clear count.",
-          "A helpful next step is to explain each part of the removal to your bystander as you go.",
-          "To prevent injury, remind your helper to bend their knees when lifting.",
-          "Practising in different pool settings will help you pick the right removal.",
-          "Your directions will be stronger if you speak calmly and check they were understood.",
-          "You can review which removals suit an unconscious person before each practice."
+        tip: [
+          "give short, clear instructions and check the helper understands before lifting",
+          "move on a clear count so the person is protected the whole time"
         ] },
       { label: "Surface dives (max. depth 2 m) with a 5-10 m underwater swim and object recovery",
         group: "Breathing and underwater",
-        praise: [
-          "You completed the head-first and foot-first surface dive sequence and returned the object.",
-          "You made a head-up approach with your eyes up and forward.",
-          "You went down head first in a vertical descent, no deeper than 2 m.",
-          "You swam underwater 5 to 10 m in the set direction before surfacing.",
-          "You followed with a foot-first surface dive and recovered the object.",
-          "You kept your eyes open underwater.",
-          "You surfaced with an arm extended above your head.",
-          "You brought the object back to the starting point with control.",
-          "Your breath control held up well through the whole sequence.",
-          "You linked each stage of the approach, dives and underwater swim smoothly."
+        term: "the surface dives and underwater swim",
+        did: [
+          "diving down twice, travelling 5-10 metres below the surface and bringing back the object",
+          "staying calm and in control until the object was back at the start"
         ],
-        critique: [
-          "You are working on this sequence, so keep your eyes up and forward on the approach.",
-          "You will keep improving by making each surface dive a vertical descent no deeper than 2 m.",
-          "You can build toward the 5 to 10 m underwater swim by adding distance a little at a time.",
-          "You are building direction control, so keep your eyes open and follow the set path underwater.",
-          "Your foot-first surface dive will improve if you settle at the surface before starting it.",
-          "A helpful next step is to practise the two surface dives separately before joining them.",
-          "To come up safely, extend one arm above your head on each ascent.",
-          "Practising the carry back to the start will complete your sequence.",
-          "Your underwater swim will feel calmer if you take relaxed breaths before diving.",
-          "You can rehearse the order: approach, head-first dive, swim, surface, foot-first dive and return."
+        tip: [
+          "go no deeper than 2 metres and build the underwater swim up toward 10 metres",
+          "practise the head-first and foot-first dives separately before joining the whole skill"
         ] },
       { label: "In shallow water, turn a victim face-up and support the face above the surface",
         group: "Safety, rescue and first aid",
-        praise: [
-          "You turned the person face-up in shallow water and supported the face above the surface.",
-          "You protected the person's airway throughout the turn.",
-          "You kept water out of the person's nose and mouth as you turned them over.",
-          "You quickly secured the person at the nearest point of safety.",
-          "Your turn was controlled, and the person's face stayed supported.",
-          "You held the face clear of the water from the moment of the turn.",
-          "You moved the person to safety without delay.",
-          "Your support kept the airway maintained at every stage.",
-          "You carried out the face-up turn calmly and with care.",
-          "You showed confident control while supporting the person's face."
+        term: "turning a victim face-up in shallow water",
+        did: [
+          "turning the person face-up and keeping water out of their nose and mouth",
+          "supporting the face above water and getting the person to safety quickly"
         ],
-        critique: [
-          "You are working on the face-up turn, so keep water from entering the person's nose or mouth.",
-          "You will keep improving by supporting the face above the surface as soon as the person is turned.",
-          "You can protect the airway better by making the turn smooth and controlled.",
-          "You are building the full skill, so move to the nearest point of safety quickly once the person is face-up.",
-          "Your turn will improve as you place your hands before you begin to move the person.",
-          "A helpful next step is to practise the turn slowly with a partner in shallow water.",
-          "To keep the airway maintained, check the face stays above the surface while you move.",
-          "Practising the turn with an instructor watching will help you spot splashes over the face.",
-          "Your support will be steadier if you bend your knees and stay close to the person.",
-          "You can plan your route to safety before you start the turn."
+        tip: [
+          "turn smoothly so water stays out of the person's nose and mouth",
+          "once the face is up, move straight to the nearest safe spot"
         ] },
       { label: "Swim 100 m front crawl",
         group: "Strokes and swimming",
-        praise: [
-          "You swam 100 m of front crawl with a steady, clear stroke.",
-          "You breathed to the side in front crawl and kept your rhythm for 100 m.",
-          "Your front crawl stayed long and smooth over the full distance.",
-          "You kicked steadily from your hips throughout your front crawl.",
-          "You kept your face down between breaths during your 100 m front crawl.",
-          "Your arm recovery and breathing in front crawl worked well together.",
-          "Swimming 100 m of front crawl without stopping showed your stamina.",
-          "You held a flat body position through your front crawl.",
-          "Your relaxed breathing kept your front crawl controlled to the end.",
-          "You paced your front crawl sensibly and finished the 100 m strongly."
+        term: "front crawl",
+        did: [
+          "covering 100 metres with a steady kick and {their} arms taking turns",
+          "keeping a smooth breathing rhythm for 100 metres"
         ],
-        critique: [
-          "You are working on your front crawl, so blow out underwater before you turn your head to breathe.",
-          "You will keep improving your front crawl by keeping one ear in the water as you breathe to the side.",
-          "You can make your front crawl smoother by reaching forward fully before each pull.",
-          "You are building toward 100 m of front crawl, so pace yourself from the first stroke.",
-          "Your front crawl will improve with a steady kick from your hips and relaxed ankles.",
-          "A helpful next step in front crawl is to pull right down past your hips.",
-          "To stay flat in front crawl, look at the bottom of the pool between breaths.",
-          "Practising side breathing with a kickboard will help your front crawl.",
-          "Your front crawl rhythm will settle if you breathe in a regular pattern.",
-          "You can add a little distance to your front crawl each session until 100 m feels steady."
+        tip: [
+          "turn {their} head to the side to breathe, then put {their} face back in with {their} arm",
+          "blow out underwater and kick steadily from the hips for the whole distance"
         ] },
       { label: "Swim 100 m back crawl",
         group: "Strokes and swimming",
-        praise: [
-          "You swam 100 m of back crawl with your arms taking turns smoothly.",
-          "You kept your ears in the water and your hips high in back crawl for 100 m.",
-          "Your back crawl stayed long and smooth over the full distance.",
-          "You kicked steadily with pointed toes throughout your back crawl.",
-          "You held your head still during your 100 m back crawl.",
-          "Your shoulder roll and arm action in back crawl worked well together.",
-          "Swimming 100 m of back crawl without stopping showed your stamina.",
-          "You held a flat body position through your back crawl.",
-          "Your relaxed breathing kept your back crawl controlled to the end.",
-          "You swam a straight line on your back crawl and finished the 100 m strongly."
+        term: "back crawl",
+        did: [
+          "covering 100 metres with a steady kick and {their} arms taking turns",
+          "keeping {their} hips up and arms moving for 100 metres"
         ],
-        critique: [
-          "You are working on your back crawl, so keep your arms moving one after the other without pausing.",
-          "You will keep improving your back crawl by pushing your hips up toward the surface.",
-          "You can make your back crawl smoother by entering the water little finger first.",
-          "You are building toward 100 m of back crawl, so pace yourself from the first stroke.",
-          "Your back crawl will improve with a steady kick from your hips and knees that stay under the surface.",
-          "A helpful next step in back crawl is to let your shoulders roll with each arm.",
-          "To swim a straighter back crawl, keep your head still and look straight up.",
-          "Practising back crawl kick with your arms at your sides will help your body position.",
-          "Your back crawl arms should reach straight back beside your ears.",
-          "You can add a little distance to your back crawl each session until 100 m feels steady."
+        tip: [
+          "keep {their} head still with {their} hips up near the surface",
+          "reach each arm straight back past {their} shoulder and keep {their} kick going"
         ] },
       { label: "Swim 100 m breaststroke",
         group: "Strokes and swimming",
-        praise: [
-          "You swam 100 m of breaststroke with a clear pull, breathe, kick and glide.",
-          "You kicked both legs together in breaststroke and kept your timing for 100 m.",
-          "Your breaststroke stayed smooth and controlled over the full distance.",
-          "You moved both arms together throughout your breaststroke.",
-          "You used your glide well during your 100 m breaststroke.",
-          "Your pull and breathing in breaststroke worked well together.",
-          "Swimming 100 m of breaststroke without stopping showed your stamina.",
-          "You brought your heels up and whipped your breaststroke kick together neatly.",
-          "Your regular breathing kept your breaststroke controlled to the end.",
-          "You paced your breaststroke sensibly and finished the 100 m strongly."
+        term: "breaststroke",
+        did: [
+          "moving both arms together and both legs together for 100 metres",
+          "timing the pull, breath, kick and glide for 100 metres"
         ],
-        critique: [
-          "You are working on your breaststroke timing, so pull and breathe first, then kick and glide.",
-          "You will keep improving your breaststroke by turning your feet out before each kick.",
-          "You can travel further in breaststroke by holding a short glide with your arms stretched ahead.",
-          "You are building toward 100 m of breaststroke, so pace yourself from the first stroke.",
-          "Your breaststroke will improve as you finish every kick with your legs together.",
-          "A helpful next step in breaststroke is to keep your arm pull in front of your shoulders.",
-          "To keep your breaststroke kick even, move both legs at the same time and at the same height.",
-          "Practising breaststroke kick on a kickboard will help your power.",
-          "Your breaststroke will feel smoother if you put your face back in the water as your arms reach forward.",
-          "You can add a little distance to your breaststroke each session until 100 m feels steady."
+        tip: [
+          "follow the order pull, breathe, kick and glide on every stroke",
+          "bring {their} heels up toward {their} bottom and finish each kick with {their} feet together"
         ] },
       { label: "Complete a 600 m fitness workout",
         group: "Fitness and sequences",
-        praise: [
-          "You finished the 600 m fitness workout and kept a steady pace over the whole session.",
-          "Your stamina was clear as you swam the full 600 m of the workout with controlled strokes.",
-          "You kept moving from start to finish and swam the full 600 m fitness workout.",
-          "Staying focused and finishing the 600 m workout showed strong fitness.",
-          "You completed the 600 m workout and kept a steady pace throughout.",
-          "You paced your effort across the workout and finished with strength.",
-          "Your stamina showed in the way you held your technique across the distance.",
-          "You kept moving from start to finish and showed real commitment.",
-          "A steady rhythm and regular breathing carried you through the full 600 m.",
-          "You chose strokes and speeds that you could sustain."
+        term: "the 600 metre fitness workout",
+        did: [
+          "completing every part from start to finish",
+          "pacing {themself} well and keeping a steady effort"
         ],
-        critique: [
-          "You are encouraged to work toward swimming the full 600 m workout without stopping at a steady pace.",
-          "You will keep improving by practising longer swims with a clear stroke, so you can build up to the full 600 m.",
-          "A helpful next step is to settle into a steady pace early in the session and hold it for the full 600 m.",
-          "You are encouraged to settle into a steady pace from the start of the workout.",
-          "You will keep improving by breathing regularly and keeping your stroke smooth.",
-          "You are reminded to keep your technique steady when you feel tired.",
-          "Your endurance will grow with regular, longer swims each week.",
-          "A helpful next step is to take short rests when needed and then carry on.",
-          "You can work toward the full distance by adding a little more each session.",
-          "Using a relaxed kick will help you save energy over the whole workout."
+        tip: [
+          "pace each part so {he} {has} energy for the end",
+          "practise finding {their} pulse and counting beats per minute after each hard set"
         ] },
       { label: "Swim 300 m in 9 minutes",
         group: "Fitness and sequences",
-        praise: [
-          "You swam 300 m within 9 minutes and kept a steady pace from start to finish.",
-          "Your 300 m swim fit within the 9 minute time frame, which showed steady stamina.",
-          "You kept moving the whole way and covered 300 m in 9 minutes.",
-          "Holding an even pace over 300 m and finishing within 9 minutes was something you did well.",
-          "You swam 300 m in under 9 minutes with a steady, even pace.",
-          "You held your stroke technique all the way to the finish.",
-          "You paced your effort well and did not slow down at the end.",
-          "Your stamina showed in how smoothly you kept moving.",
-          "A steady rhythm and regular breathing carried you through the swim.",
-          "You finished with energy to spare."
+        term: "the timed 300 metre swim",
+        did: [
+          "swimming 300 metres within 9 minutes at an even pace",
+          "meeting the 9 minute target for 300 metres"
         ],
-        critique: [
-          "You are encouraged to keep a steady pace over the full 300 m so you can finish within 9 minutes.",
-          "You will keep improving by practising long swims with a clear stroke and no stopping.",
-          "A helpful next step is to hold an even pace for the whole 300 m instead of starting too fast.",
-          "You are encouraged to keep an even pace so you finish within the time.",
-          "You will keep improving by starting at a comfortable speed rather than too fast.",
-          "You are reminded to breathe regularly and keep your stroke smooth.",
-          "Your pacing will improve by checking your time at the wall.",
-          "A helpful next step is to practise longer swims without stopping.",
-          "You can work toward a faster time by building your stamina gradually.",
-          "A relaxed kick will help you save energy for the final lengths."
+        tip: [
+          "keep an even pace instead of starting too fast",
+          "check the clock every 100 metres, aiming for about 3 minutes each"
         ] },
       { label: "First aid: recognition and care of a bone or joint injury",
         group: "Safety, rescue and first aid",
-        praise: [
-          "You recognized a bone or joint injury and gave suitable care.",
-          "You checked for hazards and established responsiveness first.",
-          "You identified the injury from pain, deformity or swelling and the likely cause.",
-          "You kept movement of the injured area to a minimum.",
-          "You applied ice to the injury when it was available.",
-          "You knew when EMS needed to be activated.",
-          "Your care helped prevent further injury.",
-          "You considered how the injury probably happened.",
-          "You stayed calm and organized while caring for the injury.",
-          "You looked carefully for obvious signs before deciding on care."
+        term: "first aid for bone and joint injuries",
+        did: [
+          "spotting pain, swelling or deformity and keeping the injury still",
+          "caring for the injury while limiting movement"
         ],
-        critique: [
-          "You are working on bone and joint injuries, so check for pain, deformity and swelling.",
-          "You will keep improving by checking the area for hazards before giving care.",
-          "You can prevent further harm by keeping the injured part as still as possible.",
-          "You are building your assessment, so ask what happened to find the likely cause.",
-          "Your care will improve by remembering to apply ice if it is available.",
-          "A helpful next step is to review when a bone or joint injury needs EMS.",
-          "To keep the order clear, establish responsiveness before examining the injury.",
-          "Practising with different injury scenarios will build your confidence.",
-          "Your care will be gentler if you explain what you are doing before you do it.",
-          "You can say each sign aloud as you check for it."
+        tip: [
+          "keep the injured part still and apply ice if it is available",
+          "look for pain, swelling or a changed shape and call EMS when needed"
         ] },
       { label: "First aid: care for breathing distress from asthma or a severe allergic reaction",
         group: "Safety, rescue and first aid",
-        praise: [
-          "You recognized and cared for breathing distress from asthma or a severe allergic reaction.",
-          "You checked for hazards and established responsiveness first.",
-          "You worked to find the cause of the emergency and remove it where possible.",
-          "You placed the person in the most comfortable position.",
-          "You helped the person find and use their own inhaler or auto-injector.",
-          "You activated EMS and obtained an AED when the situation required it.",
-          "Your care was calm, quick and reassuring.",
-          "You noticed the breathing distress and acted without delay.",
-          "You supported the person while they used their medication.",
-          "You kept thinking about the cause while giving care."
+        term: "first aid for asthma and allergic reactions",
+        did: [
+          "helping the person get comfortable and use their own medication",
+          "recognizing breathing trouble and calling for help"
         ],
-        critique: [
-          "You are working on breathing emergencies, so practise finding the cause and removing it if possible.",
-          "You will keep improving by placing the person in the position that is most comfortable for breathing.",
-          "You can help sooner by asking early whether the person has an inhaler or auto-injector.",
-          "You are building your assessment, so check hazards and responsiveness first.",
-          "Your care will improve by reviewing when EMS must be activated and an AED obtained.",
-          "A helpful next step is to practise helping a partner find and use a training inhaler.",
-          "To stay clear about your role, assist the person in using their own medication.",
-          "Practising both asthma and allergic reaction scenarios will help you tell them apart.",
-          "Your reassurance will be stronger if you speak slowly and calmly.",
-          "You can say each step aloud during practice so none is missed."
+        tip: [
+          "help the person find and use their inhaler or epinephrine auto-injector",
+          "place the person in the most comfortable position and call EMS and get an AED when needed"
         ] },
       { label: "Locate and describe an object on or below the surface from 3 heights or positions",
         group: "Safety, rescue and first aid",
-        praise: [
-          "You located and described an object on or below the surface from three different heights or positions.",
-          "You moved to a spot that gave you the clearest view of the object.",
-          "You recognized what could block your view and adjusted.",
-          "Your descriptions of the object were clear and accurate.",
-          "You changed your position to see the object better.",
-          "You searched carefully from each of the three positions.",
-          "You explained what made the object harder to see.",
-          "You spotted the object from different viewpoints with confidence.",
-          "You described where the object was in a way others could follow.",
-          "You showed strong awareness of how position changes what you can see."
+        term: "finding and describing an object in the water",
+        did: [
+          "finding the object from three different positions and describing it",
+          "adjusting {their} position to see the object more clearly"
         ],
-        critique: [
-          "You are working on locating objects, so move to the position that gives you the best view.",
-          "You will keep improving by naming the barriers that make something hard to see, such as glare.",
-          "You can describe an object more clearly by giving its position first.",
-          "You are building accuracy, so look from each height before you answer.",
-          "Your searching will improve if you scan the water in an organized way.",
-          "A helpful next step is to compare what you see from standing and from a lower position.",
-          "To see past reflections, change your angle until the surface clears.",
-          "Practising with different objects will sharpen your descriptions.",
-          "Your description will help others more if it includes size, shape and place.",
-          "You can ask a partner to find the object using only your description."
+        tip: [
+          "move to where glare and ripples block the view least",
+          "describe the object's size, shape and exact location so others could find it"
         ] },
       { label: "Rescue a weak or non-swimmer with a towing aid (20 m approach and tow)",
         group: "Safety, rescue and first aid",
-        praise: [
-          "You rescued a weak or non-swimmer with a towing aid and avoided direct contact.",
-          "You recognized the situation quickly and kept your own safety first.",
-          "You called for help and chose a suitable towing aid.",
-          "You made a suitable entry and an efficient approach over about 20 m.",
-          "You chose a tow that suited the circumstances.",
-          "You secured the person at the nearest point of safety.",
-          "You kept eye contact and spoke constructively throughout the tow.",
-          "You used bystanders appropriately where they were available.",
-          "You carried out follow-up care, including treatment for shock.",
-          "You watched over and reassured the person until your responsibility was over."
+        term: "the towing rescue",
+        did: [
+          "bringing the person to safety with an aid and no direct contact",
+          "choosing a suitable aid and keeping eye contact the whole way"
         ],
-        critique: [
-          "You are working on towing rescues, so use the towing aid to avoid contact with the person.",
-          "You will keep improving by assessing the situation before you choose your entry.",
-          "You can strengthen your rescue by calling for help early.",
-          "You are building the full sequence, so practise the 20 m approach before adding the tow.",
-          "Your tow will improve as you pick the one that best suits the circumstances.",
-          "A helpful next step is to keep talking to the person while you tow them to safety.",
-          "To finish the rescue well, secure the person at the nearest safe point and give follow-up care.",
-          "Practising treatment for shock will complete your follow-up procedures.",
-          "Your safety will be stronger if you keep the length of the aid between you and the person.",
-          "You can direct bystanders clearly when they are able to help."
+        tip: [
+          "keep the aid between {him} and the person to avoid contact",
+          "call for help early and give follow-up care, including care for shock"
         ] }
     ]
   }
