@@ -901,27 +901,27 @@ Object.assign(LEVEL_DATA, {
   "Swim For Life 4": {
     desc: "Swimmers complete forward roll entries into deep water, tread water for 45 seconds, demonstrate a handstand, and extend front crawl and back crawl to 10 m with side flutter kick and whip kick on back.",
     skills: [
-      { label: "Forward roll entry into deep water with controlled return to surface",
+      { label: "Forward roll entry into deep water wearing a PFD, with controlled return to surface",
         group: "Entries and exits",
         praise: [
-          "{S} did a forward roll into deep water with confidence and came back up to the surface calmly and in control.",
+          "Wearing a lifejacket, {S} did a forward roll into deep water with confidence and came back up to the surface calmly.",
           "A smooth forward roll into deep water was followed by a controlled return to the surface, with {S} staying relaxed.",
-          "Rolling forward into deep water, {S} stayed calm and came back up with control.",
+          "Rolling forward into deep water in a lifejacket, {S} stayed calm and came back up with control.",
           "{S} looked confident on the forward roll entry, going into deep water and coming back up calmly.",
-          "{S} rolled forward into deep water and surfaced calmly with control.",
+          "{S} rolled forward into deep water in a lifejacket and surfaced calmly with control.",
           "{S} tucked {their} chin, rolled smoothly and came back up with a smile.",
           "A confident forward roll entry showed that {S} is comfortable in deep water.",
           "{S} stayed relaxed after the roll and kept {their} movements slow and steady.",
           "{S} showed strong courage, rolling in without hesitating.",
-          "{S} took a moment to set up at the edge and then rolled in smoothly."
+          "{S} checked {their} lifejacket, set up at the edge and then rolled in smoothly."
         ],
         critique: [
-          "{S} {is} working on taking time to get set at the edge, rolling forward smoothly without rushing and coming back up calmly.",
+          "{S} {is} working on checking that {their} lifejacket is done up, rolling forward smoothly and coming back up calmly.",
           "A helpful next step for {S} is to practise a slow, controlled roll followed by a relaxed return to the surface.",
           "{S} will keep improving by staying calm after rolling into deep water and keeping {their} movements slow and steady on the way back up.",
           "{S} {is} still learning the forward roll entry, and tucking {their} chin and rolling slowly will help.",
-          "{S} will keep improving by taking time to get set at the edge before rolling.",
-          "Staying calm after the roll will help {S} come back up in control.",
+          "{S} will keep improving by taking time to check {their} lifejacket and get set at the edge before rolling.",
+          "Staying calm after the roll and letting the lifejacket lift {their} body will help {S} come back up in control.",
           "{S} can build confidence by practising the roll in shallower water first.",
           "A helpful next step for {S} is to look at the wall when surfacing.",
           "{S} {is} working toward a smooth forward roll, and keeping {their} body tucked will help.",

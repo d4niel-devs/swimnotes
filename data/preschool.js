@@ -1,6 +1,6 @@
 Object.assign(LEVEL_DATA, {
   "Preschool A": {
-    desc: "Independent swimmers-in-training learn safe entries and exits, full face submersion with bubble blowing, short floats with face in water, and assisted glides wearing a PFD.",
+    desc: "Independent swimmers-in-training learn safe entries and exits, full face submersion with bubble blowing, short floats with face in water, assisted glides, and safe movement in shallow water wearing a PFD.",
     skills: [
       { label: "Foot-first entry with safe movement and control",
         group: "Entries and exits",
@@ -184,10 +184,10 @@ Object.assign(LEVEL_DATA, {
           "On {their} back, {S} can work toward 3 seconds by keeping {their} whole body loose.",
           "{S} can try letting {their} ears rest in the water at the wall before floating on {their} back on {their} own."
         ] },
-      { label: "Glide on front (3 m), assisted, wearing a PFD",
+      { label: "Glide on front (3 m), assisted",
         group: "Floats, glides and rolls",
         praise: [
-          "{S} pushed off and glided 3 m on {their} front in a lifejacket with help, staying long and straight.",
+          "{S} pushed off and glided 3 m on {their} front with help, staying long and straight.",
           "{S} kept {their} arms stretched ahead and {their} face down during the front glide.",
           "{S} travelled 3 m on {their} front with a smooth, quiet glide.",
           "{S} stayed relaxed and flat near the surface on the front glide.",
@@ -210,10 +210,10 @@ Object.assign(LEVEL_DATA, {
           "On {their} front, {S} can work on keeping {their} hips up and {their} arms close to {their} ears.",
           "{S} can try a short front glide toward the instructor first, then add distance up to 3 m."
         ] },
-      { label: "Glide on back (3 m), assisted, wearing a PFD",
+      { label: "Glide on back (3 m), assisted",
         group: "Floats, glides and rolls",
         praise: [
-          "{S} pushed off and glided 3 m on {their} back in a lifejacket with help, staying long and straight.",
+          "{S} pushed off and glided 3 m on {their} back with help, staying long and straight.",
           "{S} kept {their} ears in the water and {their} tummy up during the back glide.",
           "{S} travelled 3 m on {their} back with a smooth, quiet glide.",
           "{S} stayed relaxed and flat near the surface on the back glide.",
@@ -236,28 +236,28 @@ Object.assign(LEVEL_DATA, {
           "On {their} back, {S} can work on keeping {their} ears in the water for the whole glide.",
           "{S} can try floating on {their} back first, then add a small push to start the glide."
         ] },
-      { label: "Safe movement through water forwards, backwards, and sideways (assisted)",
+      { label: "Safe movement through shallow water forwards, backwards, and sideways wearing a PFD (assisted)",
         group: "Treading water and movement",
         praise: [
-          "{S} moved forwards, backwards and sideways through the water with help, staying safe and in control.",
+          "Wearing a lifejacket, {S} moved forwards, backwards and sideways through the water with help, staying safe and in control.",
           "{S} happily changed direction in the water with a helping hand, moving forwards, backwards and sideways.",
-          "Moving in different directions with support was a strength for {S}, who stayed calm and controlled.",
+          "Moving in different directions in a lifejacket was a strength for {S}, who stayed calm and controlled.",
           "Safe, controlled movement in all three directions showed {S} growing more independent in the water.",
-          "{S} walked forwards, backwards and sideways in the water and stayed in control each time.",
+          "{S} walked forwards, backwards and sideways in a lifejacket and stayed in control each time.",
           "{S} changed direction easily with the instructor's help and kept {their} balance.",
           "Moving every which way in the water, {S} showed growing independence and balance.",
           "{S} followed directions to move forwards, backwards and sideways and smiled throughout.",
-          "{S} stayed steady on {their} feet while changing direction with support.",
+          "{S} stayed steady in a lifejacket while changing direction with support.",
           "Using {their} arms for balance, {S} moved safely in all three directions."
         ],
         critique: [
-          "{S} {is} still working on moving in different directions and {is} encouraged to practise going forwards, backwards and sideways in shallow water with help.",
+          "{S} {is} still working on moving in different directions and {is} encouraged to practise going forwards, backwards and sideways in shallow water, wearing a lifejacket, with help.",
           "A helpful next step for {S} is to try each direction slowly with an adult close by.",
           "{S} will keep improving by moving slowly and calmly and holding on to support when needed.",
           "{S} {is} still learning to move backwards and sideways in the water, and taking small, slow steps will help.",
           "{S} will keep improving by holding the wall or the instructor's hand while trying each direction.",
           "Using {their} arms to help push the water will help {S} change direction with more control.",
-          "{S} can build confidence by practising one direction at a time in shallow water.",
+          "{S} can build confidence in the lifejacket by practising one direction at a time in shallow water.",
           "A helpful next step for {S} is to look where {S} is going before moving, which keeps {their} movements safe.",
           "{S} {is} working toward moving in any direction with control, and turning {their} whole body slowly will help.",
           "Playing follow-the-leader in shallow water will help {S} practise changing direction."
@@ -292,7 +292,7 @@ Object.assign(LEVEL_DATA, {
   },
 
   "Preschool B": {
-    desc: "Swimmers don and wear a PFD independently, hold their breath underwater, float and roll between front and back, and begin gliding and flutter kicking with a buoyant aid.",
+    desc: "Swimmers don and wear a PFD independently, hold their breath underwater, float and glide with a PFD or buoyant aid, roll between front and back with help, and flutter kick with a buoyant aid.",
     skills: [
       { label: "PFD correctly donned and fastened on land (with assistance)",
         group: "Safety, rescue and first aid",
@@ -476,22 +476,22 @@ Object.assign(LEVEL_DATA, {
           "On {their} back, {S} can work toward 3 seconds by keeping {their} whole body loose.",
           "{S} can try letting {their} ears rest in the water at the wall before floating on {their} back on {their} own."
         ] },
-      { label: "Lateral roll front to back and back to front wearing a PFD or buoyant aid",
+      { label: "Lateral roll front to back and back to front (assisted)",
         group: "Floats, glides and rolls",
         praise: [
-          "{S} rolled from front to back and back to front wearing a lifejacket or floating aid, moving with control and ease.",
+          "With help, {S} rolled from front to back and back to front, moving with control and ease.",
           "{S} became more aware of {their} body in the water by rolling smoothly in both directions.",
-          "With a floating aid for support, {S} confidently turned over from front to back and then back to front.",
+          "With the instructor's support, {S} confidently turned over from front to back and then back to front.",
           "A controlled roll between front and back was a strength for {S}, who stayed calm during each turn.",
           "{S} rolled from front to back and back to front with a relaxed body.",
-          "In a lifejacket or with a floating aid, {S} turned over smoothly in both directions.",
+          "With a helping hand, {S} turned over smoothly in both directions.",
           "{S} turned over with a calm face and kept {their} body close to the surface.",
           "Rolling over came easily to {S}, who stayed steady and looked comfortable.",
           "{S} showed growing body awareness, rolling over without losing {their} balance.",
-          "With help from a floating aid, {S} rolled from front to back and back again with control."
+          "With help from the instructor, {S} rolled from front to back and back again with control."
         ],
         critique: [
-          "{S} {is} still working on rolling and {is} encouraged to stay relaxed and roll between front and back slowly, using a lifejacket or floating aid for support.",
+          "{S} {is} still working on rolling and {is} encouraged to stay relaxed and roll between front and back slowly, with the instructor's support.",
           "A helpful next step for {S} is to practise each roll slowly with the instructor nearby.",
           "{S} will keep improving by staying calm and keeping {their} body close to the surface while rolling in both directions.",
           "{S} {is} still learning to roll over smoothly, and turning {their} head and shoulders first will help.",
@@ -500,7 +500,7 @@ Object.assign(LEVEL_DATA, {
           "{S} can build rolling skills by practising one direction at a time.",
           "A helpful next step for {S} is to take a breath before rolling onto the front.",
           "{S} {is} working toward smooth rolls in both directions, and keeping {their} body long will help.",
-          "Practising slow rolls with a floating aid will help {S} feel secure."
+          "Practising slow rolls with the instructor's support will help {S} feel secure."
         ] },
       { label: "Glide on front (3 m) wearing a PFD or buoyant aid",
         group: "Floats, glides and rolls",
@@ -554,12 +554,12 @@ Object.assign(LEVEL_DATA, {
           "On {their} back, {S} can work on keeping {their} ears in the water for the whole glide.",
           "{S} can try floating on {their} back first, then add a small push to start the glide."
         ] },
-      { label: "Flutter kick on back (5 m) with PFD or buoyant aid",
+      { label: "Flutter kick on back (5 m) with buoyant aid",
         group: "Kicks",
         praise: [
-          "{S} kicked on {their} back for 5 metres with a lifejacket or floating aid, using a steady flutter kick.",
+          "{S} kicked on {their} back for 5 metres with a floating aid, using a steady flutter kick.",
           "{S} kicked from the hips with a slight bend in the knees and travelled 5 metres on {their} back.",
-          "A steady flutter kick on the back carried {S} 5 metres while wearing a lifejacket or floating aid.",
+          "A steady flutter kick on the back carried {S} 5 metres while using a floating aid.",
           "Kicking one leg after the other, {S} travelled 5 metres on {their} back with the help of a floating aid.",
           "{S} kicked on the back for 5 metres using loose, steady kicks from the hips.",
           "{S} kept {their} legs moving one after the other and travelled steadily across the pool.",
@@ -820,10 +820,10 @@ Object.assign(LEVEL_DATA, {
           "On {their} back, {S} can work toward 5 seconds by keeping {their} whole body loose.",
           "{S} can try letting {their} ears rest in the water at the wall before floating on {their} back on {their} own."
         ] },
-      { label: "Glide on front (3 m) wearing a PFD",
+      { label: "Glide on front (3 m)",
         group: "Floats, glides and rolls",
         praise: [
-          "{S} pushed off and glided 3 m on {their} front in a lifejacket, staying long and straight.",
+          "{S} pushed off and glided 3 m on {their} front, staying long and straight.",
           "{S} kept {their} arms stretched ahead and {their} face down during the front glide.",
           "{S} travelled 3 m on {their} front with a smooth, quiet glide.",
           "{S} stayed relaxed and flat near the surface on the front glide.",
@@ -846,10 +846,10 @@ Object.assign(LEVEL_DATA, {
           "On {their} front, {S} can work on keeping {their} hips up and {their} arms close to {their} ears.",
           "{S} can try a short front glide toward the instructor first, then add distance up to 3 m."
         ] },
-      { label: "Glide on back (3 m) wearing a PFD",
+      { label: "Glide on back (3 m)",
         group: "Floats, glides and rolls",
         praise: [
-          "{S} pushed off and glided 3 m on {their} back in a lifejacket, staying long and straight.",
+          "{S} pushed off and glided 3 m on {their} back, staying long and straight.",
           "{S} kept {their} ears in the water and {their} tummy up during the back glide.",
           "{S} travelled 3 m on {their} back with a smooth, quiet glide.",
           "{S} stayed relaxed and flat near the surface on the back glide.",
@@ -980,7 +980,7 @@ Object.assign(LEVEL_DATA, {
   },
 
   "Preschool D": {
-    desc: "Swimmers jump into deep water without a PFD, tread water for 30 seconds, submerge and exhale repeatedly, and roll between front and back floats while swimming short distances.",
+    desc: "Swimmers jump into deep water without a PFD, tread water for 30 seconds wearing a PFD, submerge and exhale repeatedly, and roll between front and back floats while swimming short distances.",
     skills: [
       { label: "Jump into deep water, return, and call for help",
         group: "Entries and exits",
@@ -1034,28 +1034,28 @@ Object.assign(LEVEL_DATA, {
           "{S} {is} working toward a smooth sideways entry, and keeping {their} body close to the wall will help.",
           "Taking {their} time at the edge will help {S} feel prepared."
         ] },
-      { label: "Tread water (30 sec.)",
+      { label: "Tread water (30 sec.) wearing a PFD",
         group: "Treading water and movement",
         praise: [
           "{S} stayed in one place for 30 seconds while treading water, keeping {their} head above the surface and staying calm.",
-          "{S} kept afloat for 30 seconds without support, using steady arm and leg movements.",
+          "{S} kept afloat for 30 seconds in a lifejacket, using steady arm and leg movements.",
           "Treading water for a full 30 seconds showed {S} building real stamina and control in deep water.",
-          "Staying relaxed and upright from start to finish, {S} kept treading water for 30 seconds.",
-          "{S} treaded water for the full 30 seconds with {their} head up and {their} body upright.",
+          "Staying relaxed and upright in a lifejacket, {S} kept treading water for 30 seconds.",
+          "{S} treaded water in a lifejacket for the full 30 seconds with {their} head up and {their} body upright.",
           "{S} moved {their} arms and legs steadily and stayed in one place.",
           "Keeping {their} head up for 30 seconds in deep water showed how much stamina {S} has gained.",
           "{S} kept calm and breathing steadily while treading water.",
-          "{S} used small, steady hand circles and strong legs to stay up the whole time.",
+          "Wearing a lifejacket, {S} used small, steady hand circles and strong legs to stay up the whole time.",
           "{S} treaded water with a relaxed body and finished the time with energy left."
         ],
         critique: [
-          "{S} {is} still building stamina for treading water and {is} encouraged to keep {their} arms and legs moving steadily for the full 30 seconds.",
+          "{S} {is} still building stamina for treading water in a lifejacket and {is} encouraged to keep {their} arms and legs moving steadily for the full 30 seconds.",
           "A helpful next step for {S} is to practise slow, relaxed movements for a little longer each time.",
           "{S} will keep improving by staying calm and moving {their} hands in small circles to stay up while {their} legs keep moving.",
           "{S} {is} still building stamina for treading water, and moving {their} arms and legs slowly and steadily will help.",
-          "{S} will keep improving by keeping {their} head up and {their} chin above the water.",
+          "{S} will keep improving by letting the lifejacket help hold {their} chin above the water.",
           "Making small circles with {their} hands will help {S} stay up without tiring.",
-          "{S} can build endurance by treading water for a little longer each lesson.",
+          "{S} can build endurance by treading water in a lifejacket for a little longer each lesson.",
           "A helpful next step for {S} is to keep {their} body upright with {their} legs moving in a bicycle motion.",
           "{S} {is} working toward 30 seconds of treading water, and relaxing {their} shoulders will help.",
           "Breathing slowly and calmly will help {S} save energy while treading water."

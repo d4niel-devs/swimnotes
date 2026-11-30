@@ -1,6 +1,6 @@
 Object.assign(LEVEL_DATA, {
   "Swim For Life 9": {
-    desc: "Rookie Patrol level. Swimmers refine all major strokes over 50 m, perform surface dives to recover objects, demonstrate basic survival kick mechanics and PFD inflation, and begin foundational first aid and rescue recognition skills.",
+    desc: "Rookie Patrol level. Swimmers refine all major strokes over 50 m, perform surface dives to recover objects, demonstrate basic survival kick mechanics, inflate clothing to use as a buoyant assist, and begin foundational first aid and rescue recognition skills.",
     skills: [
       { label: "Swim 25 m head-up front crawl",
         group: "Strokes and swimming",
@@ -80,31 +80,31 @@ Object.assign(LEVEL_DATA, {
           "You can work toward reaching 2 m by practising the dive in shallower water first.",
           "Staying relaxed and blowing out slowly will help you stay under for longer."
         ] },
-      { label: "Demonstrate the ability to inflate a PFD/lifejacket while in the water",
+      { label: "Inflate 2 items of clothing and use them as a buoyant assist",
         group: "Safety, rescue and first aid",
         praise: [
-          "You inflated your lifejacket while in the water and stayed confident while you did it.",
-          "Your lifejacket inflation in the water worked well, and it showed you know how to make the lifejacket help you.",
-          "You stayed in the water and inflated your lifejacket with control, which is an important safety skill.",
-          "Inflating a lifejacket while in the water is a skill you showed with calm control.",
-          "You inflated your lifejacket in the water calmly and followed each step in order.",
-          "You stayed afloat while you worked the inflation system and kept your head above the water.",
-          "Your lifejacket filled quickly because you handled the inflation steps confidently.",
-          "You understood how to make your lifejacket work for you, and showed this skill with control.",
-          "Staying relaxed while inflating your lifejacket showed strong safety awareness.",
-          "You checked that your lifejacket was fully inflated and floated comfortably."
+          "You inflated two items of clothing and used them to help you float.",
+          "You trapped air in your clothing calmly and used it as a buoyant assist.",
+          "Your inflated clothing gave you steady support in the water.",
+          "You stayed relaxed in the water while you inflated each item of clothing.",
+          "Your two inflated items of clothing helped you float with control.",
+          "You showed that everyday clothing can help keep you afloat.",
+          "You kept your head above the water while you filled your clothing with air.",
+          "You worked through both items of clothing in an organized way.",
+          "Floating with support from your inflated clothing showed strong survival skills.",
+          "You held the air in your clothing well enough to rest on it."
         ],
         critique: [
-          "You are encouraged to practise inflating a lifejacket while in the water so the skill feels confident and controlled.",
-          "You will keep improving by repeating each step of inflating your lifejacket in the water while staying calm.",
-          "A helpful next step is to keep practising the steps until you can inflate your lifejacket smoothly in the water.",
-          "You are encouraged to practise each step of inflating your lifejacket while staying calm in the water.",
-          "You will keep improving by knowing exactly where the inflation tube or cord is on your lifejacket.",
-          "You are reminded to keep your head above the water and keep your legs moving while you inflate.",
-          "Your confidence will grow by repeating the inflation steps until each one feels automatic.",
-          "A helpful next step is to practise using the mouth tube slowly and steadily.",
-          "You can work toward a smooth inflation by staying relaxed and breathing steadily.",
-          "Treading water with a steady kick will help you free your hands for the inflation steps."
+          "You are encouraged to practise inflating two items of clothing until you can float supported by them.",
+          "You will keep improving by closing each opening tightly so the air stays trapped in your clothing.",
+          "A helpful next step is to practise with one item of clothing before moving on to the second.",
+          "You are reminded to stay calm and keep your head above the water while you inflate your clothing.",
+          "You can build confidence by learning which items of clothing hold air most easily.",
+          "Your technique will improve by keeping your inflated clothing just under the surface so less air escapes.",
+          "You will keep improving by adding more air to your clothing as it slowly leaks out.",
+          "You are encouraged to keep a gentle, steady kick going while your hands work on the clothing.",
+          "A helpful next step is to rest on the inflated item and breathe calmly before starting the second one.",
+          "Practising the steps in shallower water first will help you use your clothing as a buoyant assist."
         ] },
       { label: "Swim 25 m using any stroke, then 25 m back crawl",
         group: "Fitness and sequences",
