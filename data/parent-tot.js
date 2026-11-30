@@ -3,6 +3,7 @@ Object.assign(LEVEL_DATA, {
     desc: "For our youngest swimmers and their grown-ups. Focus is on building comfort with water on the face, supported floats and holds, gentle splashing, and positive first experiences in the pool.",
     skills: [
       { label: "Foot-first entry (with assistance)",
+        group: "Entries and exits",
         praise: [
           "{S} slid into the water feet first with your help and settled in calmly.",
           "With your hands holding {their} body, {S} entered the water feet first and felt comfortable straight away.",
@@ -28,6 +29,7 @@ Object.assign(LEVEL_DATA, {
           "{S} {is} working toward entering feet first with ease, and holding {their} body close as {their} feet touch the water will help."
         ] },
       { label: "Comfortable with water on the face",
+        group: "Breathing and underwater",
         praise: [
           "{S} stayed relaxed and happy when water touched {their} face.",
           "Gentle splashes did not bother {S}, who stayed calm and smiling.",
@@ -53,6 +55,7 @@ Object.assign(LEVEL_DATA, {
           "{S} {is} working toward staying relaxed when water reaches {their} face, and short, gentle tries followed by a cuddle will help."
         ] },
       { label: "Relaxed front float position with parent-child eye contact",
+        group: "Floats, glides and rolls",
         praise: [
           "{S} floated on the front in a relaxed position while you held {their} body and kept looking right at you.",
           "{S} kept steady eye contact with you during the front float, and {their} body looked calm and comfortable.",
@@ -78,6 +81,7 @@ Object.assign(LEVEL_DATA, {
           "{S} {is} working toward a calm front float, and lowering {their} body into the water slowly will help."
         ] },
       { label: "Hold on front with head and chin support",
+        group: "Floats, glides and rolls",
         praise: [
           "{S} settled securely into the front hold with {their} head and chin supported and {their} body relaxed against you.",
           "{S} stayed calm and comfortable in the front hold as you moved through the water together.",
@@ -103,6 +107,7 @@ Object.assign(LEVEL_DATA, {
           "{S} {is} working toward a relaxed front hold, and a calm voice from you will help {S} feel safe."
         ] },
       { label: "Hold on back with head and back support",
+        group: "Floats, glides and rolls",
         praise: [
           "{S} lay comfortably in the back hold, with {their} head and back supported and {their} body relaxed.",
           "{S} stayed calm and settled while looking up at you, with your hands supporting {their} head and back.",
@@ -128,6 +133,7 @@ Object.assign(LEVEL_DATA, {
           "{S} {is} working toward a calm back hold, and a firm, secure hold from you will build trust."
         ] },
       { label: "Front float (assisted)",
+        group: "Floats, glides and rolls",
         praise: [
           "{S} floated on the front with your support, stretching out and staying relaxed.",
           "{S} stayed calm in the front float, with {their} body relaxed and held up by your hands.",
@@ -153,6 +159,7 @@ Object.assign(LEVEL_DATA, {
           "{S} {is} working toward a long, relaxed front float, and smooth, slow lowering into the water will help."
         ] },
       { label: "Back float (assisted)",
+        group: "Floats, glides and rolls",
         praise: [
           "{S} lay in a relaxed back float with your support, keeping {their} ears in the water and staying calm.",
           "{S} floated on the back with your hands under {their} body and looked comfortable at the surface.",
@@ -178,6 +185,7 @@ Object.assign(LEVEL_DATA, {
           "{S} {is} working toward a relaxed back float, and keeping {their} head and shoulders supported will help."
         ] },
       { label: "Float wearing a PFD (assisted)",
+        group: "Floats, glides and rolls",
         praise: [
           "{S} floated comfortably in a lifejacket with your support, staying calm and relaxed.",
           "{S} felt confident as the lifejacket held {their} body up at the surface.",
@@ -203,6 +211,7 @@ Object.assign(LEVEL_DATA, {
           "{S} {is} working toward floating calmly in the lifejacket, and gentle bobbing movements with you will help."
         ] },
       { label: "Splashing, reaching, and paddling with arms",
+        group: "Treading water and movement",
         praise: [
           "{S} splashed, reached and paddled with {their} arms, clearly enjoying moving through the water.",
           "{S} reached toward you and paddled with {their} arms, splashing happily along the way.",
@@ -228,6 +237,7 @@ Object.assign(LEVEL_DATA, {
           "{S} {is} working toward paddling with both arms, and your encouragement and your own splashing will help."
         ] },
       { label: "Relaxed alternate leg kicking action (assisted by parent)",
+        group: "Kicks",
         praise: [
           "{S} kicked {their} legs one after the other in a relaxed way while you supported {their} body.",
           "{S} kept {their} legs moving in a steady, relaxed kick with your hands giving support.",
@@ -253,6 +263,7 @@ Object.assign(LEVEL_DATA, {
           "{S} {is} working toward a relaxed alternating kick, and holding {their} body gently under the tummy will help."
         ] },
       { label: "Active participation in Water Smart messages",
+        group: "Safety, rescue and first aid",
         praise: [
           "{S} joined in the Water Smart activities and showed real interest in staying safe around water.",
           "{S} responded happily to the Water Smart messages and took part alongside you.",
@@ -283,6 +294,7 @@ Object.assign(LEVEL_DATA, {
     desc: "Building on early comfort, swimmers work on blowing bubbles, controlled exhalation, attempting to recover objects, and front/back floats with face and ears in the water.",
     skills: [
       { label: "Foot-first entry with safe movement and control",
+        group: "Entries and exits",
         praise: [
           "{S} entered the water feet first, moving calmly and safely into your arms.",
           "{S} showed growing confidence with a slow, steady feet-first entry.",
@@ -308,6 +320,7 @@ Object.assign(LEVEL_DATA, {
           "{S} {is} working toward entering the water with calm control, and slowing each movement down will help."
         ] },
       { label: "Blowing bubbles on and in the water",
+        group: "Breathing and underwater",
         praise: [
           "{S} blew bubbles on the surface and with {their} mouth in the water, showing real comfort with {their} face close to the water.",
           "On the surface and with {their} face lowered in, {S} blew bubbles again and again.",
@@ -333,6 +346,7 @@ Object.assign(LEVEL_DATA, {
           "{S} {is} working toward blowing steady bubbles, and a playful, calm lesson routine will help."
         ] },
       { label: "Controlled exhalation on the surface and underwater",
+        group: "Breathing and underwater",
         praise: [
           "{S} breathed out slowly and steadily, both on top of the water and with {their} face underwater.",
           "{S} blew out smoothly at the surface and kept blowing bubbles underwater.",
@@ -358,6 +372,7 @@ Object.assign(LEVEL_DATA, {
           "{S} {is} working toward a long, steady breath out, and starting at the surface before going under will help."
         ] },
       { label: "Attempting to recover an object below the surface",
+        group: "Breathing and underwater",
         praise: [
           "{S} reached down below the surface to try to pick up an object, showing curiosity and confidence under the water.",
           "Reaching down eagerly with your support, {S} had a go at picking up an object below the surface.",
@@ -383,6 +398,7 @@ Object.assign(LEVEL_DATA, {
           "{S} {is} working toward picking up an object below the surface, and showing the reaching action first will help."
         ] },
       { label: "Front float (face in water) - assisted",
+        group: "Floats, glides and rolls",
         praise: [
           "{S} floated on the front with {their} face in the water and your support, staying relaxed and calm.",
           "{S} showed growing confidence in the front float with {their} face in the water, while your hands gave steady support.",
@@ -408,6 +424,7 @@ Object.assign(LEVEL_DATA, {
           "{S} {is} working toward a calm front float with {their} face in, and a firm, supportive hold will help."
         ] },
       { label: "Back float - assisted",
+        group: "Floats, glides and rolls",
         praise: [
           "{S} floated on the back with your support, resting {their} ears in the water and staying calm.",
           "{S} showed growing trust in the water during the back float, with your hands supporting {their} body.",
@@ -433,6 +450,7 @@ Object.assign(LEVEL_DATA, {
           "{S} {is} working toward a still, relaxed back float, and slowly lowering {their} head will help."
         ] },
       { label: "Kicking on front (assisted)",
+        group: "Kicks",
         praise: [
           "{S} kicked happily on {their} front while you held {their} body.",
           "{S} moved {their} legs on {their} front with your hands giving support.",
@@ -458,6 +476,7 @@ Object.assign(LEVEL_DATA, {
           "With your hands under {their} arms, {S} can work on keeping {their} legs moving on {their} front."
         ] },
       { label: "Kicking on back (assisted)",
+        group: "Kicks",
         praise: [
           "{S} kicked happily on {their} back while you supported {their} head.",
           "{S} moved {their} legs on {their} back with your hands giving support.",
@@ -483,6 +502,7 @@ Object.assign(LEVEL_DATA, {
           "With your hands under {their} back, {S} can work on small kicks that keep {their} knees near the surface."
         ] },
       { label: "Surface passes with continuous contact",
+        group: "Treading water and movement",
         praise: [
           "{S} travelled along the surface of the water with you, staying in contact and feeling relaxed.",
           "{S} stayed calm and secure as you moved across the surface together.",
@@ -508,6 +528,7 @@ Object.assign(LEVEL_DATA, {
           "{S} {is} working toward feeling safe being moved along the surface, and keeping contact the whole way will help."
         ] },
       { label: "Safe water entry, waiting for adult guidance",
+        group: "Entries and exits",
         praise: [
           "{S} waited calmly for your guidance before entering the water, showing safe habits at the pool edge.",
           "{S} stayed at the edge until you gave the signal, then entered the water safely.",
@@ -533,6 +554,7 @@ Object.assign(LEVEL_DATA, {
           "{S} {is} working toward waiting every time, and holding {their} hand until you say go will help."
         ] },
       { label: "Awareness of PFD selection and fitting",
+        group: "Safety, rescue and first aid",
         praise: [
           "{S} showed interest in choosing and fitting a lifejacket, watching while you checked that it was the right size and snug.",
           "{S} watched and helped as the lifejacket was put on, showing interest in how it should fit.",
@@ -563,6 +585,7 @@ Object.assign(LEVEL_DATA, {
     desc: "Swimmers begin holding their breath when submerging, try recovering objects underwater, and develop front and back 'starfish' and 'pencil' floats with kicking.",
     skills: [
       { label: "Jump entry (assisted)",
+        group: "Entries and exits",
         praise: [
           "{S} jumped into the water with your help, showing excitement and landing safely in your arms.",
           "{S} jumped out toward you with a big smile and landed safely.",
@@ -588,6 +611,7 @@ Object.assign(LEVEL_DATA, {
           "{S} {is} working toward jumping in with confidence, and always waiting for your signal first will help."
         ] },
       { label: "Safe movement and control during entry and exit",
+        group: "Entries and exits",
         praise: [
           "{S} moved safely and carefully when getting in and out of the water, following your guidance calmly.",
           "Safe, careful movement on the way in and out showed {S} growing awareness at the pool edge.",
@@ -613,6 +637,7 @@ Object.assign(LEVEL_DATA, {
           "{S} {is} working toward calm, controlled movements at the edge, and slowing down together will help."
         ] },
       { label: "Holding breath when face is submerged (assisted)",
+        group: "Breathing and underwater",
         praise: [
           "{S} held {their} breath when {their} face went under the water with your support, showing growing confidence.",
           "With your help, {S} held {their} breath for a short time with {their} face fully under the water.",
@@ -638,6 +663,7 @@ Object.assign(LEVEL_DATA, {
           "{S} {is} working toward holding {their} breath comfortably, and starting with very short dips will help."
         ] },
       { label: "Attempting to recover an object underwater (assisted)",
+        group: "Breathing and underwater",
         praise: [
           "{S} reached underwater with your help to try to pick up an object, showing curiosity and confidence.",
           "{S} went below the surface to reach for an object and made a determined try with you close by.",
@@ -663,6 +689,7 @@ Object.assign(LEVEL_DATA, {
           "{S} {is} working toward picking up an object underwater, and showing the reach first will help."
         ] },
       { label: "Front 'starfish' float (assisted)",
+        group: "Floats, glides and rolls",
         praise: [
           "{S} spread {their} arms and legs wide in a front starfish float with your support.",
           "{S} stayed relaxed on {their} front in a wide starfish shape.",
@@ -688,6 +715,7 @@ Object.assign(LEVEL_DATA, {
           "With your steady support, {S} can work on keeping {their} legs apart and relaxed on {their} front."
         ] },
       { label: "Back 'starfish' float (assisted)",
+        group: "Floats, glides and rolls",
         praise: [
           "{S} spread {their} arms and legs wide in a back starfish float with your support.",
           "{S} stayed relaxed on {their} back in a wide starfish shape.",
@@ -713,6 +741,7 @@ Object.assign(LEVEL_DATA, {
           "With your steady support, {S} can work on keeping {their} arms out wide and loose on {their} back."
         ] },
       { label: "Front 'pencil' float (assisted)",
+        group: "Floats, glides and rolls",
         praise: [
           "{S} stretched long and straight in a front pencil float with your support.",
           "{S} stayed calm on {their} front in a narrow pencil shape.",
@@ -738,6 +767,7 @@ Object.assign(LEVEL_DATA, {
           "With your support, {S} can work on keeping {their} toes together in the front pencil."
         ] },
       { label: "Back 'pencil' float (assisted)",
+        group: "Floats, glides and rolls",
         praise: [
           "{S} stretched long and straight in a back pencil float with your support.",
           "{S} stayed calm on {their} back in a narrow pencil shape.",
@@ -763,6 +793,7 @@ Object.assign(LEVEL_DATA, {
           "With your support, {S} can work on keeping {their} legs together in the back pencil."
         ] },
       { label: "Kicking on front (assisted)",
+        group: "Kicks",
         praise: [
           "{S} kicked happily on {their} front while you held {their} body.",
           "{S} moved {their} legs on {their} front with your hands giving support.",
@@ -788,6 +819,7 @@ Object.assign(LEVEL_DATA, {
           "With your hands under {their} arms, {S} can work on keeping {their} legs moving on {their} front."
         ] },
       { label: "Kicking on back (assisted)",
+        group: "Kicks",
         praise: [
           "{S} kicked happily on {their} back while you supported {their} head.",
           "{S} moved {their} legs on {their} back with your hands giving support.",
@@ -813,6 +845,7 @@ Object.assign(LEVEL_DATA, {
           "With your hands under {their} back, {S} can work on small kicks that keep {their} knees near the surface."
         ] },
       { label: "Standing jump entry with return to the edge (assisted)",
+        group: "Entries and exits",
         praise: [
           "{S} jumped in from standing with your help and returned to the edge, showing growing confidence.",
           "{S} stayed calm and followed your guidance through the standing jump and the return to the edge.",
@@ -838,6 +871,7 @@ Object.assign(LEVEL_DATA, {
           "{S} {is} working toward jumping in and returning to the edge, and staying close with a steady hold will help."
         ] },
       { label: "Donning a PFD on land with assistance",
+        group: "Safety, rescue and first aid",
         praise: [
           "{S} helped put on a lifejacket on land with your help, standing still while it was fastened.",
           "{S} stayed patient while the lifejacket was fitted and joined in with each step.",
@@ -863,6 +897,7 @@ Object.assign(LEVEL_DATA, {
           "{S} {is} working toward joining in with each step, and showing how the straps fasten will help."
         ] },
       { label: "Continuous contact with parent or instructor in the water",
+        group: "Treading water and movement",
         praise: [
           "{S} stayed in contact with you or the instructor in the water, showing trust and comfort.",
           "{S} felt secure staying close to you and stayed relaxed throughout the lesson.",

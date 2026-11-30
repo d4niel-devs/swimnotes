@@ -25,6 +25,10 @@ Live site: https://d4niel-devs.github.io/swimnotes/
 **Download PDF** saves those comments on A4 pages as dashed-border slots (389 pt wide, at least 170 pt tall, Times 12 pt,
 1.5 line spacing, four per page), matching the Word report-card template. A comment longer than a slot makes that slot taller.
 
+## Choosing skills
+
+Skills are listed under headings such as **Entries and exits**, **Kicks** and **Strokes and swimming**. A skill already picked for one of a swimmer's three choices is greyed out in the other two. Each skill's `group` in `data/*.js` sets its heading (see `SKILL_GROUPS` in `generate.js`).
+
 ## Multiple classes
 
 Use **Add another class** to work on several classes in one session. Each class has its own level and students (choose its level with the level buttons while its tab is selected) and an optional name, such as "Tuesday 5 pm". **Generate all comments** writes every student in every class, and the Generated comments section groups them by class.

@@ -3,6 +3,7 @@ Object.assign(LEVEL_DATA, {
     desc: "Beginner swimmers practise entries and exits in shallow and deep water, hold their breath and open their eyes underwater, and complete short floats and rolls between front and back.",
     skills: [
       { label: "Enter and exit shallow water",
+        group: "Entries and exits",
         praise: [
           "{S} entered and left the shallow water safely, moving calmly and staying relaxed.",
           "Getting in and out of the shallow water safely was a highlight, and {S} looked confident at the pool edge.",
@@ -28,6 +29,7 @@ Object.assign(LEVEL_DATA, {
           "Looking at where {S} is stepping will help {S} stay safe at the pool edge."
         ] },
       { label: "Jump into chest-deep water",
+        group: "Entries and exits",
         praise: [
           "{S} jumped into chest-deep water with confidence, landed steadily and walked safely back to the side.",
           "A confident jump into chest-deep water showed {S} staying balanced on landing and coming back up calmly.",
@@ -53,6 +55,7 @@ Object.assign(LEVEL_DATA, {
           "Practising with the instructor close by will help {S} feel ready to jump on {their} own."
         ] },
       { label: "Jump into deep water wearing a PFD",
+        group: "Entries and exits",
         praise: [
           "{S} jumped into deep water wearing a lifejacket with confidence, came back up to the surface calmly and returned safely to the side.",
           "Wearing a lifejacket, {S} jumped into the deep water with confidence and stayed calm afterwards.",
@@ -78,6 +81,7 @@ Object.assign(LEVEL_DATA, {
           "Practising the jump from a sitting position first will help {S} feel secure."
         ] },
       { label: "Tread water (30 sec.) wearing a PFD",
+        group: "Treading water and movement",
         praise: [
           "{S} treaded water for 30 seconds wearing a lifejacket, staying upright with a steady kick and keeping {their} mouth and nose above the water.",
           "Staying calm and upright in a lifejacket, {S} held {their} spot for the full 30 seconds of treading water.",
@@ -103,6 +107,7 @@ Object.assign(LEVEL_DATA, {
           "Making the hand circles small and quick will help {S} stay up without tiring."
         ] },
       { label: "Holding breath underwater (5 sec.)",
+        group: "Breathing and underwater",
         praise: [
           "{S} held {their} breath underwater for 5 seconds with {their} whole face under, staying calm and relaxed.",
           "A relaxed 5-second breath hold underwater showed {S} growing more comfortable with {their} face in the water.",
@@ -128,6 +133,7 @@ Object.assign(LEVEL_DATA, {
           "Practising with just {their} face in the water at bath time will help {S} feel at ease."
         ] },
       { label: "Submerge and exhale (5 times)",
+        group: "Breathing and underwater",
         praise: [
           "{S} went under the water and blew bubbles five times in a row, with {their} whole face under each time.",
           "Five smooth turns of going under and blowing bubbles showed {S} controlling {their} breathing comfortably in the water.",
@@ -153,6 +159,7 @@ Object.assign(LEVEL_DATA, {
           "Pacing {their} breath so bubbles last longer will help {S} stay relaxed."
         ] },
       { label: "Open eyes underwater",
+        group: "Breathing and underwater",
         praise: [
           "{S} opened {their} eyes underwater with {their} whole face under the water, showing growing comfort.",
           "Curious and comfortable, {S} kept {their} eyes open while {their} face was under the water.",
@@ -178,6 +185,7 @@ Object.assign(LEVEL_DATA, {
           "Practising at bath time by looking at a toy beneath the water will help {S}."
         ] },
       { label: "Float on front (5 sec.)",
+        group: "Floats, glides and rolls",
         praise: [
           "{S} held a calm front float for 5 seconds, with {their} face in the water.",
           "{S} stayed relaxed and still on {their} front for 5 seconds.",
@@ -203,6 +211,7 @@ Object.assign(LEVEL_DATA, {
           "{S} can try a gentle front float near the wall first, with {their} face in the water, before trying it away from the edge."
         ] },
       { label: "Float on back (5 sec.)",
+        group: "Floats, glides and rolls",
         praise: [
           "{S} held a calm back float for 5 seconds, with {their} ears in the water.",
           "{S} stayed relaxed and still on {their} back for 5 seconds.",
@@ -228,6 +237,7 @@ Object.assign(LEVEL_DATA, {
           "{S} can try letting {their} ears rest in the water at the wall before floating on {their} back on {their} own."
         ] },
       { label: "Rolling laterally front to back and back to front",
+        group: "Floats, glides and rolls",
         praise: [
           "{S} rolled smoothly from front to back and from back to front, staying relaxed both ways.",
           "Smooth rolls in both directions showed {S} moving confidently between {their} front and back.",
@@ -258,6 +268,7 @@ Object.assign(LEVEL_DATA, {
     desc: "Swimmers jump into deep water with a sideways entry wearing a PFD, tread water, recover objects from chest-deep water, and start front crawl and side/back glide kicks.",
     skills: [
       { label: "Jump into deep water with a sideways entry wearing a PFD",
+        group: "Entries and exits",
         praise: [
           "{S} jumped into deep water sideways wearing a lifejacket with confidence, coming back up calmly and staying in control.",
           "Wearing a lifejacket, {S} entered the deep water sideways with control and stayed relaxed in the water.",
@@ -283,6 +294,7 @@ Object.assign(LEVEL_DATA, {
           "Kicking steadily to the side after surfacing will help {S} feel secure in deep water."
         ] },
       { label: "Foot-first entry with controlled return to surface and safe return to side",
+        group: "Entries and exits",
         praise: [
           "{S} entered the water feet first with control, came back up to the surface calmly and returned safely to the side.",
           "A controlled feet-first entry was followed by a calm return to the surface and a safe return to the side by {S}.",
@@ -308,6 +320,7 @@ Object.assign(LEVEL_DATA, {
           "Keeping {their} eyes on the wall will help {S} head straight to the side."
         ] },
       { label: "Tread water (15 sec.)",
+        group: "Treading water and movement",
         praise: [
           "{S} treaded water for 15 seconds, staying upright with a steady kick and {their} mouth and nose above the water.",
           "Staying upright and moving {their} hands in small circles, {S} treaded water for the full 15 seconds.",
@@ -333,6 +346,7 @@ Object.assign(LEVEL_DATA, {
           "Making the hand circles small and quick will help {S} stay up."
         ] },
       { label: "Recovering an object from the bottom in chest-deep water",
+        group: "Breathing and underwater",
         praise: [
           "{S} picked up an object from the bottom in chest-deep water, going under with control and coming back up calmly with it.",
           "Going under the water in chest-deep water, {S} found the object on the bottom and came back up in control.",
@@ -358,6 +372,7 @@ Object.assign(LEVEL_DATA, {
           "Coming up slowly once {S} has the object will help {S} stay in control."
         ] },
       { label: "Front crawl (5 m) wearing a PFD",
+        group: "Strokes and swimming",
         praise: [
           "{S} swam 5 m of front crawl wearing a lifejacket, using one arm after the other and a steady flutter kick.",
           "Wearing a lifejacket, {S} kept {their} face in the water, blew bubbles and kicked from the hips with a slight bend in the knees over 5 m of front crawl.",
@@ -383,6 +398,7 @@ Object.assign(LEVEL_DATA, {
           "Looking down at the bottom will help {S} keep {their} body flat."
         ] },
       { label: "Front glide kick into side glide kick (5 m)",
+        group: "Kicks",
         praise: [
           "{S} moved smoothly from a front glide kick into a side glide kick over 5 m, staying stretched out long and straight.",
           "A controlled change from front glide kick to side glide kick over 5 m showed {S} keeping a steady kick.",
@@ -408,6 +424,7 @@ Object.assign(LEVEL_DATA, {
           "Resting {their} ear on {their} shoulder will help {S} stay balanced on {their} side."
         ] },
       { label: "Back glide kick with shoulder roll (5 m)",
+        group: "Kicks",
         praise: [
           "{S} swam a back glide kick with a smooth shoulder roll over 5 m, keeping {their} ears in the water and {their} kick steady.",
           "Staying relaxed on {their} back, {S} rolled {their} shoulders with control while kicking steadily for 5 m.",
@@ -433,6 +450,7 @@ Object.assign(LEVEL_DATA, {
           "Looking up at the ceiling will help {S} keep {their} head back and {their} body flat."
         ] },
       { label: "Flutter kick on front (7 m)",
+        group: "Kicks",
         praise: [
           "{S} flutter kicked 7 m on {their} front with a steady rhythm.",
           "{S} kicked from the hips on {their} front and kept {their} legs close together.",
@@ -458,6 +476,7 @@ Object.assign(LEVEL_DATA, {
           "{S} can try short lengths of front kicking with a kickboard before building up to 7 m."
         ] },
       { label: "Flutter kick on back (7 m)",
+        group: "Kicks",
         praise: [
           "{S} flutter kicked 7 m on {their} back with a steady rhythm.",
           "{S} kicked from the hips on {their} back and kept {their} ears in the water.",
@@ -483,6 +502,7 @@ Object.assign(LEVEL_DATA, {
           "{S} can try short lengths of back kicking before building up to 7 m."
         ] },
       { label: "Flutter kick on side (5 m)",
+        group: "Kicks",
         praise: [
           "{S} flutter kicked 5 m on {their} side with a steady rhythm.",
           "{S} stayed balanced on {their} side and kicked from the hips.",
@@ -508,6 +528,7 @@ Object.assign(LEVEL_DATA, {
           "{S} can try a short side glide first, then add the kick and build up to 5 m."
         ] },
       { label: "Swim to Survive: wearing a PFD, jump into deep water, tread 30 sec., and swim/kick 15 m",
+        group: "Fitness and sequences",
         praise: [
           "{S} finished the Swim to Survive sequence in a lifejacket, jumping into deep water, treading water for 30 seconds and swimming or kicking 15 m in order.",
           "Wearing a lifejacket, {S} jumped into deep water, treaded water calmly for 30 seconds and travelled 15 m with a steady kick.",
@@ -533,6 +554,7 @@ Object.assign(LEVEL_DATA, {
           "Practising the transition from treading water to swimming will help {S}."
         ] },
       { label: "Interval training: 4 x 5 m flutter kick with 20 sec. rests",
+        group: "Fitness and sequences",
         praise: [
           "{S} did four 5 m flutter kicks with 20-second rests in between, keeping a strong, steady kick each time.",
           "Interval training showed {S} kicking steadily through all four 5 m rounds and resting calmly during each 20-second break.",
@@ -558,6 +580,7 @@ Object.assign(LEVEL_DATA, {
           "Counting each round will help {S} keep track."
         ] },
       { label: "Water Smart message: Wear a Lifejacket",
+        group: "Safety, rescue and first aid",
         praise: [
           "{S} joined in the Water Smart talk about wearing a lifejacket and showed an understanding of why it keeps swimmers safe around water.",
           "Taking part in the Water Smart message to wear a lifejacket, {S} shared ideas and knew when a lifejacket should be worn.",
@@ -588,6 +611,7 @@ Object.assign(LEVEL_DATA, {
     desc: "Swimmers jump into deep water unassisted, tread water for 30 seconds, recover objects, and introduce front crawl, back crawl, and whip kick in a vertical position.",
     skills: [
       { label: "Jump into deep water, return, and exit",
+        group: "Entries and exits",
         praise: [
           "{S} jumped into deep water, came back up to the surface calmly and swam back to the side to climb out safely.",
           "A confident jump into deep water was followed by a calm return to the surface and a safe exit, with {S} staying relaxed throughout.",
@@ -613,6 +637,7 @@ Object.assign(LEVEL_DATA, {
           "Keeping {their} head above the water while kicking will help {S} stay in control."
         ] },
       { label: "Sideways entry",
+        group: "Entries and exits",
         praise: [
           "{S} did a sideways entry into the water with control, staying balanced and coming back up calmly.",
           "A confident sideways entry showed {S} entering the water with control and finding {their} balance quickly.",
@@ -638,6 +663,7 @@ Object.assign(LEVEL_DATA, {
           "Looking at the water rather than the wall will help {S} stay balanced."
         ] },
       { label: "Tread water (30 sec.)",
+        group: "Treading water and movement",
         praise: [
           "{S} treaded water for a full 30 seconds, staying upright with a steady kick and {their} mouth and nose above the water.",
           "Thirty seconds of calm, steady treading water showed {S} moving {their} hands in small circles and keeping a steady kick to hold {their} spot.",
@@ -663,6 +689,7 @@ Object.assign(LEVEL_DATA, {
           "Making the hand circles small and quick will help {S} stay up."
         ] },
       { label: "Front glide kick into side glide kick (7 m)",
+        group: "Kicks",
         praise: [
           "{S} moved smoothly from a front glide kick into a side glide kick over 7 m, kicking steadily and staying stretched out long and straight.",
           "Over 7 m, {S} turned from {their} front onto {their} side with a smooth change, kicking from the hips and staying long and straight.",
@@ -688,6 +715,7 @@ Object.assign(LEVEL_DATA, {
           "Resting {their} ear on {their} shoulder will help {S} stay balanced on {their} side."
         ] },
       { label: "Back glide kick with shoulder roll (7 m)",
+        group: "Kicks",
         praise: [
           "{S} swam a back glide kick with a shoulder roll over 7 m, keeping {their} ears in the water and a steady kick.",
           "Staying relaxed and close to the top of the water, {S} rolled {their} shoulders smoothly while kicking on {their} back for 7 m.",
@@ -713,6 +741,7 @@ Object.assign(LEVEL_DATA, {
           "Looking up at the ceiling will help {S} keep {their} head back."
         ] },
       { label: "Recovering an object from the bottom in chest-deep water",
+        group: "Breathing and underwater",
         praise: [
           "{S} went down in chest-deep water, picked up an object from the bottom and came back up to the surface with control.",
           "Calm and relaxed underwater, {S} found the object on the pool bottom in chest-deep water and brought it up safely.",
@@ -738,6 +767,7 @@ Object.assign(LEVEL_DATA, {
           "Coming up slowly once {S} has the object will help {S} stay in control."
         ] },
       { label: "Front crawl (5 m)",
+        group: "Strokes and swimming",
         praise: [
           "{S} swam 5 m of front crawl with one arm after the other and a steady flutter kick, keeping {their} face in the water.",
           "Kicking from the hips with a slight bend in the knees and blowing bubbles, {S} swam 5 m of front crawl with control.",
@@ -763,6 +793,7 @@ Object.assign(LEVEL_DATA, {
           "Looking at the bottom of the pool will help {S} keep {their} head down."
         ] },
       { label: "Back crawl (5 m)",
+        group: "Strokes and swimming",
         praise: [
           "{S} swam 5 m of back crawl with {their} arms moving one after the other and a steady kick, keeping {their} ears in the water.",
           "Pushing {their} hips up and kicking with a slight bend in the knees, {S} swam 5 m of back crawl with control.",
@@ -788,6 +819,7 @@ Object.assign(LEVEL_DATA, {
           "Looking up at the ceiling will help {S} keep {their} body flat."
         ] },
       { label: "Whip kick in a vertical position (30 sec.) with aid",
+        group: "Kicks",
         praise: [
           "{S} did a whip kick upright for 30 seconds with a floating aid, keeping {their} feet flexed and kicking {their} ankles out and back.",
           "Keeping {their} feet flexed, {S} did 30 seconds of upright whip kick with a floating aid and did not flutter kick in between.",
@@ -813,6 +845,7 @@ Object.assign(LEVEL_DATA, {
           "Practising the leg movement while sitting at the pool edge will help {S}."
         ] },
       { label: "Swim to Survive: jump into deep water, tread 15 sec., and swim/kick 30 m",
+        group: "Fitness and sequences",
         praise: [
           "{S} finished the Swim to Survive sequence by jumping into deep water, treading water for 15 seconds and swimming or kicking 30 m.",
           "Moving calmly from a deep-water jump to treading water and then a 30 m swim or kick, {S} showed control and confidence.",
@@ -838,6 +871,7 @@ Object.assign(LEVEL_DATA, {
           "Practising the transition from treading water to swimming will help {S}."
         ] },
       { label: "Interval training: 4 x 7 m flutter kick with 20 sec. rests",
+        group: "Fitness and sequences",
         praise: [
           "{S} did four 7 m flutter kicks with 20-second rests in between, keeping a strong, steady kick each time.",
           "Interval training showed {S} kicking steadily through all four 7 m rounds and resting calmly during each 20-second break.",
@@ -868,6 +902,7 @@ Object.assign(LEVEL_DATA, {
     desc: "Swimmers complete forward roll entries into deep water, tread water for 45 seconds, demonstrate a handstand, and extend front crawl and back crawl to 10 m with side flutter kick and whip kick on back.",
     skills: [
       { label: "Forward roll entry into deep water with controlled return to surface",
+        group: "Entries and exits",
         praise: [
           "{S} did a forward roll into deep water with confidence and came back up to the surface calmly and in control.",
           "A smooth forward roll into deep water was followed by a controlled return to the surface, with {S} staying relaxed.",
@@ -893,6 +928,7 @@ Object.assign(LEVEL_DATA, {
           "Taking a calm breath before the roll will help {S} feel ready."
         ] },
       { label: "Tread water (45 sec.)",
+        group: "Treading water and movement",
         praise: [
           "{S} treaded water for 45 seconds, staying upright with a steady kick and {their} mouth and nose above the water.",
           "Forty-five seconds of steady treading water showed {S} moving {their} hands in small circles and keeping a steady kick, with calm breathing.",
@@ -918,6 +954,7 @@ Object.assign(LEVEL_DATA, {
           "Making the hand circles small and quick will help {S} stay up."
         ] },
       { label: "Handstand in shallow water (hands on bottom, feet off bottom, head submerged)",
+        group: "Breathing and underwater",
         praise: [
           "{S} did a handstand in shallow water with {their} hands on the bottom, {their} feet off the bottom and {their} head under the water.",
           "Showing confidence upside down, {S} held a handstand in the shallow water and stood back up with control.",
@@ -943,6 +980,7 @@ Object.assign(LEVEL_DATA, {
           "Practising near the wall will help {S} feel secure."
         ] },
       { label: "Front crawl (10 m)",
+        group: "Strokes and swimming",
         praise: [
           "{S} swam 10 m of front crawl with one arm after the other and a steady flutter kick from the hips with a slight bend in the knees.",
           "Front crawl over 10 m showed {S} keeping {their} face in the water, blowing bubbles and turning {their} head to the side to breathe as {their} arm came up.",
@@ -968,6 +1006,7 @@ Object.assign(LEVEL_DATA, {
           "Looking at the bottom of the pool will help {S} keep {their} head down."
         ] },
       { label: "Back crawl (10 m)",
+        group: "Strokes and swimming",
         praise: [
           "{S} swam 10 m of back crawl with {their} arms moving one after the other and a steady kick, keeping {their} ears in the water.",
           "Pushing {their} hips up and kicking with a slight bend in the knees and toes pointed, {S} swam 10 m of back crawl with control.",
@@ -993,6 +1032,7 @@ Object.assign(LEVEL_DATA, {
           "Looking up at the ceiling will help {S} keep {their} body flat."
         ] },
       { label: "Flutter kick on side (10 m)",
+        group: "Kicks",
         praise: [
           "{S} flutter kicked on {their} side for 10 m, keeping a steady kick and a long, straight body.",
           "Balanced and relaxed on {their} side, {S} kicked steadily from the hips for the full 10 m.",
@@ -1018,6 +1058,7 @@ Object.assign(LEVEL_DATA, {
           "Relaxing {their} ankles will help {S} kick smoothly."
         ] },
       { label: "Whip kick on back (10 m)",
+        group: "Kicks",
         praise: [
           "{S} did 10 m of whip kick on {their} back, keeping {their} feet flexed and kicking {their} ankles out and back.",
           "Staying relaxed on {their} back with {their} ears in the water, {S} used a controlled whip kick for the full 10 m.",
@@ -1043,6 +1084,7 @@ Object.assign(LEVEL_DATA, {
           "Finishing each kick long and straight will help {S} glide between kicks."
         ] },
       { label: "Swim to Survive: jump into deep water, tread 30 sec., and swim/kick 45 m",
+        group: "Fitness and sequences",
         praise: [
           "{S} finished the Swim to Survive sequence by jumping into deep water, treading water for 30 seconds and swimming or kicking 45 m.",
           "Moving calmly from a deep-water jump into treading water and then a 45 m swim or kick, {S} showed strong control and stamina.",
@@ -1068,6 +1110,7 @@ Object.assign(LEVEL_DATA, {
           "Practising the transition from treading water to swimming will help {S}."
         ] },
       { label: "Interval training: 4 x 10 m flutter kick with 20 sec. rests",
+        group: "Fitness and sequences",
         praise: [
           "{S} did four 10 m flutter kicks with 20-second rests in between, keeping a strong, steady kick each time.",
           "Interval training showed {S} kicking steadily through all four 10 m rounds and resting calmly during each 20-second break.",

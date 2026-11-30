@@ -8,6 +8,7 @@
 //                            pronouns: show the optional Gender choice on each student card
 //                              (usesPronouns hides it for levels whose comments say "you")
 //   getSkillLabels(level)    skill names for the dropdowns
+//   getSkillGroups(level)    optional: [{ name, labels }] to list the skills under headings
 //   getLevelDescription(l)   short level summary
 //   formatName(raw)          tidy a typed name ("liam chen" -> "Liam Chen")
 //   produceComment(values)   resolves to { text, picks? } or rejects with { userMessage }
@@ -266,7 +267,12 @@ function updateStudentSelects(classId) {
   const cards = classId === undefined ? allCards() : cardsOf(classId);
   cards.forEach(card => {
     const level = classById(Number(card.dataset.classId)).level;
-    const labels = level ? getSkillLabels(level) : [];
+    let groups = [];
+    if (level) {
+      groups = typeof getSkillGroups === 'function'
+        ? getSkillGroups(level)
+        : [{ name: '', labels: getSkillLabels(level) }];
+    }
     const genderGroup = card.querySelector('.gender-group');
     if (genderGroup) {
       const applies = pronounsApply(level);
@@ -283,14 +289,35 @@ function updateStudentSelects(classId) {
       empty.disabled = true;
       empty.selected = true;
       sel.appendChild(empty);
-      labels.forEach(skill => {
-        const opt = document.createElement('option');
-        opt.value = skill;
-        opt.textContent = skill;
-        if (skill === current) opt.selected = true;
-        sel.appendChild(opt);
+      groups.forEach(({ name, labels }) => {
+        let list = sel;
+        if (name) {
+          list = document.createElement('optgroup');
+          list.label = name;
+          sel.appendChild(list);
+        }
+        labels.forEach(skill => {
+          const opt = document.createElement('option');
+          opt.value = skill;
+          opt.textContent = skill;
+          if (skill === current) opt.selected = true;
+          list.appendChild(opt);
+        });
       });
       if (current) sel.value = current;
+    });
+    syncSkillOptions(card);
+  });
+}
+
+// A skill picked in one of a student's dropdowns is greyed out in the other two.
+function syncSkillOptions(card) {
+  const selects = [...card.querySelectorAll('.skill-select')];
+  selects.forEach(sel => {
+    const taken = new Set(selects.filter(other => other !== sel).map(other => other.value).filter(Boolean));
+    [...sel.options].filter(opt => opt.value).forEach(opt => {
+      opt.disabled = taken.has(opt.value);
+      opt.textContent = opt.disabled ? `${opt.value} (already chosen)` : opt.value;
     });
   });
 }
@@ -439,6 +466,9 @@ function addStudent(scrollToCard = true) {
 
   card.addEventListener('input', () => clearCardError(id));
   card.addEventListener('change', () => clearCardError(id));
+  card.addEventListener('change', event => {
+    if (event.target.classList.contains('skill-select')) syncSkillOptions(card);
+  });
   card.addEventListener('animationend', () => card.classList.remove('is-new'), { once: true });
 
   $('students-container').appendChild(card);

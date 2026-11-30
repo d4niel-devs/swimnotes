@@ -3,6 +3,7 @@ Object.assign(LEVEL_DATA, {
     desc: "Swimmers progress to kneeling and forward roll dives, tread water for a full minute, complete a front somersault, and extend front crawl and back crawl to 15 m alongside whip kick on back.",
     skills: [
       { label: "Kneeling dive into deep water",
+        group: "Entries and exits",
         praise: [
           "{S} dove into deep water from a kneeling position with {their} arms stretched overhead and {their} head tucked between them.",
           "{S} stayed stretched out long and straight on the way into the deep water and came back up to the surface calmly.",
@@ -28,6 +29,7 @@ Object.assign(LEVEL_DATA, {
           "Gently pushing off with {their} knees will help {S} slide in rather than drop."
         ] },
       { label: "Forward roll entry into deep water",
+        group: "Entries and exits",
         praise: [
           "{S} rolled forward into deep water with {their} chin tucked, then came back up to the surface calmly.",
           "{S} kept {their} body in a small, tight ball while rolling into the deep water.",
@@ -53,6 +55,7 @@ Object.assign(LEVEL_DATA, {
           "Taking a calm breath at the edge will help {S} feel ready to roll."
         ] },
       { label: "Tread water (1 min.)",
+        group: "Treading water and movement",
         praise: [
           "{S} treaded water for a full minute, staying upright with {their} mouth and nose above the water.",
           "{S} kept {their} hands moving in small circles and {their} legs kicking for the whole minute.",
@@ -78,6 +81,7 @@ Object.assign(LEVEL_DATA, {
           "Keeping {their} head still and looking forward will help {S} stay balanced."
         ] },
       { label: "Front somersault in the water",
+        group: "Breathing and underwater",
         praise: [
           "{S} did a front somersault in the water, tucking {their} chin and knees to roll over smoothly.",
           "{S} stayed in a tight tuck all the way around and finished the somersault balanced and comfortable.",
@@ -103,6 +107,7 @@ Object.assign(LEVEL_DATA, {
           "Starting with a small push from the bottom will help {S} roll all the way around."
         ] },
       { label: "Whip kick on back (10 m)",
+        group: "Kicks",
         praise: [
           "{S} swam 10 m of whip kick on {their} back, keeping {their} feet flexed and kicking {their} ankles out and back in a stretched-out position.",
           "{S} showed a clear whip kick over 10 m on {their} back, with no flutter kicking in between.",
@@ -128,6 +133,7 @@ Object.assign(LEVEL_DATA, {
           "Avoiding flutter kicking in between each kick will help {S} keep the movement clean."
         ] },
       { label: "Flutter kick on back (5 m), then reverse direction",
+        group: "Kicks",
         praise: [
           "{S} kicked 5 m on {their} back, then changed direction with control.",
           "{S} kept {their} tummy up while kicking on {their} back and turned around calmly.",
@@ -153,6 +159,7 @@ Object.assign(LEVEL_DATA, {
           "{S} can try the change of direction slowly on {their} back first, then add speed."
         ] },
       { label: "Flutter kick on front (5 m), then reverse direction",
+        group: "Kicks",
         praise: [
           "{S} kicked 5 m on {their} front, then changed direction with control.",
           "{S} looked down and blew bubbles while kicking on {their} front, then turned around calmly.",
@@ -178,6 +185,7 @@ Object.assign(LEVEL_DATA, {
           "{S} can try the change of direction slowly on {their} front first, then add speed."
         ] },
       { label: "Front crawl (15 m)",
+        group: "Strokes and swimming",
         praise: [
           "{S} swam 15 m of front crawl, moving one arm after the other and kicking steadily from the hips.",
           "{S} turned {their} head to the side to breathe when {their} arm came up, then put {their} face back in the water with the arm.",
@@ -203,6 +211,7 @@ Object.assign(LEVEL_DATA, {
           "Looking down at the bottom will help {S} keep {their} head in line with {their} body."
         ] },
       { label: "Back crawl (15 m)",
+        group: "Strokes and swimming",
         praise: [
           "{S} swam 15 m of back crawl with {their} arms moving one after the other and a steady kick, keeping {their} hips up near the top of the water.",
           "{S} kept {their} head still and {their} ears in the water through a smooth, controlled 15 m of back crawl.",
@@ -228,6 +237,7 @@ Object.assign(LEVEL_DATA, {
           "Relaxing {their} shoulders will help {S} keep {their} arms moving smoothly."
         ] },
       { label: "Swim to Survive: roll entry into deep water, tread 30 sec., and swim/kick 25 m",
+        group: "Fitness and sequences",
         praise: [
           "{S} finished the Swim to Survive sequence in order, with a roll into deep water, then 30 seconds of treading water, then 25 m of swimming.",
           "{S} moved calmly from the roll into the deep water to treading water and then a 25 m swim.",
@@ -253,6 +263,7 @@ Object.assign(LEVEL_DATA, {
           "Choosing a comfortable pace for the 25 m will help {S} save energy."
         ] },
       { label: "Interval training: 4 x 15 m flutter kick with 20 sec. rests",
+        group: "Fitness and sequences",
         praise: [
           "{S} finished all four 15 m flutter kick swims, kicking steadily from the hips and resting for 20 seconds between each.",
           "{S} kept a steady effort on every swim and used each rest to catch {their} breath.",
@@ -278,6 +289,7 @@ Object.assign(LEVEL_DATA, {
           "Counting each round will help {S} keep track of the set."
         ] },
       { label: "Water Smart message: Swim with a Buddy",
+        group: "Safety, rescue and first aid",
         praise: [
           "{S} joined in the Water Smart talk about swimming with a buddy and could explain why a buddy helps keep everyone safe.",
           "{S} shared ideas about why swimming with a buddy matters and showed a clear understanding of this safety message.",
@@ -308,6 +320,7 @@ Object.assign(LEVEL_DATA, {
     desc: "Swimmers complete a standing dive into deep water, tread water for 90 seconds, swim underwater, introduce eggbeater kick and breaststroke arms, and extend front and back crawl to 25 m.",
     skills: [
       { label: "Standing dive into deep water",
+        group: "Entries and exits",
         praise: [
           "{S} dove into deep water from a standing position with {their} arms stretched overhead and {their} head between them.",
           "{S} stayed stretched out long and straight from take-off all the way back up to the surface.",
@@ -333,6 +346,7 @@ Object.assign(LEVEL_DATA, {
           "Pushing off gently with {their} legs will help {S} slide in rather than drop."
         ] },
       { label: "Tread water (90 sec.)",
+        group: "Treading water and movement",
         praise: [
           "{S} treaded water for 90 seconds, staying upright with {their} mouth and nose above the water.",
           "{S} kept {their} hands moving in small circles and {their} kick going for the full 90 seconds.",
@@ -358,6 +372,7 @@ Object.assign(LEVEL_DATA, {
           "Keeping {their} head still and looking forward will help {S} stay balanced."
         ] },
       { label: "Swim underwater (5 m), body fully submerged",
+        group: "Breathing and underwater",
         praise: [
           "{S} swam 5 m underwater with {their} whole body below the surface, staying calm and blowing out gently.",
           "{S} glided smoothly under the water for 5 m and showed real comfort with being fully underwater.",
@@ -383,6 +398,7 @@ Object.assign(LEVEL_DATA, {
           "Pushing off the wall firmly will help {S} start the swim with more speed."
         ] },
       { label: "Introduction to eggbeater kick (30 sec.) with aid",
+        group: "Kicks",
         praise: [
           "{S} tried the eggbeater kick for 30 seconds with a floating aid, moving {their} legs in steady circles, one leg after the other.",
           "{S} stayed upright with the floating aid and tried out the circling leg movement of the eggbeater kick.",
@@ -408,6 +424,7 @@ Object.assign(LEVEL_DATA, {
           "Using the floating aid for support will help {S} focus on the leg movement."
         ] },
       { label: "Breaststroke arms drill (15 m)",
+        group: "Strokes and swimming",
         praise: [
           "{S} swam 15 m of the breaststroke arms drill, pulling both arms towards {their} chest at the same time with {their} elbows higher than {their} hands.",
           "{S} breathed in a regular pattern and blew out underwater, which kept the arms drill smooth over 15 m.",
@@ -433,6 +450,7 @@ Object.assign(LEVEL_DATA, {
           "Gliding briefly after each pull will help {S} save energy."
         ] },
       { label: "Whip kick on front (15 m)",
+        group: "Kicks",
         praise: [
           "{S} swam 15 m of whip kick on {their} front, bringing {their} heels up towards {their} bottom and finishing with {their} feet together and a short pause.",
           "{S} kept {their} feet flexed and kicked {their} ankles out and back in a stretched-out position.",
@@ -458,6 +476,7 @@ Object.assign(LEVEL_DATA, {
           "Keeping {their} knees from moving too far apart will help {S} kick with more power."
         ] },
       { label: "Front crawl (25 m)",
+        group: "Strokes and swimming",
         praise: [
           "{S} swam 25 m of front crawl with one arm after the other and a steady breathing pattern, putting {their} face back in the water with {their} arm.",
           "{S} put {their} kick, arms and side breathing together smoothly over the full 25 m.",
@@ -483,6 +502,7 @@ Object.assign(LEVEL_DATA, {
           "Looking down at the bottom will help {S} keep {their} head in line with {their} body."
         ] },
       { label: "Back crawl (25 m)",
+        group: "Strokes and swimming",
         praise: [
           "{S} swam 25 m of back crawl with {their} arms moving one after the other and a steady kick, keeping {their} hips near the top of the water.",
           "{S} kept {their} arms opposite each other and {their} head still, which made {their} back crawl smooth and relaxed over 25 m.",
@@ -508,6 +528,7 @@ Object.assign(LEVEL_DATA, {
           "Relaxing {their} shoulders will help {S} keep {their} arms moving smoothly."
         ] },
       { label: "Canadian Swim to Survive Standard: roll entry, tread 1 min., and swim 50 m",
+        group: "Fitness and sequences",
         praise: [
           "{S} finished the Swim to Survive Standard in order, with a roll into deep water, one minute of treading water, and a 50 m swim.",
           "{S} moved calmly through the roll, the minute of treading water and the 50 m swim, showing strong water safety skills.",
@@ -533,6 +554,7 @@ Object.assign(LEVEL_DATA, {
           "Choosing a comfortable pace for the 50 m will help {S} save energy."
         ] },
       { label: "Interval training: 2 x 25 m front or back crawl with 20 sec. rests",
+        group: "Fitness and sequences",
         praise: [
           "{S} finished both 25 m crawl swims, keeping {their} stroke steady and using the 20 second rest to catch {their} breath.",
           "{S} kept a steady pace with one arm after the other and a steady kick on both swims.",
@@ -558,6 +580,7 @@ Object.assign(LEVEL_DATA, {
           "Focusing on a smooth stroke will help {S} finish the second length strongly."
         ] },
       { label: "Sprint front crawl (25 m)",
+        group: "Strokes and swimming",
         praise: [
           "{S} sprinted 25 m of front crawl with strong effort, keeping {their} arms moving one after the other and {their} kick coming from the hips.",
           "{S} swam 25 m as fast as possible and kept {their} breathing steady to the side.",
@@ -583,6 +606,7 @@ Object.assign(LEVEL_DATA, {
           "Pushing off the wall strongly will help {S} start the sprint with more speed."
         ] },
       { label: "Water Smart message: Swim with a Buddy",
+        group: "Safety, rescue and first aid",
         praise: [
           "{S} joined in the Water Smart talk about swimming with a buddy and could explain how a buddy helps in an emergency.",
           "{S} shared thoughtful ideas about why swimming with a buddy matters and showed a clear understanding of this safety message.",
@@ -613,6 +637,7 @@ Object.assign(LEVEL_DATA, {
     desc: "Swimmers perform a shallow dive and tuck jump into deep water, tread water for 2 minutes, attempt a back somersault, and extend front crawl and back crawl to 50 m alongside breaststroke and head-up front crawl.",
     skills: [
       { label: "Shallow dive into deep water",
+        group: "Entries and exits",
         praise: [
           "{S} dove into deep water at a shallow angle with {their} arms stretched overhead and a flat, controlled entry.",
           "{S} entered the water smoothly with {their} head between {their} arms and came up to the surface calmly.",
@@ -638,6 +663,7 @@ Object.assign(LEVEL_DATA, {
           "Staying stretched out through the entry will help {S} glide before surfacing."
         ] },
       { label: "Tuck jump (cannonball) into deep water",
+        group: "Entries and exits",
         praise: [
           "{S} jumped into deep water in a tuck jump, pulling {their} knees in tight and coming back up to the surface calmly.",
           "{S} held a tight cannonball shape in the air and entered the deep water with confidence and control.",
@@ -663,6 +689,7 @@ Object.assign(LEVEL_DATA, {
           "Wrapping {their} arms around {their} knees will help {S} stay small."
         ] },
       { label: "Tread water (2 min.)",
+        group: "Treading water and movement",
         praise: [
           "{S} treaded water for two full minutes, staying upright with {their} mouth and nose above the water.",
           "{S} moved {their} hands in small circles and kept a steady kick going for the whole two minutes.",
@@ -688,6 +715,7 @@ Object.assign(LEVEL_DATA, {
           "Keeping {their} head still and looking forward will help {S} stay balanced."
         ] },
       { label: "Stationary eggbeater kick (30 sec.)",
+        group: "Kicks",
         praise: [
           "{S} held a stationary eggbeater kick for 30 seconds, moving {their} legs in steady circles to stay upright with {their} head above the water.",
           "{S} stayed upright and in one spot for the full 30 seconds, with relaxed shoulders and {their} knees apart.",
@@ -713,6 +741,7 @@ Object.assign(LEVEL_DATA, {
           "Circling {their} legs in opposite directions will help {S} stay balanced."
         ] },
       { label: "Back somersault in the water",
+        group: "Breathing and underwater",
         praise: [
           "{S} tried a back somersault in the water, tucking {their} knees to {their} chest and rolling backward with confidence.",
           "{S} rolled backward in a tight tuck and showed courage and control during the somersault.",
@@ -738,6 +767,7 @@ Object.assign(LEVEL_DATA, {
           "Keeping {their} movements slow and controlled will help {S} roll all the way around."
         ] },
       { label: "Front crawl (50 m)",
+        group: "Strokes and swimming",
         praise: [
           "{S} swam 50 m of front crawl, bringing each arm over the water and pulling it through the water in a steady pattern.",
           "{S} showed improved stamina and coordination over the full 50 m of front crawl.",
@@ -763,6 +793,7 @@ Object.assign(LEVEL_DATA, {
           "Choosing a comfortable pace will help {S} keep {their} stroke steady all the way."
         ] },
       { label: "Back crawl (50 m)",
+        group: "Strokes and swimming",
         praise: [
           "{S} swam 50 m of back crawl with {their} arms moving one after the other and a steady kick, keeping {their} hips near the top of the water.",
           "{S} kept {their} arms opposite each other and {their} head still, showing improved stamina over the full 50 m.",
@@ -788,6 +819,7 @@ Object.assign(LEVEL_DATA, {
           "Relaxing {their} shoulders will help {S} keep {their} arms moving smoothly."
         ] },
       { label: "Breaststroke (25 m)",
+        group: "Strokes and swimming",
         praise: [
           "{S} swam 25 m of breaststroke, pulling both arms towards {their} chest at the same time with {their} elbows higher than {their} hands, and kicking both legs together.",
           "{S} breathed in a regular pattern, blew out underwater, and stayed flat on the water, which made {their} breaststroke smooth.",
@@ -813,6 +845,7 @@ Object.assign(LEVEL_DATA, {
           "Keeping {their} elbows higher than {their} hands will help {S} pull more strongly."
         ] },
       { label: "Head-up front crawl (10 m)",
+        group: "Strokes and swimming",
         praise: [
           "{S} swam 10 m of head-up front crawl, looking forward with {their} head above the water while {their} arms moved one after the other and {their} legs kicked steadily.",
           "{S} kept {their} arms and legs moving smoothly with {their} head up, showing strong control over 10 m.",
@@ -838,6 +871,7 @@ Object.assign(LEVEL_DATA, {
           "Pulling with steady, strong arms will help {S} stay on top of the water."
         ] },
       { label: "Swim to Survive: roll entry, tread 90 sec., and swim 75 m",
+        group: "Fitness and sequences",
         praise: [
           "{S} finished the Swim to Survive sequence in order, with a roll into deep water, 90 seconds of treading water, and a 75 m swim.",
           "{S} moved calmly from the roll to a steady 90 seconds of treading and then 75 m of swimming, showing strong water safety skills.",
@@ -863,6 +897,7 @@ Object.assign(LEVEL_DATA, {
           "Choosing a comfortable pace for the 75 m will help {S} save energy."
         ] },
       { label: "Interval training: 4 x 25 m front or back crawl with 30 sec. rests",
+        group: "Fitness and sequences",
         praise: [
           "{S} finished all four 25 m crawl swims, keeping {their} stroke steady and using each 30 second rest to catch {their} breath.",
           "{S} kept a steady pace on all four swims, with {their} arms moving one after the other and a steady kick each time.",
@@ -888,6 +923,7 @@ Object.assign(LEVEL_DATA, {
           "Focusing on a smooth stroke will help {S} finish the last length strongly."
         ] },
       { label: "Sprint front crawl (25 m)",
+        group: "Strokes and swimming",
         praise: [
           "{S} sprinted 25 m of front crawl with fast arms and a strong kick.",
           "{S} kept {their} front crawl technique steady while swimming at speed.",
@@ -913,6 +949,7 @@ Object.assign(LEVEL_DATA, {
           "{S} can try front crawl sprints over shorter distances first, then build to 25 m."
         ] },
       { label: "Sprint back crawl (25 m)",
+        group: "Strokes and swimming",
         praise: [
           "{S} sprinted 25 m of back crawl with fast arms and a strong kick.",
           "{S} kept {their} back crawl technique steady while swimming at speed.",
@@ -938,6 +975,7 @@ Object.assign(LEVEL_DATA, {
           "{S} can try back crawl sprints over shorter distances first, then build to 25 m."
         ] },
       { label: "Water Smart message: Check the Ice",
+        group: "Safety, rescue and first aid",
         praise: [
           "{S} joined in the Water Smart talk about checking the ice and could explain why ice must be checked before anyone goes on it.",
           "{S} shared thoughtful ideas about staying safe on and near ice and showed a clear understanding of the Check the Ice message.",
@@ -968,6 +1006,7 @@ Object.assign(LEVEL_DATA, {
     desc: "Swimmers complete a stride entry and compact jump into deep water, hold legs-only surface support, swim underwater to recover objects, and extend front and back crawl to 100 m with breaststroke, eggbeater, and scissor kick.",
     skills: [
       { label: "Stride entry into deep water",
+        group: "Entries and exits",
         praise: [
           "{S} stepped into deep water with a stride entry, keeping {their} head up and {their} eyes on the target with one leg forward and one back.",
           "{S} stayed balanced on the way in and came up to the surface calmly with {their} head above the water.",
@@ -993,6 +1032,7 @@ Object.assign(LEVEL_DATA, {
           "Taking a calm breath at the edge will help {S} feel ready to step in."
         ] },
       { label: "Compact jump into deep water",
+        group: "Entries and exits",
         praise: [
           "{S} jumped into deep water holding {their} arms and legs close to {their} body, then came back up to the surface calmly.",
           "{S} kept a tight, compact shape in the air and entered the deep water with control.",
@@ -1018,6 +1058,7 @@ Object.assign(LEVEL_DATA, {
           "Looking ahead during the jump will help {S} stay balanced."
         ] },
       { label: "Legs-only surface support (45 sec.)",
+        group: "Treading water and movement",
         praise: [
           "{S} held {their} body at the surface for 45 seconds using only {their} legs, staying upright with {their} mouth and nose above the water.",
           "{S} kept a strong, steady kick going for 45 seconds with {their} arms out of the water.",
@@ -1043,6 +1084,7 @@ Object.assign(LEVEL_DATA, {
           "Using a wide, strong kick will help {S} keep {their} body high in the water."
         ] },
       { label: "Swim underwater (10 m) to recover an object",
+        group: "Breathing and underwater",
         praise: [
           "{S} swam 10 m underwater with {their} whole body below the surface and picked up an object, blowing out slowly along the way.",
           "{S} glided calmly under the water, reached the object after 10 m, and came back up with it in hand.",
@@ -1068,6 +1110,7 @@ Object.assign(LEVEL_DATA, {
           "Pushing off the wall firmly will help {S} start the swim with more speed."
         ] },
       { label: "Front crawl (100 m)",
+        group: "Strokes and swimming",
         praise: [
           "{S} swam 100 m of front crawl, bringing each arm over the water and pulling it through the water with a regular side-breathing pattern.",
           "{S} showed strong stamina and put {their} kick, arms and breathing together smoothly over the full 100 m.",
@@ -1093,6 +1136,7 @@ Object.assign(LEVEL_DATA, {
           "Choosing a comfortable pace will help {S} keep {their} stroke steady all the way."
         ] },
       { label: "Back crawl (100 m)",
+        group: "Strokes and swimming",
         praise: [
           "{S} swam 100 m of back crawl with {their} arms moving one after the other and a steady kick, keeping {their} hips near the top of the water.",
           "{S} kept {their} arms opposite each other and {their} head still, showing impressive stamina over the full 100 m.",
@@ -1118,6 +1162,7 @@ Object.assign(LEVEL_DATA, {
           "Relaxing {their} shoulders will help {S} keep {their} arms moving smoothly."
         ] },
       { label: "Breaststroke (50 m)",
+        group: "Strokes and swimming",
         praise: [
           "{S} swam 50 m of breaststroke, pulling both arms towards {their} chest at the same time with {their} elbows higher than {their} hands, and kicking both legs together.",
           "{S} breathed in a regular pattern, blew out underwater, and stayed flat on the water, which made {their} 50 m breaststroke smooth.",
@@ -1143,6 +1188,7 @@ Object.assign(LEVEL_DATA, {
           "Keeping {their} elbows higher than {their} hands will help {S} pull more strongly."
         ] },
       { label: "Eggbeater kick on back (15 m)",
+        group: "Kicks",
         praise: [
           "{S} travelled 15 m on {their} back using an eggbeater kick, moving {their} legs in steady circles with {their} knees apart.",
           "{S} stayed relaxed and breathed calmly while kicking steadily across the full 15 m on {their} back.",
@@ -1168,6 +1214,7 @@ Object.assign(LEVEL_DATA, {
           "Circling {their} legs in opposite directions will help {S} stay balanced."
         ] },
       { label: "Scissor kick (15 m)",
+        group: "Kicks",
         praise: [
           "{S} swam 15 m using a scissor kick, opening {their} legs and snapping them together in a smooth, steady motion.",
           "{S} stayed balanced on {their} side and kept a clear scissor kick going over the full 15 m.",
@@ -1193,6 +1240,7 @@ Object.assign(LEVEL_DATA, {
           "Snapping {their} legs together firmly will help {S} move faster."
         ] },
       { label: "Head-up swim (25 m)",
+        group: "Strokes and swimming",
         praise: [
           "{S} swam 25 m with {their} head up, looking forward with {their} head above the water while {their} arms and legs kept moving.",
           "{S} kept {their} stroke steady and {their} body as flat on the water as possible, showing strong control over the full 25 m.",
@@ -1218,6 +1266,7 @@ Object.assign(LEVEL_DATA, {
           "Pulling with steady, strong arms will help {S} stay on top of the water."
         ] },
       { label: "300 m workout using a mix of strokes",
+        group: "Fitness and sequences",
         praise: [
           "{S} swam a 300 m workout using a mix of strokes, keeping {their} technique steady and {their} breathing regular from start to finish.",
           "{S} showed strong stamina, moving between strokes with control over the full 300 m.",
@@ -1243,6 +1292,7 @@ Object.assign(LEVEL_DATA, {
           "Resting briefly at the wall and then carrying on will help {S} build up gradually."
         ] },
       { label: "Sprint breaststroke (25 m)",
+        group: "Strokes and swimming",
         praise: [
           "{S} sprinted 25 m of breaststroke with strong effort, pulling both arms together and kicking both legs at the same time.",
           "{S} swam 25 m as fast as possible and held a strong breaststroke, with {their} elbows higher than {their} hands and {their} feet finishing together.",
@@ -1268,6 +1318,7 @@ Object.assign(LEVEL_DATA, {
           "Pushing off the wall strongly will help {S} start the sprint with more speed."
         ] },
       { label: "Water Smart message: Check the Ice",
+        group: "Safety, rescue and first aid",
         praise: [
           "{S} joined in the Water Smart talk and explained clearly why ice must always be checked before anyone steps onto it.",
           "{S} showed a solid understanding of the Check the Ice message through thoughtful ideas about staying safe near frozen water.",

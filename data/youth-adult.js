@@ -3,6 +3,7 @@ Object.assign(LEVEL_DATA, {
     desc: "Adult and youth beginners build comfort and control in the water: safe entries and exits, treading water in a PFD, breath control underwater, and introductory glides and flutter kicks on front, back, and side.",
     skills: [
       { label: "Foot-first entry into shallow water with safe movement and control",
+        group: "Entries and exits",
         praise: [
           "You entered the shallow water feet first and moved away from the edge with confidence.",
           "Your feet-first entry into the shallow water looked relaxed and controlled, and you stayed safe around the pool edge.",
@@ -28,6 +29,7 @@ Object.assign(LEVEL_DATA, {
           "Practising a few slow entries at the start of each session will help the movement feel natural."
         ] },
       { label: "Jump into chest-deep water with controlled return to surface and safe return to side",
+        group: "Entries and exits",
         praise: [
           "You jumped into chest-deep water with confidence and came back up to the surface calmly.",
           "Your jump into chest-deep water was well controlled, and you moved safely back to the side.",
@@ -53,6 +55,7 @@ Object.assign(LEVEL_DATA, {
           "Keeping your arms slightly out to the sides will help you balance after landing."
         ] },
       { label: "Tread water (15-30 sec.) wearing a PFD",
+        group: "Treading water and movement",
         praise: [
           "You treaded water in your lifejacket, staying upright in the water with your mouth and nose above the surface the whole time.",
           "Your hands moved in small circles to help you stay up while you treaded water, and you stayed relaxed.",
@@ -78,6 +81,7 @@ Object.assign(LEVEL_DATA, {
           "Keeping your legs moving even when you feel tired will help you finish the time."
         ] },
       { label: "Holding breath underwater (5-10 sec.)",
+        group: "Breathing and underwater",
         praise: [
           "You held your breath underwater with a calm, relaxed face and body, then came back up to the surface calmly.",
           "Your breath control underwater was steady, and you stayed relaxed while you held your breath beneath the surface.",
@@ -103,6 +107,7 @@ Object.assign(LEVEL_DATA, {
           "Practising with only your face in the water first will help you feel at ease."
         ] },
       { label: "Submerge and exhale (5 times) with full face submerged and eyes open",
+        group: "Breathing and underwater",
         praise: [
           "You went under five times and blew out steadily, with your whole face in the water and your eyes open.",
           "Your whole face stayed under the water with your eyes open on every try, and your blowing out was slow and steady.",
@@ -128,6 +133,7 @@ Object.assign(LEVEL_DATA, {
           "Practising at the wall will help you stay relaxed while you repeat the skill."
         ] },
       { label: "Glide on front (3-5 m)",
+        group: "Floats, glides and rolls",
         praise: [
           "You glided on your front for 3-5 m with your face in the water.",
           "You kept your arms stretched ahead during your front glide.",
@@ -153,6 +159,7 @@ Object.assign(LEVEL_DATA, {
           "You can try a short front glide toward the wall first, then move further out."
         ] },
       { label: "Glide on back (3-5 m)",
+        group: "Floats, glides and rolls",
         praise: [
           "You glided on your back for 3-5 m with your ears in the water.",
           "You kept your tummy near the surface during your back glide.",
@@ -178,6 +185,7 @@ Object.assign(LEVEL_DATA, {
           "You can hold a floating aid on your chest for your first back glides, then try without it."
         ] },
       { label: "Glide on side (3-5 m)",
+        group: "Floats, glides and rolls",
         praise: [
           "You glided on your side for 3-5 m with a long, relaxed stretch through your bottom arm.",
           "You kept your bottom arm stretched ahead during your side glide.",
@@ -203,6 +211,7 @@ Object.assign(LEVEL_DATA, {
           "You can hold a kickboard in your front hand for your first side glides."
         ] },
       { label: "Flutter kick on front (3-5 m)",
+        group: "Kicks",
         praise: [
           "You flutter kicked on your front for 3-5 m with a steady rhythm.",
           "You kicked from your hips on your front with a slight bend in your knees.",
@@ -228,6 +237,7 @@ Object.assign(LEVEL_DATA, {
           "You can use a kickboard to practise your front kick before going without it."
         ] },
       { label: "Flutter kick on back (3-5 m)",
+        group: "Kicks",
         praise: [
           "You flutter kicked on your back for 3-5 m with a steady rhythm.",
           "You kicked from your hips on your back with your toes pointed.",
@@ -253,6 +263,7 @@ Object.assign(LEVEL_DATA, {
           "You can try short lengths of back kick before building up the distance."
         ] },
       { label: "Flutter kick on side (3-5 m)",
+        group: "Kicks",
         praise: [
           "You flutter kicked on your side for 3-5 m with a steady rhythm.",
           "You kicked from your hips while balanced on your side.",
@@ -278,6 +289,7 @@ Object.assign(LEVEL_DATA, {
           "You can start with a side glide, then add the kick."
         ] },
       { label: "Swim to Survive: completing skills in a continuous sequence within distance and time requirements",
+        group: "Fitness and sequences",
         praise: [
           "You moved smoothly from one Swim to Survive skill to the next without stopping.",
           "Your Swim to Survive skills came in the right order, and you stayed calm within the distance and time limits.",
@@ -303,6 +315,7 @@ Object.assign(LEVEL_DATA, {
           "Practising the order of the skills will help you move through them without hesitating."
         ] },
       { label: "Interval training: 2 x 9-12 m flutter kick with 10-15 sec. rests",
+        group: "Fitness and sequences",
         praise: [
           "You kicked both repeats with a strong, steady flutter kick and recovered well during the short rests.",
           "Your kick stayed steady over both repeats, and your breathing settled nicely during each rest.",
@@ -328,6 +341,7 @@ Object.assign(LEVEL_DATA, {
           "Counting your breaths during the rest will help you recover."
         ] },
       { label: "Water Smart messages: Swim with a Buddy, Wear a Lifejacket, Within Arms' Reach",
+        group: "Safety, rescue and first aid",
         praise: [
           "You took an active part in the Water Smart talks and shared what Swim with a Buddy, Wear a Lifejacket, and Within Arms' Reach mean.",
           "Your thoughtful answers about swimming with a buddy, wearing a lifejacket, and staying within arms' reach showed you understand these safety messages.",
@@ -358,6 +372,7 @@ Object.assign(LEVEL_DATA, {
     desc: "Swimmers move into deeper water with sideways entries wearing a PFD, tread water for 30 seconds, recover objects from chest-deep water, and introduce whip kick and front/back crawl over short distances.",
     skills: [
       { label: "Jump into deep water, return, and exit",
+        group: "Entries and exits",
         praise: [
           "You jumped into deep water with confidence, came back up calmly, and swam to the side to get out safely.",
           "Your deep water jump was controlled, and you came back up to the surface calmly before heading to the side.",
@@ -383,6 +398,7 @@ Object.assign(LEVEL_DATA, {
           "Practising with an instructor nearby will help you feel secure."
         ] },
       { label: "Sideways entry into deep water wearing a PFD",
+        group: "Entries and exits",
         praise: [
           "You entered deep water sideways in your lifejacket with control and came back up to the surface calmly.",
           "Your sideways entry into deep water was confident, and your lifejacket kept you up as you came back to the surface.",
@@ -408,6 +424,7 @@ Object.assign(LEVEL_DATA, {
           "Letting the lifejacket hold you up will help you relax in the deep water."
         ] },
       { label: "Tread water (30 sec.) wearing a PFD",
+        group: "Treading water and movement",
         praise: [
           "You treaded water for the full 30 seconds in your lifejacket, staying upright with your mouth and nose above the water.",
           "Your hands moved in small circles to hold you up, and your steady kick kept you in place while you treaded.",
@@ -433,6 +450,7 @@ Object.assign(LEVEL_DATA, {
           "Keeping your legs moving even when you feel tired will help you finish the time."
         ] },
       { label: "Submerge and exhale (10 times) with full face submerged",
+        group: "Breathing and underwater",
         praise: [
           "You went under and blew out ten times with your whole face in the water, keeping your breathing slow and steady.",
           "Your blowing out underwater was relaxed and even across all ten tries, with your face fully under each time.",
@@ -458,6 +476,7 @@ Object.assign(LEVEL_DATA, {
           "Practising at the wall will help you stay relaxed while you repeat the skill."
         ] },
       { label: "Recovering an object from the bottom in chest-deep water",
+        group: "Breathing and underwater",
         praise: [
           "You picked up an object from the bottom in chest-deep water with your eyes open, then came back up calmly.",
           "Your object pick-up was controlled, and you found the object underwater and brought it to the surface with confidence.",
@@ -483,6 +502,7 @@ Object.assign(LEVEL_DATA, {
           "Coming up slowly once you have the object will help you stay in control."
         ] },
       { label: "Whip kick in a vertical position (15-30 sec.) with aid",
+        group: "Kicks",
         praise: [
           "You did whip kick while upright in the water, with your feet flexed and your ankles kicking out and back in a stretched-out position.",
           "Your whip kick was steady and controlled with your feet flexed, and the floating aid helped you stay upright.",
@@ -508,6 +528,7 @@ Object.assign(LEVEL_DATA, {
           "Practising the leg movement while sitting at the pool edge will help you feel the pattern."
         ] },
       { label: "Front crawl (10-15 m)",
+        group: "Strokes and swimming",
         praise: [
           "You swam 10-15 m of front crawl with a steady, clear stroke.",
           "You breathed to the side in front crawl and kept your rhythm for 10-15 m.",
@@ -533,6 +554,7 @@ Object.assign(LEVEL_DATA, {
           "You can add a little distance to your front crawl each session until 10-15 m feels steady."
         ] },
       { label: "Back crawl (10-15 m)",
+        group: "Strokes and swimming",
         praise: [
           "You swam 10-15 m of back crawl with your arms taking turns smoothly.",
           "You kept your ears in the water and your hips high in back crawl for 10-15 m.",
@@ -558,6 +580,7 @@ Object.assign(LEVEL_DATA, {
           "You can add a little distance to your back crawl each session until 10-15 m feels steady."
         ] },
       { label: "Interval training: 4 x 9-12 m flutter kick with 10-15 sec. rests",
+        group: "Fitness and sequences",
         praise: [
           "You finished all four flutter kick repeats with a strong, steady kick and recovered well during each short rest.",
           "Your kick stayed steady and came from your hips across all four repeats.",
@@ -583,6 +606,7 @@ Object.assign(LEVEL_DATA, {
           "Counting your breaths during the rest will help you recover."
         ] },
       { label: "Active participation in Water Smart messages",
+        group: "Safety, rescue and first aid",
         praise: [
           "You took an active part in the Water Smart talks and shared thoughtful ideas about staying safe in and around the water.",
           "Your answers in the Water Smart messages showed you understand how to make safe choices at the pool and beyond.",
@@ -613,6 +637,7 @@ Object.assign(LEVEL_DATA, {
     desc: "Swimmers complete forward roll entries and tuck jumps into deep water, tread water up to 60 seconds, perform an underwater handstand, and extend front crawl and back crawl to 25 m.",
     skills: [
       { label: "Forward roll entry into deep water wearing a PFD",
+        group: "Entries and exits",
         praise: [
           "You did a forward roll into deep water in your lifejacket with control and came back up to the surface calmly.",
           "Your forward roll entry was smooth and confident, and your lifejacket held you up as you came back to the surface.",
@@ -638,6 +663,7 @@ Object.assign(LEVEL_DATA, {
           "Letting your lifejacket lift you will help you come up in control."
         ] },
       { label: "Tuck jump (cannonball) into deep water",
+        group: "Entries and exits",
         praise: [
           "You did a tuck jump into deep water with confidence, bringing your knees up as you entered and coming back up to the surface calmly.",
           "Your cannonball entry was well timed and controlled, and you came back up to the surface calmly.",
@@ -663,6 +689,7 @@ Object.assign(LEVEL_DATA, {
           "Looking ahead during the jump will help you stay balanced."
         ] },
       { label: "Tread water (30-60 sec.)",
+        group: "Treading water and movement",
         praise: [
           "You treaded water for the full time, staying upright with your mouth and nose above the water throughout.",
           "Your hands moved in small circles and your steady kick kept you balanced and relaxed while treading.",
@@ -688,6 +715,7 @@ Object.assign(LEVEL_DATA, {
           "Practising near the wall will help you feel secure while you work on your rhythm."
         ] },
       { label: "Handstand in shallow water (hands on bottom, feet off bottom, head submerged)",
+        group: "Breathing and underwater",
         praise: [
           "You did a handstand in shallow water with your hands on the bottom, your feet off the bottom, and your head under the water.",
           "Your handstand showed solid control, with your hands planted on the bottom and your feet lifted clear while your head stayed under the water.",
@@ -713,6 +741,7 @@ Object.assign(LEVEL_DATA, {
           "Keeping your body straight will help you hold the position longer."
         ] },
       { label: "Swim to Survive: roll entry into deep water, tread 30 sec., and swim 25 m",
+        group: "Fitness and sequences",
         praise: [
           "You moved through the roll entry, 30 seconds of treading, and the 25 m swim in the right order without stopping.",
           "Your roll entry flowed straight into treading water and then into your swim, and you stayed calm through the sequence.",
@@ -738,6 +767,7 @@ Object.assign(LEVEL_DATA, {
           "Practising the order of the skills will help you move through them without hesitating."
         ] },
       { label: "Front crawl (15-25 m)",
+        group: "Strokes and swimming",
         praise: [
           "You swam front crawl with a steady kick from your hips and arms that moved one after the other.",
           "Your breathing was controlled, with your head turned to the side when your arm came up and your face back in the water with your arm.",
@@ -763,6 +793,7 @@ Object.assign(LEVEL_DATA, {
           "Staying relaxed will help you keep a steady rhythm for the full distance."
         ] },
       { label: "Back crawl (15-25 m)",
+        group: "Strokes and swimming",
         praise: [
           "You swam back crawl with your arms moving one after the other, keeping a steady pace over the whole distance.",
           "Your kick stayed strong with a slight bend in your knees and pointed toes, and your hips stayed up near the top of the water.",
@@ -788,6 +819,7 @@ Object.assign(LEVEL_DATA, {
           "Practising the arm movement slowly will help you find a steady rhythm."
         ] },
       { label: "Active participation in Water Smart messages",
+        group: "Safety, rescue and first aid",
         praise: [
           "You joined in the Water Smart talks with enthusiasm and shared practical ideas for staying safe near pools, lakes, and rivers.",
           "Your answers in the Water Smart messages showed you understand how to make safe choices at the pool and in open water.",
@@ -818,6 +850,7 @@ Object.assign(LEVEL_DATA, {
     desc: "Swimmers add standing dives and a front somersault, tread water up to 2 minutes, complete the Canadian Swim to Survive Standard, and extend front and back crawl to 100 m with whip kick on back.",
     skills: [
       { label: "Standing dive into deep water",
+        group: "Entries and exits",
         praise: [
           "You did a standing dive into deep water with confidence, going in head first and coming back up to the surface calmly.",
           "Your standing dive showed a stretched-out, straight body as you entered, and your return to the surface was calm and controlled.",
@@ -843,6 +876,7 @@ Object.assign(LEVEL_DATA, {
           "Pushing off gently with your legs will help you slide in rather than drop."
         ] },
       { label: "Forward roll entry into deep water with controlled return to surface",
+        group: "Entries and exits",
         praise: [
           "You did a forward roll into deep water with confidence and came back up to the surface calmly.",
           "Your forward roll entry was smooth and well controlled, and you came back to the surface calmly.",
@@ -868,6 +902,7 @@ Object.assign(LEVEL_DATA, {
           "Staying tucked through the roll will help you rotate smoothly."
         ] },
       { label: "Tread water (1-2 min.)",
+        group: "Treading water and movement",
         praise: [
           "You treaded water for a long time, staying upright with your mouth and nose above the water throughout.",
           "Your hands moved in small circles and your steady kick kept you balanced and relaxed for the whole time.",
@@ -893,6 +928,7 @@ Object.assign(LEVEL_DATA, {
           "Practising near the wall will help you feel secure while you work on your rhythm."
         ] },
       { label: "Front somersault in the water",
+        group: "Breathing and underwater",
         praise: [
           "You did a front somersault in the water with a tucked, controlled roll and a calm return to the surface.",
           "Your front somersault showed solid control, and you stayed relaxed underwater as you rolled forward.",
@@ -918,6 +954,7 @@ Object.assign(LEVEL_DATA, {
           "Keeping your body small and round will help you roll all the way around."
         ] },
       { label: "Whip kick on back (10-15 m)",
+        group: "Kicks",
         praise: [
           "You did whip kick on your back with your feet flexed, kicking your ankles out and back in a stretched-out position.",
           "Your whip kick on your back was steady and controlled, and you moved smoothly along without flutter kicking in between.",
@@ -943,6 +980,7 @@ Object.assign(LEVEL_DATA, {
           "Pushing your tummy up toward the surface will help you travel further with each kick."
         ] },
       { label: "Canadian Swim to Survive Standard: roll entry into deep water, tread 1 min., and swim 50 m",
+        group: "Fitness and sequences",
         praise: [
           "You moved through the roll entry, one minute of treading, and the 50 m swim of the Canadian Swim to Survive Standard in the right order.",
           "Your roll entry led straight into treading water and then into your swim, showing control and calm from start to finish.",
@@ -968,6 +1006,7 @@ Object.assign(LEVEL_DATA, {
           "Practising the order of the skills will help you move through them without hesitating."
         ] },
       { label: "Front crawl (50-100 m)",
+        group: "Strokes and swimming",
         praise: [
           "You swam 50-100 m of front crawl with a steady, clear stroke.",
           "You breathed to the side in front crawl and kept your rhythm for 50-100 m.",
@@ -993,6 +1032,7 @@ Object.assign(LEVEL_DATA, {
           "You can add a little distance to your front crawl each session until 50-100 m feels steady."
         ] },
       { label: "Back crawl (50-100 m)",
+        group: "Strokes and swimming",
         praise: [
           "You swam 50-100 m of back crawl with your arms taking turns smoothly.",
           "You kept your ears in the water and your hips high in back crawl for 50-100 m.",
@@ -1018,6 +1058,7 @@ Object.assign(LEVEL_DATA, {
           "You can add a little distance to your back crawl each session until 50-100 m feels steady."
         ] },
       { label: "Active participation in Water Smart messages",
+        group: "Safety, rescue and first aid",
         praise: [
           "You took an active role in the Water Smart talks and offered thoughtful ideas about safe choices in, on, and around the water.",
           "Your comments in the Water Smart messages showed you understand how to stay safe in pools, lakes, and rivers.",
@@ -1048,6 +1089,7 @@ Object.assign(LEVEL_DATA, {
     desc: "The most advanced Youth & Adult level. Swimmers refine front and back crawl over 50-100 m with proper body roll, complete structured interval training and sprint sets, and finish a 300 m mixed-stroke workout.",
     skills: [
       { label: "Front crawl (50-100 m), with body roll and a pull slightly wider than the body",
+        group: "Strokes and swimming",
         praise: [
           "You swam 50-100 m of front crawl with a smooth body roll.",
           "You kept your front crawl pull slightly wider than your body and held your rhythm.",
@@ -1073,6 +1115,7 @@ Object.assign(LEVEL_DATA, {
           "You can count strokes per length in front crawl to check that your roll is helping you glide."
         ] },
       { label: "Back crawl (50-100 m), with body roll and a pull slightly wider than the body",
+        group: "Strokes and swimming",
         praise: [
           "You swam 50-100 m of back crawl with a smooth body roll.",
           "You kept your back crawl pull slightly wider than your body and held your rhythm.",
@@ -1098,6 +1141,7 @@ Object.assign(LEVEL_DATA, {
           "You can keep your hips high in back crawl by kicking steadily through each roll."
         ] },
       { label: "Interval training: 4 x 50 m front or back crawl with 30 sec. rests",
+        group: "Fitness and sequences",
         praise: [
           "You finished all four 50 m repeats with a steady, even stroke and recovered well during each 30 second rest.",
           "Your pace stayed controlled across the whole interval set, and your stroke stayed smooth from the first repeat to the last.",
@@ -1123,6 +1167,7 @@ Object.assign(LEVEL_DATA, {
           "Focusing on a smooth stroke will help you hold your technique when you feel tired."
         ] },
       { label: "Sprint front crawl (25-50 m)",
+        group: "Strokes and swimming",
         praise: [
           "You sprinted front crawl with quick arms and a strong kick.",
           "You held your front crawl technique while swimming at full effort.",
@@ -1148,6 +1193,7 @@ Object.assign(LEVEL_DATA, {
           "You can aim to keep your front crawl stroke long even as you speed up."
         ] },
       { label: "Sprint back crawl (25-50 m)",
+        group: "Strokes and swimming",
         praise: [
           "You sprinted back crawl with quick arms and a strong kick.",
           "You held your back crawl technique while swimming at full effort.",
@@ -1173,6 +1219,7 @@ Object.assign(LEVEL_DATA, {
           "You can aim to keep your back crawl stroke full even as you speed up."
         ] },
       { label: "Sprint breaststroke (25-50 m)",
+        group: "Strokes and swimming",
         praise: [
           "You sprinted breaststroke with a powerful kick and a quick pull.",
           "You held your breaststroke timing while swimming at full effort.",
@@ -1198,6 +1245,7 @@ Object.assign(LEVEL_DATA, {
           "You can aim to finish every breaststroke kick fully even as you speed up."
         ] },
       { label: "Workout: 300 m combining a warm-up, front crawl and back crawl sets, and a cool-down",
+        group: "Fitness and sequences",
         praise: [
           "You finished the 300 m workout with a relaxed warm-up, steady front crawl and back crawl sets, and a calm cool-down.",
           "Your workout showed steady pacing and stamina, and your technique stayed smooth from the warm-up to the cool-down.",
@@ -1223,6 +1271,7 @@ Object.assign(LEVEL_DATA, {
           "Focusing on a smooth stroke will help you hold your technique when you feel tired."
         ] },
       { label: "Water Smart messages: Swim with a Buddy, Wear a Lifejacket, Check the Ice, Swim to Survive, Within Arms' Reach",
+        group: "Safety, rescue and first aid",
         praise: [
           "You took an active part in the Water Smart talks and explained each of the five safety messages with understanding.",
           "Your thoughtful answers about each Water Smart message showed you understand how to stay safe around pools, lakes, and ice.",
