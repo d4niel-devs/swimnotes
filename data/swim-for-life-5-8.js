@@ -13,17 +13,6 @@ Object.assign(LEVEL_DATA, {
           "keep {their} head tucked between {their} arms and aim {their} hands into the water first",
           "start on one knee and lean forward until {he} tip{s} in, rather than pushing up"
         ] },
-      { label: "Forward roll entry into deep water",
-        group: "Entries and exits",
-        term: "the forward roll entry",
-        did: [
-          "rolling forward into deep water and coming back up with control",
-          "staying tucked through the roll and surfacing calmly"
-        ],
-        tip: [
-          "tuck {their} chin to {their} chest and keep {their} knees close while rolling in",
-          "start in a low crouch at the edge and roll forward smoothly"
-        ] },
       { label: "Tread water (1 min.)",
         group: "Treading water and movement",
         term: "treading water",
@@ -57,22 +46,22 @@ Object.assign(LEVEL_DATA, {
           "bring {their} heels toward {their} bottom, kick around and finish with feet together",
           "pause briefly with {their} legs together after each kick and glide"
         ] },
-      { label: "Flutter kick on back (5 m), then reverse direction",
+      { label: "Flutter kick on back (5 m); reverse direction and flutter kick on front (5 m)",
         group: "Kicks",
         term: "the back flutter kick and change of direction",
         did: [
-          "covering 5 metres on {their} back before turning around with control",
+          "kicking 5 metres on {their} back, then turning around and kicking 5 metres on {their} front",
           "keeping {their} legs moving all the way through the turn"
         ],
         tip: [
           "keep kicking while {he} turn{s} so {he} do{es} not stop",
           "keep {their} hips up and kick from the hips both before and after the turn"
         ] },
-      { label: "Flutter kick on front (5 m), then reverse direction",
+      { label: "Flutter kick on front (5 m); reverse direction and flutter kick on back (5 m)",
         group: "Kicks",
         term: "the front flutter kick and change of direction",
         did: [
-          "covering 5 metres on {their} front before turning around with control",
+          "kicking 5 metres on {their} front, then turning around and kicking 5 metres on {their} back",
           "keeping {their} legs moving all the way through the turn"
         ],
         tip: [
@@ -161,7 +150,7 @@ Object.assign(LEVEL_DATA, {
           "keep a steady kick going and move {their} hands in small circles to stay up",
           "stay upright and breathe slowly to save energy while building up to 90 seconds"
         ] },
-      { label: "Swim underwater (5 m), body fully submerged",
+      { label: "Swim underwater (5 m)",
         group: "Breathing and underwater",
         term: "swimming underwater",
         did: [

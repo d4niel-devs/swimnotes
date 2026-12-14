@@ -265,7 +265,7 @@ Object.assign(LEVEL_DATA, {
   "Preschool C": {
     desc: "Swimmers jump into deep water wearing a PFD, tread water, open their eyes underwater to recover objects, and complete short floats, glides, and flutter kicks independently.",
     skills: [
-      { label: "Jump into deep water wearing a PFD, with controlled return to surface and side",
+      { label: "Jump into deep water wearing a PFD, return and exit",
         group: "Entries and exits",
         term: "jumping into deep water in a lifejacket",
         did: [
@@ -287,18 +287,18 @@ Object.assign(LEVEL_DATA, {
           "do up the lifejacket on land, then enter sideways with {their} body under control",
           "take a calm breath at the edge before going in sideways"
         ] },
-      { label: "Tread water (10 sec.) wearing a PFD with scull support",
+      { label: "Tread water (10 sec.) wearing a PFD",
         group: "Treading water and movement",
         term: "treading water in a lifejacket",
         did: [
-          "using small hand circles (sculling) to stay up for 10 seconds",
+          "moving {their} arms and legs to stay upright for 10 seconds",
           "keeping {their} mouth and nose above the surface for 10 seconds"
         ],
         tip: [
-          "keep {their} hands moving in small circles the whole time to help {him} stay up",
-          "stay upright in the lifejacket and keep sculling with {their} hands for all 10 seconds"
+          "keep {their} arms and legs moving the whole time to help {him} stay up",
+          "stay upright in the lifejacket and keep moving {their} arms and legs for all 10 seconds"
         ] },
-      { label: "Open eyes underwater with full face submerged",
+      { label: "Open eyes underwater",
         group: "Breathing and underwater",
         term: "opening {their} eyes underwater",
         did: [
@@ -331,22 +331,22 @@ Object.assign(LEVEL_DATA, {
           "float on {their} front or back in the lifejacket, then start kicking without standing up",
           "practise the float and the 3 metre kick separately, then join them"
         ] },
-      { label: "Float on front (5 sec.), starting and finishing independently",
+      { label: "Float on front (5 sec.)",
         group: "Floats, glides and rolls",
         term: "the front float",
         did: [
-          "getting into position, holding still for 5 seconds and standing up without help",
+          "getting into position and staying still for 5 seconds",
           "lying flat with {their} face in for 5 seconds with no support"
         ],
         tip: [
           "take a big breath, put {their} face in and stay relaxed for 5 seconds",
           "practise standing up from the float by pulling {their} knees under {him}"
         ] },
-      { label: "Float on back (5 sec.), starting and finishing independently",
+      { label: "Float on back (5 sec.)",
         group: "Floats, glides and rolls",
         term: "the back float",
         did: [
-          "getting into position, holding still for 5 seconds and standing up without help",
+          "getting into position and staying still for 5 seconds",
           "resting {their} ears in the water for 5 seconds with no support"
         ],
         tip: [

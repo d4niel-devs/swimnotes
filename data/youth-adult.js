@@ -13,7 +13,7 @@ Object.assign(LEVEL_DATA, {
           "go in feet first and keep a hand on the side while getting in and out",
           "slow down at the edge so each step in and out is controlled"
         ] },
-      { label: "Jump into chest-deep water with controlled return to surface and safe return to side",
+      { label: "Jump into chest-deep water",
         group: "Entries and exits",
         term: "jumping into chest-deep water",
         did: [
@@ -24,15 +24,15 @@ Object.assign(LEVEL_DATA, {
           "take a breath before jumping and stay calm while coming back up",
           "head straight for the side as soon as {he} surface{s}"
         ] },
-      { label: "Tread water (15-30 sec.) wearing a PFD",
+      { label: "Tread water (15-30 sec.) wearing a PFD, with sculling arm action",
         group: "Treading water and movement",
         term: "treading water in a lifejacket",
         did: [
           "staying upright with {their} mouth and nose above the water for 15-30 seconds",
-          "moving {their} hands and legs steadily to stay up for 15-30 seconds"
+          "using a sculling arm action to stay up for 15-30 seconds"
         ],
         tip: [
-          "keep {their} legs kicking and move {their} hands in small circles for the whole 15-30 seconds",
+          "keep sculling with {their} arms, sweeping out and in, for the whole 15-30 seconds",
           "stay upright, like standing in the water, and keep {their} chin above the surface"
         ] },
       { label: "Holding breath underwater (5-10 sec.)",
@@ -46,7 +46,7 @@ Object.assign(LEVEL_DATA, {
           "take a full breath before going under and count slowly to 5-10",
           "stay relaxed underwater and build up one second at a time to 5-10 seconds"
         ] },
-      { label: "Submerge and exhale (5 times)",
+      { label: "Exhale under water through mouth and nose (5 times)",
         group: "Breathing and underwater",
         term: "going underwater and blowing bubbles",
         did: [
@@ -145,34 +145,34 @@ Object.assign(LEVEL_DATA, {
           "rest {their} head on {their} bottom arm, stretched out in front, with {their} top arm by {their} side",
           "push off firmly from the wall and stay on {their} side until the glide ends"
         ] },
-      { label: "Flutter kick on front (10-15 m)",
+      { label: "Flutter kick on front (5 m)",
         group: "Kicks",
         term: "the front flutter kick",
         did: [
-          "keeping {their} legs moving steadily for 10-15 metres",
-          "staying flat on the water for the full 10-15 metres"
+          "keeping {their} legs moving steadily for 5 metres",
+          "staying flat on the water for the full 5 metres"
         ],
         tip: [
           "kick from the hips with only a slight bend in the knees",
           "keep {their} face in the water and make small, quick kicks near the surface"
         ] },
-      { label: "Flutter kick on back (10-15 m)",
+      { label: "Flutter kick on back (5 m)",
         group: "Kicks",
         term: "the back flutter kick",
         did: [
-          "keeping {their} legs moving steadily for 10-15 metres",
-          "keeping {their} ears in the water for the full 10-15 metres"
+          "keeping {their} legs moving steadily for 5 metres",
+          "keeping {their} ears in the water for the full 5 metres"
         ],
         tip: [
           "push {their} hips up and kick from the hips with {their} toes pointed",
           "keep {their} knees just under the water and make small, quick kicks"
         ] },
-      { label: "Flutter kick on side (10-15 m)",
+      { label: "Flutter kick on side (5 m)",
         group: "Kicks",
         term: "the side flutter kick",
         did: [
-          "travelling 10-15 metres with {their} bottom arm stretched ahead",
-          "staying balanced on {their} side for the full 10-15 metres"
+          "travelling 5 metres with {their} bottom arm stretched ahead",
+          "staying balanced on {their} side for the full 5 metres"
         ],
         tip: [
           "rest {their} ear on {their} bottom arm and keep {their} body in a straight line",
@@ -203,7 +203,7 @@ Object.assign(LEVEL_DATA, {
     ]
   },
   "Youth & Adult 2": {
-    desc: "Swimmers move into deeper water with sideways entries wearing a PFD, tread water for 30 seconds, recover objects from chest-deep water, and practise flutter kicks, vertical whip kick, and front or back crawl.",
+    desc: "Swimmers move into deeper water with side roll entries wearing a PFD, tread water for 30 seconds, recover objects from chest-deep water, and practise flutter kicks, vertical whip kick, and front or back crawl.",
     skills: [
       { label: "Jump into deep water, return, and exit",
         group: "Entries and exits",
@@ -216,29 +216,29 @@ Object.assign(LEVEL_DATA, {
           "turn to the wall as soon as {he} surface{s} and kick steadily back",
           "use both hands on the edge and bring one knee up at a time to climb out"
         ] },
-      { label: "Sideways entry into deep water wearing a PFD",
+      { label: "Side roll entry wearing a PFD",
         group: "Entries and exits",
-        term: "the sideways entry in a lifejacket",
+        term: "the side roll entry in a lifejacket",
         did: [
-          "going in side-on with control",
-          "coming back to the surface calmly after going in side-on"
+          "rolling in from the side of the pool with control",
+          "coming back to the surface calmly after rolling in"
         ],
         tip: [
-          "check the lifejacket on land, then lean sideways into the water with control",
+          "check the lifejacket on land, then sit on the edge and roll sideways into the water with control",
           "stay relaxed after the entry and let the lifejacket bring {him} back up"
         ] },
-      { label: "Tread water (30 sec.) wearing a PFD",
+      { label: "Tread water (30 sec.) wearing a PFD, with sculling arm action",
         group: "Treading water and movement",
         term: "treading water in a lifejacket",
         did: [
           "staying upright with {their} mouth and nose above the water for 30 seconds",
-          "moving {their} hands and legs steadily to stay up for 30 seconds"
+          "using a sculling arm action to stay up for 30 seconds"
         ],
         tip: [
-          "keep {their} legs kicking and move {their} hands in small circles for the whole 30 seconds",
+          "keep sculling with {their} arms, sweeping out and in, for the whole 30 seconds",
           "stay upright, like standing in the water, and keep {their} chin above the surface"
         ] },
-      { label: "Submerge and exhale (10 times) with full face submerged",
+      { label: "Exhale under water through mouth and nose (10 times)",
         group: "Breathing and underwater",
         term: "going underwater and blowing bubbles",
         did: [
@@ -260,56 +260,56 @@ Object.assign(LEVEL_DATA, {
           "take a breath, bend {their} knees to get {their} whole body under and reach with {their} hand",
           "keep {their} eyes open underwater to find the object before reaching for it"
         ] },
-      { label: "Swim to Survive: jump into deep water, tread 30 sec., and swim/kick on back 10 m",
+      { label: "Swim to Survive: wearing a PFD, jump into deep water, tread 30 sec., and kick on back 10 m",
         group: "Fitness and sequences",
-        term: "the Swim to Survive skills",
+        term: "the Swim to Survive skills in a lifejacket",
         did: [
-          "jumping into deep water, treading for 30 seconds and covering 10 metres on {their} back",
-          "completing the jump, tread and 10 metres on {their} back without stopping"
+          "jumping into deep water, treading for 30 seconds and kicking 10 metres on {their} back",
+          "completing the jump, tread and 10 metre back kick without stopping"
         ],
         tip: [
           "move straight from treading water onto {their} back without stopping",
           "tread with slow, steady movements to save energy for the 10 metres"
         ] },
-      { label: "Flutter kick on front (10-15 m)",
+      { label: "Flutter kick on front (5-10 m)",
         group: "Kicks",
         term: "the front flutter kick",
         did: [
-          "keeping {their} legs moving steadily for 10-15 metres",
-          "staying flat on the water for the full 10-15 metres"
+          "keeping {their} legs moving steadily for 5-10 metres",
+          "staying flat on the water for the full 5-10 metres"
         ],
         tip: [
           "kick from the hips with only a slight bend in the knees",
           "keep {their} face in the water and make small, quick kicks near the surface"
         ] },
-      { label: "Flutter kick on back (10-15 m)",
+      { label: "Flutter kick on back (5-10 m)",
         group: "Kicks",
         term: "the back flutter kick",
         did: [
-          "keeping {their} legs moving steadily for 10-15 metres",
-          "keeping {their} ears in the water for the full 10-15 metres"
+          "keeping {their} legs moving steadily for 5-10 metres",
+          "keeping {their} ears in the water for the full 5-10 metres"
         ],
         tip: [
           "push {their} hips up and kick from the hips with {their} toes pointed",
           "keep {their} knees just under the water and make small, quick kicks"
         ] },
-      { label: "Flutter kick on side (10-15 m)",
+      { label: "Flutter kick on side (5-10 m)",
         group: "Kicks",
         term: "the side flutter kick",
         did: [
-          "travelling 10-15 metres with {their} bottom arm stretched ahead",
-          "staying balanced on {their} side for the full 10-15 metres"
+          "travelling 5-10 metres with {their} bottom arm stretched ahead",
+          "staying balanced on {their} side for the full 5-10 metres"
         ],
         tip: [
           "rest {their} ear on {their} bottom arm and keep {their} body in a straight line",
           "kick from the hips and keep {their} top arm resting along {their} side"
         ] },
-      { label: "Whip kick in a vertical position (15-30 sec.) with aid",
+      { label: "Whip kick in a vertical position (15-30 sec.)",
         group: "Kicks",
         term: "the whip kick in an upright position",
         did: [
           "staying upright for 15-30 seconds with both legs moving together",
-          "using a floating aid and keeping a steady rhythm for 15-30 seconds"
+          "keeping a steady rhythm without sinking for 15-30 seconds"
         ],
         tip: [
           "bring {their} heels up toward {their} bottom with knees apart and feet wider than knees",
@@ -362,7 +362,7 @@ Object.assign(LEVEL_DATA, {
     ]
   },
   "Youth & Adult 3": {
-    desc: "Swimmers complete forward roll entries and tuck jumps into deep water, tread water up to 60 seconds, do a handstand, swim underwater, practise flutter kick with direction changes, and extend front crawl and back crawl to 25 m.",
+    desc: "Swimmers complete forward roll entries and tuck jumps into deep water, tread water up to 60 seconds, do a handstand, swim underwater, practise flutter kick with pendulum rolls, and extend front crawl and back crawl to 25 m.",
     skills: [
       { label: "Forward roll entry into deep water wearing a PFD",
         group: "Entries and exits",
@@ -397,7 +397,7 @@ Object.assign(LEVEL_DATA, {
           "keep a steady kick going and move {their} hands in small circles to stay up",
           "stay upright and breathe slowly to save energy while building up to 30-60 seconds"
         ] },
-      { label: "Handstand in shallow water (hands on bottom, feet off bottom, head submerged)",
+      { label: "Handstand in shallow water",
         group: "Breathing and underwater",
         term: "the underwater handstand",
         did: [
@@ -430,27 +430,27 @@ Object.assign(LEVEL_DATA, {
           "stay relaxed while treading for 30 seconds so {he} {has} energy for the swim",
           "pace the swim so {he} can finish all 25 metres without stopping"
         ] },
-      { label: "Flutter kick on back (5 m), then reverse direction",
+      { label: "Flutter kick on back (5 m), pendulum roll to flutter kick on front (5 m)",
         group: "Kicks",
-        term: "the back flutter kick and change of direction",
+        term: "the back flutter kick with a pendulum roll",
         did: [
-          "covering 5 metres on {their} back before turning around with control",
-          "keeping {their} legs moving all the way through the turn"
+          "kicking 5 metres, rolling over smoothly onto {their} front and kicking 5 metres more",
+          "keeping {their} legs moving all the way through the roll"
         ],
         tip: [
-          "keep kicking while {he} turn{s} so {he} do{es} not stop",
-          "keep {their} hips up and kick from the hips both before and after the turn"
+          "keep kicking while {he} roll{s} over so {he} do{es} not stop",
+          "turn {their} head and shoulders first so {their} body follows in one smooth roll"
         ] },
-      { label: "Flutter kick on front (5 m), then reverse direction",
+      { label: "Flutter kick on front (5 m), pendulum roll to flutter kick on back (5 m)",
         group: "Kicks",
-        term: "the front flutter kick and change of direction",
+        term: "the front flutter kick with a pendulum roll",
         did: [
-          "covering 5 metres on {their} front before turning around with control",
-          "keeping {their} legs moving all the way through the turn"
+          "kicking 5 metres, rolling over smoothly onto {their} back and kicking 5 metres more",
+          "keeping {their} legs moving all the way through the roll"
         ],
         tip: [
-          "keep kicking while {he} turn{s} so {he} do{es} not stop",
-          "kick from the hips with slightly bent knees both before and after the turn"
+          "keep kicking while {he} roll{s} over so {he} do{es} not stop",
+          "turn {their} head and shoulders first so {their} body follows in one smooth roll"
         ] },
       { label: "Front crawl (15-25 m)",
         group: "Strokes and swimming",
@@ -523,9 +523,9 @@ Object.assign(LEVEL_DATA, {
           "keep {their} arms straight past {their} ears with {their} head tucked between them",
           "practise from one knee, then a crouch, before diving from standing"
         ] },
-      { label: "Forward roll entry into deep water",
+      { label: "Forward roll entry into deep water without a PFD",
         group: "Entries and exits",
-        term: "the forward roll entry",
+        term: "the forward roll entry without a lifejacket",
         did: [
           "rolling forward into deep water and coming back up with control",
           "staying tucked through the roll and surfacing calmly"
@@ -633,6 +633,17 @@ Object.assign(LEVEL_DATA, {
           "keep {their} head still with {their} hips up near the surface",
           "reach each arm straight back past {their} shoulder and keep {their} kick going"
         ] },
+      { label: "Interval training: 4 x 25 m flutter kick with 15-20 sec. rests",
+        group: "Fitness and sequences",
+        term: "the flutter kick interval set",
+        did: [
+          "finishing all 4 rounds of 25 metres with 15-20 second rests",
+          "staying just as steady on the last round as the first"
+        ],
+        tip: [
+          "start at a pace {he} can keep for all 4 rounds",
+          "use each 15-20 second rest to catch {their} breath, then kick steadily from the hips"
+        ] },
       { label: "Interval training: 4 x 25 m front or back crawl with 15-20 sec. rests",
         group: "Fitness and sequences",
         term: "the crawl interval set",
@@ -704,7 +715,7 @@ Object.assign(LEVEL_DATA, {
           "cross {their} legs, hold {their} arms tight to {their} body and cover {their} nose and mouth",
           "step off the edge and stay straight up and down so {he} enter{s} feet first"
         ] },
-      { label: "Legs-only surface support (30-60 sec.)",
+      { label: "Tread water, legs only (30-60 sec.), using any kick",
         group: "Treading water and movement",
         term: "staying afloat using only {their} legs",
         did: [
@@ -712,7 +723,7 @@ Object.assign(LEVEL_DATA, {
           "holding {their} mouth and nose above water with a strong kick for 30-60 seconds"
         ],
         tip: [
-          "use a strong eggbeater or whip kick with {their} knees apart",
+          "use any strong kick, such as an eggbeater or whip kick, with {their} knees apart",
           "start with shorter times and build up to 30-60 seconds without using {their} arms"
         ] },
       { label: "Back somersault in the water",
@@ -748,16 +759,16 @@ Object.assign(LEVEL_DATA, {
           "let one leg drive while the other recovers, circling toward the middle",
           "keep {their} knees apart and feet wider than {their} knees"
         ] },
-      { label: "Scissor kick on side (10-15 m)",
+      { label: "Scissor kick on back (10-15 m)",
         group: "Kicks",
-        term: "the scissor kick",
+        term: "the scissor kick on {their} back",
         did: [
-          "staying on {their} side and travelling 10-15 metres",
+          "staying on {their} back and travelling 10-15 metres",
           "opening and squeezing {their} legs together strongly for 10-15 metres"
         ],
         tip: [
-          "reach one leg forward and one back, then squeeze them together",
-          "stay on {their} side and glide briefly after each kick"
+          "open {their} legs wide like scissors, then squeeze them together firmly",
+          "glide briefly after each kick before starting the next"
         ] },
       { label: "Breaststroke (25-50 m)",
         group: "Strokes and swimming",
@@ -770,9 +781,9 @@ Object.assign(LEVEL_DATA, {
           "follow the order pull, breathe, kick and glide on every stroke",
           "bring {their} heels up toward {their} bottom and finish each kick with {their} feet together"
         ] },
-      { label: "Front crawl (50-100 m), with body roll and a pull slightly wider than the body",
+      { label: "Front crawl (50-100 m)",
         group: "Strokes and swimming",
-        term: "front crawl with body roll",
+        term: "front crawl",
         did: [
           "turning {their} body smoothly with each stroke for 50-100 metres",
           "using a pull slightly wider than {their} body for 50-100 metres"
@@ -781,9 +792,9 @@ Object.assign(LEVEL_DATA, {
           "roll {their} shoulders and hips together with each stroke",
           "pull slightly wider than {their} body and finish past {their} hip"
         ] },
-      { label: "Back crawl (50-100 m), with body roll and a pull slightly wider than the body",
+      { label: "Back crawl (50-100 m)",
         group: "Strokes and swimming",
-        term: "back crawl with body roll",
+        term: "back crawl",
         did: [
           "turning {their} body smoothly with each stroke for 50-100 metres",
           "keeping {their} head still from start to finish over 50-100 metres"
@@ -847,7 +858,7 @@ Object.assign(LEVEL_DATA, {
           "make the glide shorter while keeping the pull, breathe, kick order",
           "squeeze {their} legs together firmly at the end of each kick"
         ] },
-      { label: "Workout 300 m: warm-up, 4 x 25 m front crawl, 4 x 25 m back crawl, and cool-down",
+      { label: "Workout 300 m: 50 m warm-up, 4 x 25 m front crawl with 15 sec. rests, 4 x 25 m back crawl with 15 sec. rests, and 50 m cool-down",
         group: "Fitness and sequences",
         term: "the 300 metre workout",
         did: [

@@ -35,7 +35,7 @@ Object.assign(LEVEL_DATA, {
           "sit back with {their} toes near the surface and scull with flat, steady hands",
           "push evenly with both hands so {he} do{es} not drift while sculling"
         ] },
-      { label: "Carry a 2.3 kg object 15 m using a lifesaving kick of your choice",
+      { label: "Carry an object (2.3 kg) 15 m",
         group: "Treading water and movement",
         term: "carrying a 2.3 kg object",
         did: [
@@ -68,7 +68,7 @@ Object.assign(LEVEL_DATA, {
           "bend sharply at the hips, then lift {their} legs straight up to drive {him} down",
           "come up with one arm stretched above {their} head, going no deeper than 2 metres"
         ] },
-      { label: "Legs only (25 m) using a lifesaving kick of your choice",
+      { label: "Lifesaving kick, legs only (25 m)",
         group: "Kicks",
         term: "the 25 metre legs-only swim",
         did: [
@@ -79,27 +79,27 @@ Object.assign(LEVEL_DATA, {
           "choose the strongest lifesaving kick and keep it going without stopping",
           "keep {their} arms still and drive hard with each kick"
         ] },
-      { label: "Inflate 2 items of clothing and use them as a buoyant assist",
+      { label: "Inflate clothing and use it as a buoyant assist",
         group: "Safety, rescue and first aid",
         term: "floating with inflated clothing",
         did: [
-          "filling two pieces of clothing with air and using them to float",
-          "using inflated clothing to help {him} stay afloat"
+          "filling {their} clothing with air and using it to float",
+          "keeping {their} head above the water with it"
         ],
         tip: [
           "seal the openings tightly so the air stays inside",
-          "practise with one piece of clothing before adding the second"
+          "practise inflating it a few times until it holds air well"
         ] },
-      { label: "Swim 25 m using any stroke, going under an obstacle at halfway",
+      { label: "Obstacle swim (25 m)",
         group: "Strokes and swimming",
-        term: "swimming under an obstacle",
+        term: "the obstacle swim",
         did: [
-          "swimming 25 metres and going under the obstacle at halfway",
-          "ducking under the obstacle and carrying on without stopping"
+          "swimming 25 metres and getting past the obstacle without stopping",
+          "planning {their} way past the obstacle and carrying on smoothly"
         ],
         tip: [
-          "take a breath a few strokes early, then dive under before reaching the obstacle",
-          "start swimming again as soon as {he} come{s} up on the other side"
+          "take a breath a few strokes early and plan how to get past the obstacle before reaching it",
+          "start swimming again as soon as {he} {is} past the obstacle"
         ] },
       { label: "Swim 50 m front crawl",
         group: "Strokes and swimming",
@@ -134,7 +134,7 @@ Object.assign(LEVEL_DATA, {
           "follow the order pull, breathe, kick and glide on every stroke",
           "bring {their} heels up toward {their} bottom and finish each kick with {their} feet together"
         ] },
-      { label: "Complete a 350 m fitness workout",
+      { label: "Fitness training: 350 m workout (3 times)",
         group: "Fitness and sequences",
         term: "the 350 metre fitness workout",
         did: [
@@ -145,7 +145,7 @@ Object.assign(LEVEL_DATA, {
           "pace each part so {he} {has} energy for the end",
           "practise finding {their} pulse and counting beats per minute after each hard set"
         ] },
-      { label: "Swim 100 m in 3 minutes or better using any stroke or mix of strokes",
+      { label: "Swim 100 m in 3 min. (100 yd. in 2:40 min.) or better",
         group: "Fitness and sequences",
         term: "the timed 100 metre swim",
         did: [
@@ -156,7 +156,7 @@ Object.assign(LEVEL_DATA, {
           "check the clock at 50 metres to stay on pace for 3 minutes",
           "practise shorter swims a little faster than the target pace"
         ] },
-      { label: "First aid: primary assessment of a conscious, cooperative victim",
+      { label: "First aid: assess a conscious victim",
         group: "Safety, rescue and first aid",
         term: "checking a conscious person",
         did: [
@@ -167,7 +167,7 @@ Object.assign(LEVEL_DATA, {
           "check for hazards first, then see if the person responds before asking questions",
           "practise asking about the main problem and how the injury happened, and know when to call EMS and get an AED"
         ] },
-      { label: "First aid: recognize when and how to call EMS",
+      { label: "First aid: contacting EMS",
         group: "Safety, rescue and first aid",
         term: "calling emergency services",
         did: [
@@ -178,7 +178,7 @@ Object.assign(LEVEL_DATA, {
           "practise the 4 Ws on a call: who, why, what and where",
           "think of more examples of emergencies that need an EMS call"
         ] },
-      { label: "First aid: primary assessment and care for external bleeding",
+      { label: "First aid: care for external bleeding",
         group: "Safety, rescue and first aid",
         term: "first aid for bleeding",
         did: [
@@ -189,7 +189,7 @@ Object.assign(LEVEL_DATA, {
           "check hazards, response and the ABCs, then apply firm, direct pressure",
           "ask a bystander for help and call EMS and get an AED if needed"
         ] },
-      { label: "Observe the aquatic facility (10-15 sec.) and describe what you saw",
+      { label: "Look and see: study the aquatic facility, then turn and describe what you saw",
         group: "Safety, rescue and first aid",
         term: "observing the pool area",
         did: [
@@ -293,15 +293,15 @@ Object.assign(LEVEL_DATA, {
           "use a strong eggbeater kick to stay high while holding the object",
           "practise treading with {their} hands out of the water, then add the object"
         ] },
-      { label: "Head-up approach into surface dive (max. 2 m), swim underwater, and recover a small object",
+      { label: "Head-up swim into surface dive, swim underwater to recover an object and carry it to the start",
         group: "Breathing and underwater",
         term: "the surface dive and object recovery",
         did: [
-          "swimming up head-up, diving down and bringing the small object back",
+          "swimming up head-up, diving down and bringing the object back",
           "recovering the object underwater and carrying it back to the start"
         ],
         tip: [
-          "keep {their} eyes forward on the approach, then dive straight down no deeper than 2 metres",
+          "keep {their} eyes forward on the approach, then dive straight down with control",
           "keep {their} eyes open underwater and come up with one arm raised"
         ] },
       { label: "Assisted removal of a conscious victim",
@@ -359,7 +359,7 @@ Object.assign(LEVEL_DATA, {
           "remember the order: lifesaving kick, back crawl, breaststroke, then front crawl",
           "practise two parts at a time, then join all four without stopping"
         ] },
-      { label: "Swim 200 m in 6 minutes or better using any stroke or mix of strokes",
+      { label: "Swim 200 m in 6 min. (200 yd. in 5:20) or better",
         group: "Fitness and sequences",
         term: "the timed 200 metre swim",
         did: [
@@ -463,27 +463,16 @@ Object.assign(LEVEL_DATA, {
           "keep a firm grip on the aid and {their} eyes on the target as {he} enter{s}",
           "practise a second entry so {he} can choose the safest one"
         ] },
-      { label: "Entry with aid, swim 25 m head-up front crawl, and scull forward, backward, and turning",
+      { label: "Entry with aid, swim head-up 25 m to the ready position, then scull forward, backward, and turning",
         group: "Entries and exits",
-        term: "the entry with an aid and head-up front crawl",
+        term: "the entry with an aid and head-up swim",
         did: [
           "keeping control of the aid on the way in and swimming 25 metres with {their} head up",
           "sculling forward, backward and turning after swimming 25 metres"
         ],
         tip: [
           "practise sculling forward, backward and turning from the ready position",
-          "hold the aid securely on entry, then start the head-up front crawl right away"
-        ] },
-      { label: "Entry with aid, swim 25 m head-up breaststroke, and scull forward, backward, and turning",
-        group: "Entries and exits",
-        term: "the entry with an aid and head-up breaststroke",
-        did: [
-          "keeping control of the aid on the way in and swimming 25 metres with {their} head up",
-          "sculling forward, backward and turning after swimming 25 metres"
-        ],
-        tip: [
-          "practise sculling forward, backward and turning from the ready position",
-          "hold the aid securely on entry, then start the head-up breaststroke right away"
+          "hold the aid securely on entry, then start the head-up swim right away"
         ] },
       { label: "Defence method against a grasp from the front",
         group: "Safety, rescue and first aid",
@@ -529,7 +518,7 @@ Object.assign(LEVEL_DATA, {
           "kick faster to lift higher when asked, then settle back down",
           "lean gently the way {he} want{s} to go while {their} legs keep taking turns"
         ] },
-      { label: "Carry a 4.5 kg object 25 m using a lifesaving kick of your choice",
+      { label: "Carry an object (4.5 kg) 25 m",
         group: "Treading water and movement",
         term: "carrying a 4.5 kg object",
         did: [
@@ -540,18 +529,18 @@ Object.assign(LEVEL_DATA, {
           "keep a strong, steady lifesaving kick going and hold the object close",
           "practise the kick without the object first, then carry it a little farther each time up to 25 metres"
         ] },
-      { label: "Removal of an unconscious victim with an untrained bystander",
+      { label: "Removal of an unconscious victim with assistance",
         group: "Safety, rescue and first aid",
-        term: "removing an unconscious victim with a bystander",
+        term: "removing an unconscious victim with help",
         did: [
-          "giving the bystander clear directions to remove the person safely",
+          "giving the helper clear directions to remove the person safely",
           "working with a helper to get the unconscious person out without injury"
         ],
         tip: [
           "give short, clear instructions and check the helper understands before lifting",
           "move on a clear count so the person is protected the whole time"
         ] },
-      { label: "Surface dives (max. depth 2 m) with a 5-10 m underwater swim and object recovery",
+      { label: "Head-up approach into head-first surface dive, swim underwater 5-10 m, then foot-first surface dive to recover an object and return to start",
         group: "Breathing and underwater",
         term: "the surface dives and underwater swim",
         did: [
@@ -559,7 +548,7 @@ Object.assign(LEVEL_DATA, {
           "staying calm and in control until the object was back at the start"
         ],
         tip: [
-          "go no deeper than 2 metres and build the underwater swim up toward 10 metres",
+          "build the underwater swim up toward 10 metres a little at a time",
           "practise the head-first and foot-first dives separately before joining the whole skill"
         ] },
       { label: "In shallow water, turn a victim face-up and support the face above the surface",
@@ -606,7 +595,7 @@ Object.assign(LEVEL_DATA, {
           "follow the order pull, breathe, kick and glide on every stroke",
           "bring {their} heels up toward {their} bottom and finish each kick with {their} feet together"
         ] },
-      { label: "Complete a 600 m fitness workout",
+      { label: "Fitness training: 600 m workout (3 times)",
         group: "Fitness and sequences",
         term: "the 600 metre fitness workout",
         did: [
@@ -617,7 +606,7 @@ Object.assign(LEVEL_DATA, {
           "pace each part so {he} {has} energy for the end",
           "practise finding {their} pulse and counting beats per minute after each hard set"
         ] },
-      { label: "Swim 300 m in 9 minutes",
+      { label: "Swim 300 m in 9 min. (300 yd. in 8:00) or better",
         group: "Fitness and sequences",
         term: "the timed 300 metre swim",
         did: [
@@ -650,11 +639,11 @@ Object.assign(LEVEL_DATA, {
           "help the person find and use their inhaler or epinephrine auto-injector",
           "place the person in the most comfortable position and call EMS and get an AED when needed"
         ] },
-      { label: "Locate and describe an object on or below the surface from 3 heights or positions",
+      { label: "Locate and describe a submerged object",
         group: "Safety, rescue and first aid",
         term: "finding and describing an object in the water",
         did: [
-          "finding the object from three different positions and describing it",
+          "finding the submerged object and describing it clearly",
           "adjusting {their} position to see the object more clearly"
         ],
         tip: [

@@ -501,7 +501,7 @@ Object.assign(LEVEL_DATA, {
   "Swim For Life 4": {
     desc: "Swimmers complete forward roll entries into deep water wearing a PFD, tread water for 45 seconds, do a handstand, extend front crawl and back crawl to 10 m, and practise side flutter kick and whip kick on back.",
     skills: [
-      { label: "Forward roll entry into deep water wearing a PFD, with controlled return to surface",
+      { label: "Forward roll entry into deep water wearing a PFD",
         group: "Entries and exits",
         term: "the forward roll entry in a lifejacket",
         did: [
@@ -523,7 +523,7 @@ Object.assign(LEVEL_DATA, {
           "keep a steady kick going and move {their} hands in small circles to stay up",
           "stay upright and breathe slowly to save energy while building up to 45 seconds"
         ] },
-      { label: "Handstand in shallow water (hands on bottom, feet off bottom, head submerged)",
+      { label: "Handstand in shallow water",
         group: "Breathing and underwater",
         term: "the underwater handstand",
         did: [
